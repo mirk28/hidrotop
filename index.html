@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRB-ONOMASTICON — globalna karta toponima i hidronima</title>
+<meta name="description" content="Interaktivna karta i baza toponima, hidronima i oronima sa korenima srb-, serb-, sarb-, sorb-, sard-, serv-, zerv- sa etimološkom analizom.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header id="topbar">
+  <div class="brand">
+    <span class="brand-mark">◈</span>
+    <div>
+      <h1>SRB&#8209;ONOMASTICON</h1>
+      <p>Toponimi, hidronimi i oronimi sa korenima <em>srb&#8209; / serb&#8209; / sarb&#8209; / sorb&#8209; / sard&#8209; / serv&#8209; / zerv&#8209;</em></p>
+    </div>
+  </div>
+  <div class="viewswitch" role="tablist">
+    <button id="tab-map" class="active" role="tab">Karta</button>
+    <button id="tab-table" role="tab">Tabele</button>
+    <button id="tab-about" role="tab">Metodologija</button>
+  </div>
+</header>
+
+<div id="layout">
+
+  <aside id="sidebar">
+    <div class="panel">
+      <label class="fieldlabel" for="q">Pretraga</label>
+      <input id="q" type="search" placeholder="naziv, država, etimologija, izvor…" autocomplete="off">
+      <div id="resultcount" class="resultcount"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Porodica etnonima</span>
+        <button class="mini" data-all="family">sve</button>
+      </div>
+      <div id="f-family" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <span class="fieldlabel">Boja markera</span>
+      <div class="segmented" id="colormode">
+        <button data-mode="family" class="active">po porodici</button>
+        <button data-mode="link">po vezi</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Kategorija</span>
+        <button class="mini" data-all="cat">sve</button>
+      </div>
+      <div id="f-cat" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Veza sa etnonimom</span>
+        <button class="mini" data-all="link">sve</button>
+      </div>
+      <div id="f-link" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Tip objekta</span>
+        <button class="mini" data-all="type">sve</button>
+      </div>
+      <div id="f-type" class="chips"></div>
+    </div>
+
+    <div class="panel" id="panel-group">
+      <div class="panel-head">
+        <span class="fieldlabel">Jezička pripadnost</span>
+        <button class="mini" data-all="group">sve</button>
+      </div>
+      <div id="f-group" class="chips"></div>
+      <p class="panel-note">Samo paleobalkanski sloj (PAL).</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Koren</span>
+        <button class="mini" data-all="root">sve</button>
+      </div>
+      <div id="f-root" class="chips scrollbox"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Period prvog pomena</span>
+        <button class="mini" data-all="period">sve</button>
+      </div>
+      <div id="f-period" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <span class="fieldlabel">Podloga</span>
+      <select id="basemap">
+        <option value="carto">Tamna (CartoDB)</option>
+        <option value="osm">OpenStreetMap</option>
+        <option value="topo">Topografska (OpenTopoMap)</option>
+        <option value="light">Svetla (CartoDB Positron)</option>
+      </select>
+    </div>
+
+    <div class="panel export">
+      <span class="fieldlabel">Izvoz filtriranog skupa</span>
+      <div class="btnrow">
+        <button id="exp-csv">CSV</button>
+        <button id="exp-json">JSON</button>
+        <button id="exp-geojson">GeoJSON</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="stage">
+    <section id="view-map" class="view active">
+      <div id="map"></div>
+      <div id="legend">
+        <strong id="legend-title">Legenda — boja markera</strong>
+        <ul id="legend-list"></ul>
+        <span class="legend-note" id="legend-note"></span>
+      </div>
+    </section>
+
+    <section id="view-table" class="view">
+      <div id="tablewrap"></div>
+    </section>
+
+    <section id="view-about" class="view">
+      <div id="aboutwrap"></div>
+    </section>
+  </main>
+
+  <aside id="detail" aria-live="polite">
+    <button id="detail-close" aria-label="Zatvori">×</button>
+    <div id="detail-body"></div>
+  </aside>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data-cat1-balkan.js"></script>
+<script src="js/data-cat2-europa.js"></script>
+<script src="js/data-cat3-azija.js"></script>
+<script src="js/data-cat4-zapad.js"></script>
+<script src="js/data-veneti.js"></script>
+<script src="js/data-anti.js"></script>
+<script src="js/data-slaveni.js"></script>
+<script src="js/data-arhaizmi.js"></script>
+<script src="js/data-paleobalkan.js"></script>
+<script src="js/data-varijante.js"></script>
+<script src="js/data-ras.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

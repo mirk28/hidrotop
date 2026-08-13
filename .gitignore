@@ -1,0 +1,10 @@
+node_modules/
+
+# Lokalni izlaz alata i uređivača
+*.log
+.vscode/
+.idea/
+
+# Sistemski otpad
+.DS_Store
+Thumbs.db

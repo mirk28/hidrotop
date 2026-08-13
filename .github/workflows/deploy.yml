@@ -1,0 +1,56 @@
+name: Provera i objava
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# Potrebno za actions/deploy-pages: čitanje repozitorijuma, upis na Pages
+# i OIDC token kojim se deploy potpisuje.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Objava je jedinstven resurs; noviji push otkazuje raniji koji još traje.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  provera:
+    name: Integritet baze i smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # lint + build-report.js (integritet baze i unakrsne reference) + smoke-test.js
+      - run: npm run check
+      # build-report.js piše IZVESTAJ.md; ako se razlikuje od onog u repozitorijumu,
+      # znači da je baza menjana bez regenerisanja izveštaja.
+      - name: Izveštaj je u koraku sa bazom
+        run: git diff --exit-code -- IZVESTAJ.md
+
+  objava:
+    name: Objava na GitHub Pages
+    needs: provera
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      # Sajt je statičan i nema build korak, pa se objavljuje radni direktorijum
+      # kakav jeste. node_modules ovde ne postoji jer se npm ci ne pokreće.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

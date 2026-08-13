@@ -1,0 +1,4 @@
+# Svi tekstualni fajlovi se čuvaju i preuzimaju sa LF prelomima, nezavisno od
+# platforme. Bez ovoga bi IZVESTAJ.md, koji na Windowsu nastaje sa LF, u CI-ju
+# na Ubuntuu izgledao izmenjen i obarao proveru „izveštaj je u koraku sa bazom".
+* text=auto eol=lf
