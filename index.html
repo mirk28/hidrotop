@@ -2,7 +2,8 @@
 <html lang="sr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12151b">
 <title>SRB-ONOMASTICON — globalna karta toponima i hidronima</title>
 <meta name="description" content="Interaktivna karta i baza toponima, hidronima i oronima sa korenima srb-, serb-, sarb-, sorb-, sard-, serv-, zerv- sa etimološkom analizom.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -13,6 +14,10 @@
 <body>
 
 <header id="topbar">
+  <button id="drawer-open" class="iconbtn" aria-label="Filteri i pretraga"
+          aria-controls="sidebar" aria-expanded="false">
+    <span aria-hidden="true">☰</span>
+  </button>
   <div class="brand">
     <span class="brand-mark">◈</span>
     <div>
@@ -35,7 +40,14 @@
 
 <div id="layout">
 
-  <aside id="sidebar">
+  <aside id="sidebar" aria-label="Filteri i pretraga">
+    <div class="drawer-head">
+      <span class="fieldlabel">Filteri</span>
+      <button id="drawer-close" class="iconbtn" aria-label="Zatvori filtere">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+
     <div class="panel">
       <label class="fieldlabel" for="q">Pretraga</label>
       <input id="q" type="search" placeholder="naziv, država, etimologija, izvor…" autocomplete="off">
@@ -125,15 +137,22 @@
         <button id="exp-geojson">GeoJSON</button>
       </div>
     </div>
+    <button id="drawer-apply" type="button">Prikaži rezultate</button>
   </aside>
+  <div id="scrim" hidden></div>
 
   <main id="stage">
     <section id="view-map" class="view active">
       <div id="map"></div>
       <div id="legend">
-        <strong id="legend-title">Legenda — boja markera</strong>
-        <ul id="legend-list"></ul>
-        <span class="legend-note" id="legend-note"></span>
+        <button id="legend-toggle" type="button" aria-controls="legend-body" aria-expanded="true">
+          <strong id="legend-title">Legenda — boja markera</strong>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div id="legend-body">
+          <ul id="legend-list"></ul>
+          <span class="legend-note" id="legend-note"></span>
+        </div>
       </div>
     </section>
 

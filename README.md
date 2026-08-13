@@ -181,6 +181,16 @@ Klik na red otvara detaljni panel.
 **Izvoz** — trenutno filtrirani skup u CSV, JSON ili GeoJSON. GeoJSON se može direktno učitati u
 QGIS, ArcGIS ili geojson.io.
 
+**Na telefonu** — do 900px širine bočna traka prestaje da bude stalna kolona i postaje fioka koja
+izlazi preko sadržaja, sa zastorom iza sebe; zatvara se na tri načina (zastor, ×, dugme na dnu), a
+to dugme ponavlja broj pogodaka jer je brojač na vrhu posle biranja filtera van vidokruga. Ispod
+700px prebacivanje prikaza silazi u donju traku, na dohvat palca, a njena visina se oduzima od
+rasporeda pa ništa ne prekriva. Tabela od sedam kolona se tu raspada u kartice, sa nazivima kolona
+kao oznakama polja. Legenda bi zauzela trećinu male karte pa stoji sklopljena dok se ne dodirne.
+Oblačić na prelaz miša se na uređajima bez pokazivača gasi — dodir ionako otvara pun panel sa istim
+podacima. Dodirne mete su vezane za širinu ekrana, a ne samo za `hover: none`, jer hibridni uređaji
+prijavljuju pokazivač iako se koriste prstom.
+
 **Pismo** — prekidač gore desno bira ćirilicu ili latinicu; ćirilica je podrazumevana, a izbor se
 pamti u `localStorage`. Baza je pisana latinicom i puna je latiničnih *stranih* oblika koje
 preslovljavanje ne sme da pokvari, pa ono nije doslovno nego u tri sloja zaštite:
@@ -296,7 +306,9 @@ npm run check
 proverava da se markeri iscrtaju za svaki zapis, da svih sedam porodica i svih pet vrednosti polja `link`
 imaju zapise i da se iscrtaju u oba režima boje, da filteri (uključujući jezičku pripadnost) i pretraga
 sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `order` iz `core.js`, i da
-detaljni panel radi za svaku porodicu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
+detaljni panel radi za svaku porodicu. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
+ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
+stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
 da povratni prolaz vrati tačno original i — najvažnije — da svih 578 naziva u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 

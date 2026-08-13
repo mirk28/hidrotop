@@ -266,6 +266,9 @@
     var hy = state.filtered.filter(function (p) { return p.type === 'hidronim'; }).length;
     $('#resultcount').innerHTML = '<b>' + state.filtered.length + '</b> / ' + ALL.length +
       ' unosa &nbsp;·&nbsp; <b>' + hy + '</b> hidronima';
+    // Dno fioke na telefonu: brojač je na vrhu, van vidokruga posle biranja
+    // filtera, pa se ponavlja na dugmetu kojim se fioka zatvara.
+    $('#drawer-apply').innerHTML = 'Prikaži <b>' + state.filtered.length + '</b> unosa';
     renderTable();
   }
 
@@ -328,12 +331,12 @@
         var lk = META.links[p.link];
         html += '<tr data-id="' + p.id + '">' +
           '<td class="nm" data-lat>' + esc(p.name) + (p.local && p.local !== p.name ? '<br><span style="color:var(--fg-dim);font-weight:400">' + esc(p.local) + '</span>' : '') + '</td>' +
-          '<td>' + (p.modern ? '<span data-lat>' + esc(p.modern) + '</span>' : '<span style="color:#5c6473">—</span>') + '</td>' +
-          '<td>' + META.types[p.type].icon + ' ' + esc(p.type) + '</td>' +
-          '<td>' + esc(p.country) + '<br><span style="color:var(--fg-dim)">' + esc(p.region) + '</span></td>' +
-          '<td class="co">' + coordText(p) + '</td>' +
-          '<td><span data-lat>' + esc(p.attested) + '</span><br><span style="color:var(--fg-dim)">' + esc(p.period) + '</span></td>' +
-          '<td class="et"><span class="tag" style="background:' + lk.color + '22;color:' + lk.color + '">' + esc(lk.short) + '</span><br>' +
+          '<td data-label="Danas">' + (p.modern ? '<span data-lat>' + esc(p.modern) + '</span>' : '<span style="color:#5c6473">—</span>') + '</td>' +
+          '<td data-label="Tip">' + META.types[p.type].icon + ' ' + esc(p.type) + '</td>' +
+          '<td data-label="Lokacija">' + esc(p.country) + '<br><span style="color:var(--fg-dim)">' + esc(p.region) + '</span></td>' +
+          '<td class="co" data-label="Koordinate">' + coordText(p) + '</td>' +
+          '<td data-label="Prvi trag"><span data-lat>' + esc(p.attested) + '</span><br><span style="color:var(--fg-dim)">' + esc(p.period) + '</span></td>' +
+          '<td class="et" data-label="Etimologija"><span class="tag" style="background:' + lk.color + '22;color:' + lk.color + '">' + esc(lk.short) + '</span><br>' +
             esc(p.etym.length > 230 ? p.etym.slice(0, 230).replace(/\s\S*$/, '') + '…' : p.etym) + '</td>' +
         '</tr>';
       });
@@ -558,8 +561,50 @@
         $(tabs[x]).classList.toggle('active', x === t);
       });
       if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
+      zatvoriFioku();
     });
   });
+
+  /* ======================= FIOKA I LEGENDA (uži ekrani) ======================= */
+
+  var uzak = window.matchMedia('(max-width: 900px)');
+  var telefon = window.matchMedia('(max-width: 700px)');
+
+  function otvoriFioku() {
+    $('#sidebar').classList.add('open');
+    $('#scrim').hidden = false;
+    $('#drawer-open').setAttribute('aria-expanded', 'true');
+    $('#drawer-close').focus();
+  }
+  function zatvoriFioku(vratiFokus) {
+    if (!$('#sidebar').classList.contains('open')) return;
+    $('#sidebar').classList.remove('open');
+    $('#scrim').hidden = true;
+    $('#drawer-open').setAttribute('aria-expanded', 'false');
+    if (vratiFokus) $('#drawer-open').focus();
+  }
+
+  $('#drawer-open').addEventListener('click', otvoriFioku);
+  $('#drawer-close').addEventListener('click', function () { zatvoriFioku(true); });
+  $('#drawer-apply').addEventListener('click', function () { zatvoriFioku(true); });
+  $('#scrim').addEventListener('click', function () { zatvoriFioku(true); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zatvoriFioku(true); });
+
+  // Kad se prozor proširi, bočna traka opet postaje stalna kolona; zaostalo
+  // stanje „otvoreno" bi tada ostavilo zastor preko celog sadržaja.
+  uzak.addEventListener('change', function (e) { if (!e.matches) zatvoriFioku(); });
+
+  var legToggle = $('#legend-toggle');
+  legToggle.addEventListener('click', function () {
+    if (!telefon.matches) return;
+    legToggle.setAttribute('aria-expanded',
+      legToggle.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+  });
+  function legendaPremaSirini() {
+    legToggle.setAttribute('aria-expanded', telefon.matches ? 'false' : 'true');
+  }
+  telefon.addEventListener('change', legendaPremaSirini);
+  legendaPremaSirini();
 
   /* ============================ INIT ============================ */
 

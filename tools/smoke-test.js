@@ -50,6 +50,30 @@ window.L = L;
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
+/* --- matchMedia: jsdom ga uopšte nema. Stub razume samo `max-width`, što je
+   sve što app.js pita, i vezuje ga za promenljivu širinu — pa se ponašanje na
+   telefonu može stvarno pokrenuti, a ne samo pretpostaviti. --- */
+let širina = 1400;
+const upiti = [];
+window.matchMedia = q => {
+  const m = /max-width:\s*(\d+)px/.exec(q);
+  const max = m ? Number(m[1]) : Infinity;
+  const mql = {
+    media: q, slušaoci: [],
+    get matches() { return širina <= max; },
+    addEventListener(_, h) { this.slušaoci.push(h); },
+    removeEventListener(_, h) { this.slušaoci = this.slušaoci.filter(x => x !== h); },
+    addListener(h) { this.slušaoci.push(h); },
+    removeListener() {}
+  };
+  upiti.push(mql);
+  return mql;
+};
+const postaviŠirinu = w => {
+  širina = w;
+  upiti.forEach(m => m.slušaoci.forEach(h => h({ matches: m.matches, media: m.media })));
+};
+
 const load = f => window.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
 const FILES = ['core.js', 'data-cat1-balkan.js', 'data-cat2-europa.js', 'data-cat3-azija.js',
                'data-cat4-zapad.js', 'data-veneti.js', 'data-anti.js', 'data-slaveni.js',
@@ -345,7 +369,55 @@ for (const chip of groupChips) {
 }
 ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne vraća sve unose');
 
-/* --- 11. Sadržaj iscrtan POSLE prelaska na ćirilicu --- */
+/* --- 11. Ponašanje na uskom ekranu --- */
+{
+  // Kartični prikaz tabele stoji na `data-label`; bez njih bi red na telefonu
+  // ostao niz vrednosti bez ijedne oznake šta je šta.
+  const ćelije = [...window.document.querySelectorAll('#tablewrap tr[data-id] td')]
+    .filter(td => !td.classList.contains('nm'));
+  const bezOznake = ćelije.filter(td => !td.getAttribute('data-label'));
+  ok(ćelije.length > 0, 'tabela nema ćelija za proveru oznaka');
+  ok(bezOznake.length === 0, `${bezOznake.length} ćelija tabele nema data-label`);
+
+  const fioka = $('#sidebar'), zastor = $('#scrim'), otvori = $('#drawer-open');
+  ok(zastor.hidden && !fioka.classList.contains('open'), 'fioka je otvorena pre nego što je dirnuta');
+
+  postaviŠirinu(390);
+  ok($('#legend-toggle').getAttribute('aria-expanded') === 'false',
+    'legenda na telefonu nije sklopljena');
+
+  otvori.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  ok(fioka.classList.contains('open') && !zastor.hidden,
+    'dugme za filtere ne otvara fioku');
+  ok(otvori.getAttribute('aria-expanded') === 'true', 'aria-expanded nije postavljen pri otvaranju');
+
+  // Fioka mora imati bar tri izlaza: zastor, X i dugme na dnu.
+  for (const [sel, kako] of [['#scrim', 'zastor'], ['#drawer-close', 'X'], ['#drawer-apply', 'dugme na dnu']]) {
+    otvori.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    $(sel).dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    ok(!fioka.classList.contains('open') && zastor.hidden, `fioka se ne zatvara na ${kako}`);
+  }
+
+  otvori.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  ok(!fioka.classList.contains('open'), 'fioka se ne zatvara na Escape');
+
+  // Brojač se ponavlja na dnu fioke, jer je onaj na vrhu posle biranja
+  // filtera van vidokruga.
+  ok($('#drawer-apply').textContent.includes(String(N)),
+    `dugme na dnu fioke ne prikazuje broj pogodaka: "${$('#drawer-apply').textContent}"`);
+
+  // Prelazak na širok ekran mora da počisti stanje, inače zastor ostane preko
+  // celog sadržaja iako bočna traka više nije fioka.
+  otvori.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  postaviŠirinu(1400);
+  ok(!fioka.classList.contains('open') && zastor.hidden,
+    'zastor ostaje posle širenja prozora na stonu širinu');
+  ok($('#legend-toggle').getAttribute('aria-expanded') === 'true',
+    'legenda ostaje sklopljena na stonoj širini');
+}
+
+/* --- 12. Sadržaj iscrtan POSLE prelaska na ćirilicu --- */
 /* Prethodne provere pisma gledale su zatečenu stranicu, koju je preslovio
    početni prolaz. Ovde se proverava drugi put — posmatrač koji hvata naknadno
    dodate čvorove, jer se detaljni panel, tabele i Leafletovi oblačići iscrtavaju
@@ -392,6 +464,6 @@ function izveštaj() {
     process.exit(1);
   }
   console.log(`Smoke test: prošao — ${N} unosa, ${FAMS.length} porodica, ${LINKS.length} vrednosti veze, ` +
-    `${groupChips.length} jezičkih pripadnosti, oba režima boje, filteri, tabele, detaljni panel ` +
-    `i oba pisma (${N} naziva ostalo nepromenjeno u ćirilici).`);
+    `${groupChips.length} jezičkih pripadnosti, oba režima boje, filteri, tabele, detaljni panel, ` +
+    `oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) i fioka na uskom ekranu.`);
 }
