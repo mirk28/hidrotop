@@ -181,6 +181,30 @@ Klik na red otvara detaljni panel.
 **Izvoz** — trenutno filtrirani skup u CSV, JSON ili GeoJSON. GeoJSON se može direktno učitati u
 QGIS, ArcGIS ili geojson.io.
 
+**Pismo** — prekidač gore desno bira ćirilicu ili latinicu; ćirilica je podrazumevana, a izbor se
+pamti u `localStorage`. Baza je pisana latinicom i puna je latiničnih *stranih* oblika koje
+preslovljavanje ne sme da pokvari, pa ono nije doslovno nego u tri sloja zaštite:
+
+1. **Citatna polja ostaju latinicom u celosti** — naziv unosa, izvorni oblik, današnji naziv, koren,
+   prvi pisani trag i spisak izvora. To je i uobičajena praksa srpskih naučnih izdanja: ćirilični
+   tekst sa latiničnim stranim imenima i latiničnom bibliografijom. U DOM-u nose atribut `data-lat`.
+2. **Reči koje srpska azbuka ne može da zapiše ostaju latinicom** — svaka reč sa `q`, `w`, `x`, `y`
+   ili dijakritikom koji nije `č ć đ š ž`: *Wolański*, *Râșnov*, *Székesfehérvár*.
+3. **Oblici izvučeni iz same baze** — polje `local` po definiciji sadrži izvorni oblik imena, pa se
+   iz njega automatski gradi spisak od oko 560 latiničnih oblika (*Seruia*, *Sorbenland*,
+   *Raitzenstadt*) koje niko ne bi popisao ručno. Polja `name` i `src` se namerno ne koriste, jer
+   sadrže i srpska imena i srpske naslove — iz njih bi u zaštitu upale obične srpske reči.
+4. **Imenovani izuzeci** — ostalo što pravila 2 i 3 ne hvataju: *Suebi*, *olim*, *Superior*, nazivi
+   formata i marki. Uz to `<code>` u metodologiji drži jezičke oblike i ne preslovljava se.
+
+Pravilo 3 ima i svoj protivteg: `IZ_BAZE_STOP` u `js/translit.js` izuzima reči koje se u polju
+`local` javljaju kao deo imena ali su u prozi obične srpske reči — *ras*, *rosa*, *narod*, *Srbi*,
+*Sloveni*. Bez toga bi „Арса > Рас" ostalo „Arsa > Ras". Oba spiska se dopunjuju po potrebi.
+
+Grčki, arapski i svako drugo nelatinično pismo ostaju netaknuti sami po sebi. Izvoz uvek daje
+latinicu, jer čita iz baze a ne iz prikaza; **latinični prikaz je merodavan**. Pretraga radi u oba
+pisma — ćirilični upit se pre poređenja prevodi u latinicu.
+
 ---
 
 ## Struktura projekta
@@ -201,6 +225,7 @@ js/data-paleobalkan.js      # PAL  · paleobalkanski narodi i izvedena geografij
 js/data-varijante.js        # SRB · sueb-/suav- kontrolna grupa, rodbina *sьrbъ, grafije (39)
 js/data-ras.js              # RAS  · raški kompleks, etrursko Rasna, semitsko raʾs, ie. *ros- (50)
 js/app.js                   # karta, filteri, tabele, izvoz
+js/translit.js              # preslovljavanje lat↔ćir sa zaštitom stranih oblika
 tools/build-report.js       # provera integriteta baze + generator izveštaja
 tools/smoke-test.js         # pokreće app.js u jsdom-u i proverava ponašanje
 IZVESTAJ.md                 # izveštaj sa tabelama (generisan iz baze)
@@ -271,7 +296,9 @@ npm run check
 proverava da se markeri iscrtaju za svaki zapis, da svih sedam porodica i svih pet vrednosti polja `link`
 imaju zapise i da se iscrtaju u oba režima boje, da filteri (uključujući jezičku pripadnost) i pretraga
 sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `order` iz `core.js`, i da
-detaljni panel radi za svaku porodicu.
+detaljni panel radi za svaku porodicu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
+da povratni prolaz vrati tačno original i — najvažnije — da svih 578 naziva u tabeli stoji doslovno
+kao u bazi i u ćiriličnom prikazu.
 
 ---
 

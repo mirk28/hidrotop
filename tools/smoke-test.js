@@ -53,7 +53,8 @@ window.URL.revokeObjectURL = () => {};
 const load = f => window.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
 const FILES = ['core.js', 'data-cat1-balkan.js', 'data-cat2-europa.js', 'data-cat3-azija.js',
                'data-cat4-zapad.js', 'data-veneti.js', 'data-anti.js', 'data-slaveni.js',
-               'data-arhaizmi.js', 'data-paleobalkan.js', 'data-varijante.js', 'data-ras.js', 'app.js'];
+               'data-arhaizmi.js', 'data-paleobalkan.js', 'data-varijante.js', 'data-ras.js', 'app.js',
+               'translit.js'];
 try {
   for (const f of FILES) load(f);
 } catch (e) {
@@ -66,6 +67,107 @@ const META = window.HIDROTOP.meta;
 const N = window.HIDROTOP.places.length;
 const FAMS = Object.keys(META.families);
 const LINKS = Object.keys(META.links);
+
+/* --- 0. Preslovljavanje --- */
+{
+  const T = window.HIDROTOP_PISMO;
+  ok(T, 'translit.js nije izložio HIDROTOP_PISMO');
+
+  // Ćirilica je podrazumevana, pa je zatičemo uključenu.
+  ok(window.document.documentElement.lang === 'sr-Cyrl',
+    `podrazumevano pismo nije ćirilica: lang="${window.document.documentElement.lang}"`);
+  ok($('#tab-map').textContent === 'Карта', `jezičak karte nije preslovljen: "${$('#tab-map').textContent}"`);
+  ok($('#q').getAttribute('placeholder').includes('назив'),
+    `placeholder pretrage nije preslovljen: "${$('#q').getAttribute('placeholder')}"`);
+
+  // Ono što nosi data-lat mora ostati latinicom i u ćiriličnom prikazu.
+  ok($('.brand h1').textContent === 'SRB\u2011ONOMASTICON',
+    `znak zaglavlja je preslovljen: "${$('.brand h1').textContent}"`);
+  ok($('.brand p em').textContent.includes('srb'),
+    `spisak korena u zaglavlju je preslovljen: "${$('.brand p em').textContent}"`);
+  // Naziv, izvorni oblik i potvrda u tabeli moraju stajati doslovno kao u
+  // bazi. Poređenje ide po zapisu, jer neki nazivi (Брежани, Ἄρσα) i u bazi
+  // nisu latinični pa ih provera pisma ne bi razlikovala od preslovljenih.
+  const poId = new Map(window.HIDROTOP.places.map(p => [p.id, p]));
+  let nmProvereno = 0;
+  for (const tr of window.document.querySelectorAll('#tablewrap tr[data-id]')) {
+    const p = poId.get(tr.dataset.id);
+    if (!p) continue;
+    const ćelija = tr.querySelector('td.nm');
+    if (!ćelija.textContent.startsWith(p.name)) {
+      ok(false, `naziv "${p.name}" (${p.id}) je izmenjen u tabeli: "${ćelija.textContent}"`);
+      break;
+    }
+    nmProvereno++;
+  }
+  ok(nmProvereno === N, `provereno ${nmProvereno}/${N} naziva u tabeli`);
+  ok($('#pismo button[data-pismo="cyr"]').classList.contains('active'),
+    'dugme za ćirilicu nije označeno kao izabrano');
+
+  // Nazivi formata i marki nisu srpske reči i ne preslovljavaju se.
+  ok($('#exp-geojson').textContent === 'GeoJSON',
+    `dugme za izvoz je preslovljeno: "${$('#exp-geojson').textContent}"`);
+  ok($('#basemap').textContent.includes('CartoDB') && $('#basemap').textContent.includes('Тамна'),
+    `izbor podloge nije tačno preslovljen: "${$('#basemap').textContent.replace(/\s+/g, ' ').trim()}"`);
+
+  // Digraf mora da se raspozna od slučajnog susreta d+ž, l+j, n+j.
+  ok(T.uĆirilicu('Ljubljana i Njegoš, džak') === 'Љубљана и Његош, џак',
+    `digrafi: "${T.uĆirilicu('Ljubljana i Njegoš, džak')}"`);
+  ok(T.uĆirilicu('nadživeti') === 'надживети',
+    `nadživeti nije d+ž nego digraf: "${T.uĆirilicu('nadživeti')}"`);
+  ok(T.uĆirilicu('injekcija') === 'инјекција',
+    `injekcija nije n+j nego digraf: "${T.uĆirilicu('injekcija')}"`);
+
+  // Tri sloja zaštite stranih oblika.
+  for (const [ulaz, zašto] of [
+    ['Râșnov', 'rumunski dijakritik'],
+    ['Székesfehérvár', 'mađarski dijakritik'],
+    ['Wolański', 'w i poljski dijakritik'],
+    ['Ἄρσα', 'grčko pismo'],
+    ['Rascia', 'imenovani izuzetak'],
+    ['Suebi', 'imenovani izuzetak'],
+    ['Naissus', 'imenovani izuzetak'],
+    ['OpenStreetMap', 'ime marke'],
+    ['Google Maps', 'ime marke'],
+    ['CSV', 'naziv formata'],
+    ['Seruia', 'oblik izvučen iz polja local'],
+    ['Servia olim Moesia Superior', 'jezik starih karata'],
+    ['Raitzenstadt', 'oblik izvučen iz polja local']
+  ]) {
+    ok(T.uĆirilicu(ulaz) === ulaz, `"${ulaz}" (${zašto}) preslovljeno u "${T.uĆirilicu(ulaz)}"`);
+  }
+  ok(T.uĆirilicu('Rascia je latinski naziv za Rašku') === 'Rascia је латински назив за Рашку',
+    `mešana rečenica: "${T.uĆirilicu('Rascia je latinski naziv za Rašku')}"`);
+
+  /* Zaštita izvučena iz baze ne sme da preraste u zaštitu srpskih reči: ono
+     što je u polju `local` samo izvorni oblik nekog imena (Ras, Rosa, Slaveni)
+     mora i dalje da se preslovljava kad se javi kao srpska reč u prozi. */
+  for (const [ulaz, izlaz] of [
+    ['Arsa > Ras', 'Арса > Рас'],
+    ['srpski narod i Sloveni', 'српски народ и Словени'],
+    ['Srbi, Vlasi i Slovenci', 'Срби, Власи и Словенци'],
+    ['rosa i vlaga', 'роса и влага'],
+    ['XII vek', 'XII век']
+  ]) {
+    ok(T.uĆirilicu(ulaz) === izlaz,
+      `"${ulaz}" preslovljeno u "${T.uĆirilicu(ulaz)}", očekivano "${izlaz}"`);
+  }
+
+  // Povratak na latinicu mora vratiti tačno original, bez gubitka.
+  const rečenica = 'Đačko društvo iz Njujorka čuvalo je džezvu i ljubičicu.';
+  ok(T.uLatinicu(T.uĆirilicu(rečenica)) === rečenica,
+    `povratni prolaz kvari tekst: "${T.uLatinicu(T.uĆirilicu(rečenica))}"`);
+
+  $('#pismo button[data-pismo="lat"]').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  ok($('#tab-map').textContent === 'Karta',
+    `prebacivanje na latinicu ne vraća original: "${$('#tab-map').textContent}"`);
+  ok(window.document.documentElement.lang === 'sr-Latn',
+    `lang nije promenjen na sr-Latn: "${window.document.documentElement.lang}"`);
+  ok(!/[\u0400-\u04FF]/.test($('#legend-list').textContent),
+    'legenda je ostala ćirilična posle prebacivanja na latinicu');
+}
+/* Ostale provere porede latinične natpise iz core.js, pa idu u latiničnom
+   prikazu. */
 
 /* --- 1. Inicijalno stanje --- */
 ok(created.markers.length === N, `na karti je ${created.markers.length} markera, očekivano ${N}`);
@@ -243,9 +345,53 @@ for (const chip of groupChips) {
 }
 ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne vraća sve unose');
 
-if (failures.length) {
-  console.error(`Smoke test: ${failures.length} problema\n  ` + failures.join('\n  '));
-  process.exit(1);
+/* --- 11. Sadržaj iscrtan POSLE prelaska na ćirilicu --- */
+/* Prethodne provere pisma gledale su zatečenu stranicu, koju je preslovio
+   početni prolaz. Ovde se proverava drugi put — posmatrač koji hvata naknadno
+   dodate čvorove, jer se detaljni panel, tabele i Leafletovi oblačići iscrtavaju
+   iznova na svaki klik. Posmatrač javlja u mikrozadatku, pa se mora sačekati. */
+(async () => {
+  $('#pismo button[data-pismo="cyr"]').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+
+  const p = window.HIDROTOP.places.find(x => x.local && x.modern);
+  $(`#tablewrap tr[data-id="${p.id}"]`).dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+
+  // Leafletovo sopstveno sučelje je tuđi tekst pun imena marki; u jsdom-u je
+  // Leaflet zamenjen stubom, pa se pravilo proverava na ručnom čvoru.
+  const POTPIS = '\u00a9 OpenStreetMap contributors, \u00a9 CARTO';
+  const pod = window.document.createElement('div');
+  pod.className = 'leaflet-control-attribution';
+  pod.textContent = POTPIS;
+  window.document.body.appendChild(pod);
+
+  await new Promise(r => setTimeout(r, 0));
+
+  const d = $('#detail');
+  for (const [sel, čeka] of [
+    ['h2', p.name], ['.d-local', p.local], ['.d-root', p.root],
+    ['.d-src', p.src[0]], ['.d-links a[href*="openstreetmap"]', 'OpenStreetMap'],
+    ['.d-links a[href*="google"]', 'Google Maps']
+  ]) {
+    const el = d.querySelector(sel);
+    ok(el && el.textContent.includes(čeka),
+      `u panelu (${p.id}) "${sel}" ne sadrži "${čeka}" nego "${el && el.textContent}"`);
+  }
+  ok(d.querySelector('.d-links a[href*="wikipedia"]').textContent === 'Википедија',
+    'link ka Vikipediji nije preslovljen — to je srpska reč');
+  ok(d.textContent.includes('Први писани траг'),
+    'naslovi polja u naknadno iscrtanom panelu nisu preslovljeni');
+  ok(pod.textContent === POTPIS, `potpis karte je preslovljen: "${pod.textContent}"`);
+  pod.remove();
+
+  izveštaj();
+})();
+
+function izveštaj() {
+  if (failures.length) {
+    console.error(`Smoke test: ${failures.length} problema\n  ` + failures.join('\n  '));
+    process.exit(1);
+  }
+  console.log(`Smoke test: prošao — ${N} unosa, ${FAMS.length} porodica, ${LINKS.length} vrednosti veze, ` +
+    `${groupChips.length} jezičkih pripadnosti, oba režima boje, filteri, tabele, detaljni panel ` +
+    `i oba pisma (${N} naziva ostalo nepromenjeno u ćirilici).`);
 }
-console.log(`Smoke test: prošao — ${N} unosa, ${FAMS.length} porodica, ${LINKS.length} vrednosti veze, ` +
-  `${groupChips.length} jezičkih pripadnosti, oba režima boje, filteri, tabele i detaljni panel.`);

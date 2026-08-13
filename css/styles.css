@@ -51,6 +51,9 @@ html, body {
 .viewswitch button:hover { color: var(--fg); }
 .viewswitch button.active { background: var(--accent); color: #12151b; font-weight: 600; }
 
+.topright { display: flex; align-items: center; gap: 8px; }
+.scriptswitch button { padding: 7px 11px; font-size: 12px; letter-spacing: .04em; }
+
 /* ---------- LAYOUT ---------- */
 #layout { display: flex; height: calc(100% - 62px); position: relative; }
 

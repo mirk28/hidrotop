@@ -94,13 +94,13 @@
     var m = L.marker([p.lat, p.lon], { icon: icon, riseOnHover: true });
 
     m.bindTooltip(
-      '<div class="t-name">' + esc(p.name) + '</div>' +
-      (p.modern ? '<div class="t-modern">danas: ' + esc(p.modern) + '</div>' : '') +
+      '<div class="t-name" data-lat>' + esc(p.name) + '</div>' +
+      (p.modern ? '<div class="t-modern">danas: <span data-lat>' + esc(p.modern) + '</span></div>' : '') +
       '<div class="t-meta">' +
-        '<b>' + META.types[p.type].icon + ' ' + p.type + '</b> &middot; koren <b>' + esc(p.root) + '-</b>' +
+        '<b>' + META.types[p.type].icon + ' ' + p.type + '</b> &middot; koren <b data-lat>' + esc(p.root) + '-</b>' +
         ' &middot; <span style="color:' + META.families[p.family].color + '">' + esc(META.families[p.family].short) + '</span><br>' +
         esc(p.country) + (p.region ? ' — ' + esc(p.region) : '') + '<br>' +
-        'Prvi trag: ' + esc(p.attested) +
+        'Prvi trag: <span data-lat>' + esc(p.attested) + '</span>' +
       '</div>' +
       '<div class="t-coord">' + coordText(p) + '  ·  ' + dms(p.lat, true) + ' ' + dms(p.lon, false) + '</div>' +
       '<div class="t-badge" style="background:' + color + '22;color:' + color + ';border:1px solid ' + color + '55">' +
@@ -123,9 +123,9 @@
     var lk = META.links[p.link], ct = META.categories[p.cat], fm = META.families[p.family];
     var wikiQ = encodeURIComponent(p.name.replace(/\s*\(.*?\)\s*/g, '').split('/')[0].trim());
     var html =
-      '<span class="d-root">koren ' + esc(p.root) + '-</span>' +
-      '<h2>' + esc(p.name) + '</h2>' +
-      (p.local ? '<div class="d-local">' + esc(p.local) + '</div>' : '') +
+      '<span class="d-root">koren <span data-lat>' + esc(p.root) + '-</span></span>' +
+      '<h2 data-lat>' + esc(p.name) + '</h2>' +
+      (p.local ? '<div class="d-local" data-lat>' + esc(p.local) + '</div>' : '') +
       '<div class="d-badges">' +
         '<span class="d-badge" style="background:' + fm.color + '22;color:' + fm.color + ';border:1px solid ' + fm.color + '55">' + esc(fm.label) + '</span>' +
         '<span class="d-badge" style="background:' + lk.color + '22;color:' + lk.color + ';border:1px solid ' + lk.color + '55">' + esc(lk.label) + '</span>' +
@@ -137,20 +137,20 @@
           : '') +
       '</div>' +
       '<dl class="d-grid">' +
-        '<dt>Današnji naziv</dt><dd>' + (p.modern ? esc(p.modern) : '<em style="color:var(--fg-dim)">nepromenjen</em>') + '</dd>' +
+        '<dt>Današnji naziv</dt><dd>' + (p.modern ? '<span data-lat>' + esc(p.modern) + '</span>' : '<em style="color:var(--fg-dim)">nepromenjen</em>') + '</dd>' +
         '<dt>Tip</dt><dd>' + META.types[p.type].icon + ' ' + esc(META.types[p.type].label) + '</dd>' +
         '<dt>Lokacija</dt><dd>' + esc(p.country) + (p.region ? '<br><span style="color:var(--fg-dim)">' + esc(p.region) + '</span>' : '') + '</dd>' +
         '<dt>Koordinate</dt><dd class="d-coord">' + coordText(p) + '<br>' + dms(p.lat, true) + ' &nbsp; ' + dms(p.lon, false) + '</dd>' +
-        '<dt>Prvi pisani trag</dt><dd>' + esc(p.attested) + '</dd>' +
+        '<dt>Prvi pisani trag</dt><dd data-lat>' + esc(p.attested) + '</dd>' +
         '<dt>Period</dt><dd>' + esc(p.period) + '</dd>' +
       '</dl>' +
       '<div class="d-section-title">Etimologija i kritička beleška</div>' +
       '<p class="d-etym">' + esc(p.etym) + '</p>' +
       '<div class="d-section-title">Izvori i literatura</div>' +
-      '<ul class="d-src">' + p.src.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
+      '<ul class="d-src" data-lat>' + p.src.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
       '<div class="d-links">' +
-        '<a href="https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=11/' + p.lat + '/' + p.lon + '" target="_blank" rel="noopener">OpenStreetMap</a>' +
-        '<a href="https://www.google.com/maps/search/?api=1&query=' + p.lat + ',' + p.lon + '" target="_blank" rel="noopener">Google Maps</a>' +
+        '<a href="https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=11/' + p.lat + '/' + p.lon + '" target="_blank" rel="noopener" data-lat>OpenStreetMap</a>' +
+        '<a href="https://www.google.com/maps/search/?api=1&query=' + p.lat + ',' + p.lon + '" target="_blank" rel="noopener" data-lat>Google Maps</a>' +
         '<a href="https://sr.wikipedia.org/w/index.php?search=' + wikiQ + '" target="_blank" rel="noopener">Vikipedija</a>' +
       '</div>';
 
@@ -231,7 +231,14 @@
   var qEl = $('#q'), qTimer;
   qEl.addEventListener('input', function () {
     clearTimeout(qTimer);
-    qTimer = setTimeout(function () { state.q = qEl.value.trim().toLowerCase(); apply(); }, 160);
+    qTimer = setTimeout(function () {
+      // Baza je pisana latinicom, pa se ćirilični upit prevodi pre poređenja —
+      // inače pretraga ne bi radila u ćiriličnom prikazu.
+      var q = qEl.value.trim();
+      if (window.HIDROTOP_PISMO) q = window.HIDROTOP_PISMO.uLatinicu(q);
+      state.q = q.toLowerCase();
+      apply();
+    }, 160);
   });
 
   function matches(p) {
@@ -320,12 +327,12 @@
       rows.forEach(function (p) {
         var lk = META.links[p.link];
         html += '<tr data-id="' + p.id + '">' +
-          '<td class="nm">' + esc(p.name) + (p.local && p.local !== p.name ? '<br><span style="color:var(--fg-dim);font-weight:400">' + esc(p.local) + '</span>' : '') + '</td>' +
-          '<td>' + (p.modern ? esc(p.modern) : '<span style="color:#5c6473">—</span>') + '</td>' +
+          '<td class="nm" data-lat>' + esc(p.name) + (p.local && p.local !== p.name ? '<br><span style="color:var(--fg-dim);font-weight:400">' + esc(p.local) + '</span>' : '') + '</td>' +
+          '<td>' + (p.modern ? '<span data-lat>' + esc(p.modern) + '</span>' : '<span style="color:#5c6473">—</span>') + '</td>' +
           '<td>' + META.types[p.type].icon + ' ' + esc(p.type) + '</td>' +
           '<td>' + esc(p.country) + '<br><span style="color:var(--fg-dim)">' + esc(p.region) + '</span></td>' +
           '<td class="co">' + coordText(p) + '</td>' +
-          '<td>' + esc(p.attested) + '<br><span style="color:var(--fg-dim)">' + esc(p.period) + '</span></td>' +
+          '<td><span data-lat>' + esc(p.attested) + '</span><br><span style="color:var(--fg-dim)">' + esc(p.period) + '</span></td>' +
           '<td class="et"><span class="tag" style="background:' + lk.color + '22;color:' + lk.color + '">' + esc(lk.short) + '</span><br>' +
             esc(p.etym.length > 230 ? p.etym.slice(0, 230).replace(/\s\S*$/, '') + '…' : p.etym) + '</td>' +
         '</tr>';

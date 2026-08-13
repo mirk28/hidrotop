@@ -16,14 +16,20 @@
   <div class="brand">
     <span class="brand-mark">◈</span>
     <div>
-      <h1>SRB&#8209;ONOMASTICON</h1>
-      <p>Toponimi, hidronimi i oronimi sa korenima <em>srb&#8209; / serb&#8209; / sarb&#8209; / sorb&#8209; / sard&#8209; / serv&#8209; / zerv&#8209;</em></p>
+      <h1 data-lat>SRB&#8209;ONOMASTICON</h1>
+      <p>Toponimi, hidronimi i oronimi sa korenima <em data-lat>srb&#8209; / serb&#8209; / sarb&#8209; / sorb&#8209; / sard&#8209; / serv&#8209; / zerv&#8209;</em></p>
     </div>
   </div>
-  <div class="viewswitch" role="tablist">
-    <button id="tab-map" class="active" role="tab">Karta</button>
-    <button id="tab-table" role="tab">Tabele</button>
-    <button id="tab-about" role="tab">Metodologija</button>
+  <div class="topright">
+    <div class="viewswitch" role="tablist">
+      <button id="tab-map" class="active" role="tab">Karta</button>
+      <button id="tab-table" role="tab">Tabele</button>
+      <button id="tab-about" role="tab">Metodologija</button>
+    </div>
+    <div id="pismo" class="viewswitch scriptswitch" data-lat role="group" aria-label="Pismo">
+      <button type="button" data-pismo="cyr" lang="sr-Cyrl" title="Ћирилица">Ћир</button>
+      <button type="button" data-pismo="lat" lang="sr-Latn" title="Latinica">Lat</button>
+    </div>
   </div>
 </header>
 
@@ -113,7 +119,7 @@
 
     <div class="panel export">
       <span class="fieldlabel">Izvoz filtriranog skupa</span>
-      <div class="btnrow">
+      <div class="btnrow" data-lat>
         <button id="exp-csv">CSV</button>
         <button id="exp-json">JSON</button>
         <button id="exp-geojson">GeoJSON</button>
@@ -162,5 +168,6 @@
 <script src="js/data-varijante.js"></script>
 <script src="js/data-ras.js"></script>
 <script src="js/app.js"></script>
+<script src="js/translit.js"></script>
 </body>
 </html>
