@@ -2,15 +2,41 @@
 
 Interaktivna svetska karta i baza toponima, hidronima i oronima izvedenih iz četiri slovenska etnonima,
 sa paleobalkanskim slojem, arhaizirajućim egzonimima i raškim korpusom, i sa kritičkom etimološkom
-analizom svakog naziva.
+analizom svakog naziva — **izvedenom dvaput, po jednom za svaki model porekla**.
 
-**578 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+**581 unos · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+
+### Dva modela, jedna baza
+
+Rasprava o poreklu Srba i Slovena na Balkanu vodi se između dva modela. Ova baza ne presuđuje između
+njih nego oba primenjuje na istu građu, do kraja, pa se razlika može izmeriti umesto prepričavati:
+
+- **Migracionistički model** — Sloveni dolaze na Balkan u VI i VII veku sa severa, a Srbi se pod tim
+  imenom prvi put nesporno javljaju 631. kod Fredegara. Sve starije od tog datuma što zvuči srpski
+  jeste homonimija dok se ne dokaže drugačije. Većinsko stanovište struke.
+- **Kontinuitetni (autohtonistički) model** — stanovništvo Balkana i Podunavlja je od mezolita
+  neprekinuto, seobe su bile promena imena i vlasti a ne smena naroda, a slovensko ime i jezik šire se
+  iz podunavsko-balkanskog jezgra ka severu i istoku. Antičke potvrde na `serb-` zato su građa, a ne šum.
+  Manjinsko stanovište.
+
+Zato svaki naziv može nositi **dve ocene**: polje `link` nosi ocenu po migracionističkom modelu, polje
+`linkAuto` po kontinuitetnom. Gde drugog polja nema, oba modela naziv čitaju isto — a to je slučaj za
+veliku većinu unosa, jer Zerbst, Wrocław i Ras Šamra ne zavise od datuma seoba. Razilaženje je
+usredsređeno na jedan sloj, **antičke potvrde starije od 631**, i tamo se vodi cela rasprava:
+Ptolomejev `Σέρβινον` u Panoniji, stanica na Savi sa četiri različita zapisa, Plinijevi *Serbi*,
+*Zeriuani* Bavarskog geografa. Prekidač **Boja markera** prebacuje kartu sa jedne ose na drugu, pa je
+sporni sloj vidljiv kao razlika između dve slike.
+
+Dve ocene nisu „tačna i netačna", ali nisu ni dva jednako potvrđena stanovišta. Baza to razlikovanje
+beleži izričito: migracionistički model je većinski, a kontinuitetni ima jaka mesta (antičke potvrde
+imena, neprekinuta hidronimija, populacijski kontinuitet u arheogenetici) i jedno slabo koje se ne
+prećutkuje — u obilnoj antičkoj epigrafiji Gornje Mezije i Dardanije nema slovenskih jezičkih tragova.
 
 Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju različitim bojama:
 
 | Porodica | Koreni | Unosa | Boja |
 |---|---|---|---|
-| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 225 | zlatna |
+| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `zeriuan-` `sueb-` `suav-` `sebr-` `pasrb-` | 228 | zlatna |
 | **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 50 | zelena |
 | **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 58 | tirkizna |
 | **ANT** | `ant-` `anti-` `ante-` | 17 | ljubičasta |
@@ -24,8 +50,14 @@ grane te trijade su u bazi, a uz njih i `SRB` — ime jednog konkretnog naroda, 
 *unutar* tog okvira, nikada umesto njega. Hijerarhija je potvrđena iz tri nezavisna pravca: Fredegar 631.
 godine naziva Samove podanike *Winidi*, a Drvanove *Surbi*; Ajnhard oko 830. navodi *Sorabi* kao jedno od
 četiri plemena pod krovnim imenom *Sclavi*; isti Ptolomej beleži i Οὐενέδαι na Visli i Σέρβοι iza Volge,
-a ista Tabula Peutingeriana pominje *Venedi* dvaput, a Srbe nijednom. Odatle i hronologija: *Venedi* od
-I veka, *Anti* i *Sclaveni* od VI, *Surbi* od VII.
+a ista Tabula Peutingeriana pominje *Venedi* dvaput, a Srbe nijednom.
+
+Odatle hronologija *prvih pomena*: *Venedi* od I veka, *Anti* i *Sclaveni* od VI, *Surbi* od VII — i tu
+se dva modela razilaze u onome što iz nje sledi. Migracionistički je čita kao hronologiju samih naroda.
+Kontinuitetni je čita kao hronologiju franačkih i vizantijskih kancelarija i suprotstavlja joj Ptolomejev
+`Σέρβινον` iz II veka i *Zeriuani* Bavarskog geografa — jedini izvor koji izričito kaže da iz jednog
+kraljevstva potiču svi slovenski narodi. Asimetrija na Tabuli je stvarna i baza je beleži kao takvu, ali
+sa napomenom o dokaznoj vrednosti: reč je o putnoj karti, koja narode ne popisuje sistematski.
 
 ### Suebi, Suavi i etimološka rodbina \*sьrbъ
 
@@ -74,6 +106,12 @@ Niz `ras-` nije jedan koren nego **najmanje četiri nezavisna**, i porodica post
 - **Indoevropsko \*`ros-`** „rosa, vlaga" (`unrelated`). Hidronimski koren koji daje Rasinu, istarsku
   Rašu (ant. *Arsia*), Ptolomejevo `Ῥᾶ` za Volgu, vedsku *Rasā* i litavsko *rasà*.
 
+Porodica postoji zato da se svaki od četiri korena može oceniti zasebno, a ne da se ceo niz brani ili
+obara zajedno. Izjednačenje Rašana sa Etrurcima, koje od Volanjskog (1846) preko Bilbije (1984) do Pešića
+i Luković-Pjanović zastupa autohtonistička literatura, ovde stoji kao imenovana teza — sa svojim
+navodima i sa protivnalazima, pa čitalac ne mora da se osloni na tuđ zaključak. Vredi zabeležiti i da
+kontinuitetni model ne stoji ni pada sa njom: on počiva na potvrdama imena *Srb*, a ne na Etrurcima.
+
 Polje `link` u ovoj porodici meri vezu sa **raškim** kompleksom kao referentnim imenom. Najkorisniji
 kontrolni primer su **Reti**: Livije prenosi predanje da su bili Etrurci potisnuti u Alpe, i to se
 predanje — jedinstveno među antičkim vestima o srodstvu naroda — obistinilo. Razlika u odnosu na sve
@@ -84,8 +122,9 @@ uporediti, i oni se slažu.
 
 Porodice `ARH` i `PAL` ne pripadaju Jordanesovom okviru i postoje zbog jedne jedine razlike, koja je
 najvažnija u celoj bazi. Imena poput *Tribali*, *Mizijci* i *Dardanci* stižu do savremene rasprave o
-Srbima **dvama potpuno nepovezanim putevima**, a njihovo spajanje proizvodi tvrdnju da Srbi potiču
-od Tribala:
+Srbima **dvama različitim putevima**, jednim stvarnim i jednim književnim, a njihovo spajanje proizvodi
+tvrdnju da Srbi potiču od Tribala. Oko toga se, vredi reći, oba modela slažu: ni jedan ni drugi iz
+aticizma ne izvodi poreklo.
 
 - **`ARH` — arhaizirajuća upotreba.** Vizantijska aticizirajuća istoriografija svesno oblači savremene
   narode u klasična imena: Halkokondil i Kritovul Srbe zovu *Τριβαλλοί*, Ana Komnina i Honijat Bugare
@@ -96,20 +135,25 @@ od Tribala:
   **Privilegia Illyrica** (1690–95) pod kojima su Srbi službeno *Natio Illyrica*, *Illyrische
   Hofdeputation* (1745), Napoleonove Ilirske provincije, Kraljevinu Iliriju (1816–49) i ilirski pokret.
 - **`PAL` — stvarni narodi.** Tribali, Dardanci, Mezi, Iliri, Dačani i Peonci bili su gvozdenodopski
-  narodi čija je sudbina bila **romanizacija** severno od Jirečekove linije i helenizacija južno od nje.
-  Njihovi jezički potomci su Vlasi i Aromuni, delimično i Albanci — ne Sloveni. Presudan negativan dokaz
-  je supstratni rečnik: rumunski i albanski dele oko stotinu reči paleobalkanskog porekla
-  (*brad / bredh*, *vatră / vatër*), a u srpskom takvog sloja nema.
-- **Ono što jeste kontinuitet je toponimijsko.** Naissus → Niš, Scupi → Skopje, Ulpiana → Lipljan,
-  Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid. Svaki od tih prelaza fonetski je
-  moguć samo preko romanskog ili grčkog posrednika. Kontrolni primeri potvrđuju pravilo sa druge strane:
-  tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo, Bylazora → Veles).
+  narodi. Po migracionističkom čitanju njihova sudbina bila je **romanizacija** severno od Jirečekove
+  linije i helenizacija južno od nje, jezički potomci su Vlasi i Aromuni, delimično i Albanci, a presudan
+  negativan dokaz je supstratni rečnik: rumunski i albanski dele oko stotinu reči paleobalkanskog porekla
+  (*brad / bredh*, *vatră / vatër*), a u srpskom takvog sloja nema. Po kontinuitetnom čitanju
+  romanizacija je bila gradska i upravna a ne seoska, pa su ti narodi većim delom ostali na mestu; taj
+  odgovor je u struci sporan i baza ga tako i označava.
+- **Toponimijski kontinuitet je nesporan; spor je o posredniku.** Naissus → Niš, Scupi → Skopje,
+  Ulpiana → Lipljan, Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid. Migracionistički
+  model između antike i Slovena traži romanske ili grčke govornike, jer *Astibo > \*Stibus > Štip*
+  neposredno od Peonaca nije fonetski moguće; kontinuitetni ne traži nikoga. Kontrolni primeri suze polje
+  spora sa druge strane: tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo,
+  Bylazora → Veles) — dakle prenosila ga je zajednica koja je na mestu ostala, ma kojim jezikom govorila.
 
 Unosi porodice PAL nose i dodatno polje **`group`** — jezičku pripadnost (ilirska, tračka, dačko-getska,
 keltska, pajonska, grčka, romanska, neutvrđena) — po kojoj se karta može posebno filtrirati.
 
 Svaki unos je klasifikovan i prema tome da li je stvarno izveden iz etnonima ili je u pitanju homonimija —
-što je i glavni rezultat: **preko trećine svih naziva nema nikakve veze sa odgovarajućim etnonimom**.
+i to je nalaz oko koga se **oba modela slažu**: preko trećine svih naziva nema nikakve veze sa
+odgovarajućim etnonimom, ni po jednom čitanju.
 Kod porodice SRB izvor zabune je latinski `sorbus` (oskoruša), rimsko ime `Servius`, persijsko `sar-`
 („čelo") i lidijski `Sfard`; kod porodice VEN keltski pridev \*`vindo-` „beo" (Vindobona → Beč,
 Vindonissa → Windisch, Vindolanda) i britski apelativ `venta` „polje, tržište" (Winchester, Caerwent);
@@ -154,7 +198,7 @@ izvora, plus linkovi ka OpenStreetMap-u, Google Maps-u i Vikipediji.
 Oblik markera označava tip objekta, a boja se prebacuje između dve analitičke ose (prekidač
 **Boja markera** u levoj traci):
 
-| Režim „po porodici" | | Režim „po vezi" | | Oblik | Tip |
+| Režim „po porodici" | | Režimi „po vezi" (mig. i kont.) | | Oblik | Tip |
 |---|---|---|---|---|---|
 | zlatna — SRB | | zelena — potvrđena veza | | krug | toponim |
 | tirkizna — VEN | | plava — verovatna veza | | romb | hidronim |
@@ -163,14 +207,18 @@ Oblik markera označava tip objekta, a boja se prebacuje između dve analitičke
 | siva — ARH | | violet — arhaizirajući egzonim | | isprekidani krug | etnonim |
 | terakota — PAL | | | | | |
 | zelena — RAS | | | | | |
-| šupalj marker — homonimija | | | | | |
+| šupalj marker — homonimija po oba modela | | | | | |
 
-Podrazumevani režim je „po porodici". U njemu se **šupljim markerom** i dalje izdvajaju imena koja samo
-zvuče slično, pa su obe ose vidljive istovremeno.
+Podrazumevani režim je „po porodici". U njemu se **šupljim markerom** izdvajaju imena koja samo zvuče
+slično — i to samo ona koja tako čitaju **oba** modela, jer ime oko koga se modeli ne slažu ostaje puno.
+Druga dva režima boje istu kartu po dve ose ocene, pa je prebacivanje između njih najbrži način da se
+vidi gde se modeli razilaze.
 
-**Filteri** — po porodici etnonima, kategoriji, vezi sa etnonimom, tipu objekta, jezičkoj pripadnosti
-(samo paleobalkanski sloj), korenu i periodu prvog pomena, uz punotekstualnu pretragu koja obuhvata i
-tekst etimologije i spisak izvora. Filteri se kombinuju.
+**Filteri** — po porodici etnonima, kategoriji, vezi sa etnonimom (zasebno po svakom od dva modela),
+tipu objekta, jezičkoj pripadnosti (samo paleobalkanski sloj), korenu i periodu prvog pomena, uz
+punotekstualnu pretragu koja obuhvata oba čitanja etimologije i spisak izvora. Filteri se kombinuju, pa
+se ukrštanjem dve ose izdvajaju upravo sporni nazivi — na primer „nepovezano" po prvoj i „verovatna
+veza" po drugoj osi.
 
 **Tabele** — isti podaci, grupisani prvo po porodici etnonima, pa unutar nje po četiri tražene
 geografsko-istorijske kategorije (plus dodatak za dijasporu), sa sortiranjem po svakoj koloni.
@@ -265,14 +313,24 @@ Aplikacija u pregledaču nema zavisnosti; jedina razvojna zavisnost je `jsdom`, 
   attested: 'X–XI vek (…)',         // prvi pisani trag
   period: 'Rani srednji vek',       // Antika | Kasna antika | Rani srednji vek |
                                     // Srednji vek | Novi vek | Moderno doba
-  etym: '…',                        // etimološka analiza i kritička beleška
+  etym: '…',                        // analiza po migracionističkom modelu
   link: 'disputed',                 // direct | probable | disputed | unrelated | literary
+  linkAuto: 'probable',             // OPCIONO, iste vrednosti: ocena po kontinuitetnom
+                                    // modelu; ako se izostavi, jednaka je polju `link`
+  etymAuto: '…',                    // OPCIONO: drugo čitanje istog naziva
   conf: 'visoka',                   // pouzdanost LOKACIJE i identifikacije
   src: ['…']                        // izvori i literatura
 }
 ```
 
-Polje `link` je glavna analitička osa i odgovara na pitanje da li naziv ima veze sa etnonimom. Vrednost
+Polja `link` i `linkAuto` su dve glavne analitičke ose i odgovaraju na isto pitanje — da li naziv ima
+veze sa etnonimom — po dve različite pretpostavke o poreklu. `linkAuto` se dopisuje **samo tamo gde se
+modeli stvarno razilaze**; provera integriteta odbija zapis u kome je jednak polju `link` ili u kome stoji
+bez obrazloženja u `etymAuto`, jer takav zapis ništa ne dodaje. Obrnuto je dopušteno: `etymAuto` može
+stajati sam, za nazive oko kojih se modeli slažu u oceni a razilaze u tome šta iz naziva sledi (DAI 32 i
+„Bojki").
+
+Vrednost
 `literary` je uvedena zbog porodice ARH: za *Τριβαλλοί* kao ime za Srbe podjednako je pogrešno reći
 „potvrđena veza" (pripisalo bi etničku sadržinu koju taj naziv nema) i „nepovezano" (zanemarilo bi da je
 vekovima bio zvanično ime jednog naroda).
@@ -291,8 +349,8 @@ node tools/build-report.js
 ```
 
 Generator prvo proverava integritet baze — jedinstvenost identifikatora, ispravnost koordinata, i da li
-se svaka vrednost polja `family`, `cat`, `type`, `link`, `conf`, `period`, `root` i (ako postoji) `group`
-može razrešiti u `core.js`. Ako nešto ne valja, ispisuje spisak problema i prekida rad, pa aplikacija ne može da se nađe
+se svaka vrednost polja `family`, `cat`, `type`, `link`, `conf`, `period`, `root` i (ako postoje)
+`group` i `linkAuto` može razrešiti u `core.js`. Ako nešto ne valja, ispisuje spisak problema i prekida rad, pa aplikacija ne može da se nađe
 u stanju sa neispravnim zapisom. Filtere i sve brojače aplikacija gradi sama iz podataka, pa nikakve
 druge izmene nisu potrebne.
 
@@ -304,19 +362,25 @@ npm run check
 
 `tools/smoke-test.js` učitava `index.html` i sve skripte u jsdom, sa minimalnim Leaflet stubom, pa
 proverava da se markeri iscrtaju za svaki zapis, da svih sedam porodica i svih pet vrednosti polja `link`
-imaju zapise i da se iscrtaju u oba režima boje, da filteri (uključujući jezičku pripadnost) i pretraga
-sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `order` iz `core.js`, i da
-detaljni panel radi za svaku porodicu. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
+imaju zapise i da se iscrtaju u sva tri režima boje, da filteri (uključujući jezičku pripadnost i drugu
+osu ocene) i pretraga sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `order`
+iz `core.js`, i da detaljni panel radi za svaku porodicu. Za drugu osu proverava i da se marker naziva sa
+dve ocene stvarno preboji kad se režim promeni — inače bi treći režim bio kopija drugog — i da panel
+prikaže obe ocene i oba čitanja, a da zapis sa jednom ocenom ne dobije napomenu o dva modela. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
 ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
 stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
-da povratni prolaz vrati tačno original i — najvažnije — da svih 578 naziva u tabeli stoji doslovno
+da povratni prolaz vrati tačno original i — najvažnije — da svih 581 naziv u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 
 ---
 
 ## Ograničenja i upozorenje
 
-Ovo je istraživački alat, ne konačan naučni katalog. Koordinate antičkih i neubiciranih lokaliteta
+Ovo je istraživački alat, ne konačan naučni katalog, i ne presuđuje između dva modela porekla — ne treba
+ga citirati kao da presuđuje. Dve ocene uz naziv nisu „tačna i netačna" nego dve dosledno izvedene
+posledice dve pretpostavke; ko iz baze izvodi zaključak, mora da izabere pretpostavku i to kaže.
+
+Koordinate antičkih i neubiciranih lokaliteta
 (Gordoservon, Ptolomejevi *Serboi*, Bela Srbija) predstavljaju najprihvaćeniju naučnu pretpostavku, a ne
 merenje, i označene su niskom pouzdanošću. Mikrotoponimi iz katastara i osmanskih deftera navedeni su
 reprezentativnim tačkama jer ih ima previše za pojedinačno kartiranje. Nekoliko unosa iz Albanije,
