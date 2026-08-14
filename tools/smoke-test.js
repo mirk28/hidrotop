@@ -284,6 +284,52 @@ ok(JSON.stringify(linkLegendOrder) === JSON.stringify(wantedLinkLegend),
 $('#colormode').querySelector('button[data-mode="family"]').dispatchEvent(
   new window.MouseEvent('click', { bubbles: true }));
 
+/* --- 4b. Druga osa: ocena po kontinuitetnom modelu --- */
+const linkAutoOf = p => p.linkAuto || p.link;
+const DIVERGENT = window.HIDROTOP.places.filter(p => p.linkAuto && p.linkAuto !== p.link);
+ok(DIVERGENT.length > 0, 'nijedan zapis ne nosi linkAuto — druga osa nema šta da prikaže');
+ok(META.models && META.models.mig && META.models.cont,
+  'core.js ne definiše oba modela u meta.models');
+
+$('#colormode').querySelector('button[data-mode="linkauto"]').dispatchEvent(
+  new window.MouseEvent('click', { bubbles: true }));
+ok($('#legend-title').textContent.includes('kontinuitetnom'),
+  `legenda ne prelazi na kontinuitetni model: "${$('#legend-title').textContent}"`);
+const autoLegendOrder = [...$('#legend-list').querySelectorAll('li')].map(li => li.textContent.trim());
+ok(JSON.stringify(autoLegendOrder) === JSON.stringify(wantedLinkLegend),
+  `redosled legende po kontinuitetnom modelu je ${autoLegendOrder.join(' | ')}`);
+ok(!created.markers.some(m => m.icon.html.includes('hollow')),
+  'šupljih markera ne sme biti u režimu po kontinuitetnom modelu');
+// Boja markera se stvarno menja tamo gde se modeli razilaze — inače bi treći
+// režim bio kopija drugog i razlika se ne bi videla na karti.
+{
+  const p = DIVERGENT[0];
+  const m = created.markers.find(x => x.placeRef && x.placeRef.id === p.id);
+  ok(m && m.icon.html.includes(META.links[p.linkAuto].color),
+    `marker "${p.id}" ne koristi boju ocene po kontinuitetnom modelu`);
+}
+$('#colormode').querySelector('button[data-mode="family"]').dispatchEvent(
+  new window.MouseEvent('click', { bubbles: true }));
+
+// Filter druge ose ima sopstvene brojače, izvedene preko podrazumevane vrednosti.
+const autoChips = [...window.document.querySelectorAll('.chip[data-key="linkAuto"]')];
+ok(autoChips.length === LINKS.length,
+  `filter kontinuitetnog modela ima ${autoChips.length} dugmadi, očekivano ${LINKS.length}`);
+for (const chip of autoChips) {
+  const k = chip.dataset.val;
+  const expected = window.HIDROTOP.places.filter(p => linkAutoOf(p) === k).length;
+  ok(chip.textContent.includes(String(expected)),
+    `dugme "${k}" prikazuje "${chip.textContent.trim()}", očekivano ${expected}`);
+  if (!expected) continue;
+  chip.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  ok(created.markers.length === expected,
+    `filter kontinuitetnog modela "${k}": na karti ${created.markers.length}, očekivano ${expected}`);
+  const rows = window.document.querySelectorAll('#tablewrap tr[data-id]').length;
+  ok(rows === expected, `filter kontinuitetnog modela "${k}": u tabeli ${rows} redova, očekivano ${expected}`);
+  chip.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+}
+ok(created.markers.length === N, 'poništavanje filtera kontinuitetnog modela ne vraća sve unose');
+
 /* --- 5. Filtriranje po porodici sužava kartu i tabelu --- */
 for (const f of FAMS) {
   const chip = famChips.find(c => c.dataset.val === f);
@@ -329,6 +375,32 @@ for (const f of FAMS) {
   ok(detail.includes(p.name), `detaljni panel ne prikazuje "${p.name}"`);
   ok(detail.includes(META.families[f].label), `detaljni panel ne prikazuje porodicu za "${p.name}"`);
 }
+// Kod naziva sa dve ocene panel mora prikazati obe i oba čitanja; inače bi
+// kontinuitetno čitanje postojalo u podacima a nigde se ne videlo.
+{
+  const p = DIVERGENT.find(x => x.etymAuto) || DIVERGENT[0];
+  const row = $(`#tablewrap tr[data-id="${p.id}"]`);
+  ok(row, `nema reda u tabeli za "${p.id}"`);
+  if (row) {
+    row.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    const d = $('#detail').textContent;
+    for (const k of [p.link, p.linkAuto]) {
+      ok(d.includes(META.links[k].label),
+        `panel (${p.id}) ne prikazuje ocenu "${k}"`);
+    }
+    ok(d.includes(p.etym.slice(0, 40)), `panel (${p.id}) ne prikazuje migracionističko čitanje`);
+    if (p.etymAuto) {
+      ok(d.includes(p.etymAuto.slice(0, 40)), `panel (${p.id}) ne prikazuje kontinuitetno čitanje`);
+    }
+    ok($('#detail').querySelector('.d-two-models'), `panel (${p.id}) ne javlja da naziv nosi dve ocene`);
+  }
+  // Tamo gde druge ocene nema, panel ostaje kakav je bio — jedno čitanje.
+  const jedno = window.HIDROTOP.places.find(x => !x.linkAuto && !x.etymAuto);
+  $(`#tablewrap tr[data-id="${jedno.id}"]`).dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  ok(!$('#detail').querySelector('.d-two-models'),
+    `panel (${jedno.id}) javlja dve ocene, a zapis nosi samo jednu`);
+}
+
 // Paleobalkanski zapisi nose i jezičku pripadnost, koja mora stići do panela.
 const withGroup = window.HIDROTOP.places.find(p => p.group);
 const groupRow = $(`#tablewrap tr[data-id="${withGroup.id}"]`);
@@ -345,6 +417,12 @@ for (const f of FAMS) {
     `odeljak Metodologija ne pominje porodicu "${f}"`);
 }
 const about = $('#aboutwrap').textContent;
+ok(about.includes('Dva modela, jedna baza'), 'nedostaje uvodni odeljak o dva modela');
+ok(about.includes(META.models.cont.label) && about.includes(META.models.mig.label),
+  'odeljak Metodologija ne imenuje oba modela');
+ok(about.includes('Arheogenetika'), 'nedostaje odeljak o arheogenetici');
+ok(about.includes('genetika datuje ljude'),
+  'odeljak o arheogenetici ne kazuje granicu tog dokaza');
 ok(about.includes('Aticizirajuća konvencija'), 'nedostaje odeljak o aticizirajućoj konvenciji');
 ok(about.includes('Jirečekova linija'), 'nedostaje odeljak o Jirečekovoj liniji');
 ok(about.includes('Arhaizirajuća zamka'), 'nedostaje stavka o arhaizirajućoj zamci u spisku grešaka');
@@ -463,7 +541,8 @@ function izveštaj() {
     console.error(`Smoke test: ${failures.length} problema\n  ` + failures.join('\n  '));
     process.exit(1);
   }
-  console.log(`Smoke test: prošao — ${N} unosa, ${FAMS.length} porodica, ${LINKS.length} vrednosti veze, ` +
-    `${groupChips.length} jezičkih pripadnosti, oba režima boje, filteri, tabele, detaljni panel, ` +
+  console.log(`Smoke test: prošao — ${N} unosa, ${FAMS.length} porodica, ${LINKS.length} vrednosti veze na ` +
+    `dve ose (${DIVERGENT.length} naziva sa dve ocene), ${groupChips.length} jezičkih pripadnosti, ` +
+    `sva tri režima boje, filteri, tabele, detaljni panel, ` +
     `oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) i fioka na uskom ekranu.`);
 }
