@@ -4,7 +4,7 @@ Interaktivna svetska karta i baza toponima, hidronima i oronima izvedenih iz če
 sa paleobalkanskim slojem, arhaizirajućim egzonimima i raškim korpusom, i sa kritičkom etimološkom
 analizom svakog naziva.
 
-**593 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+**595 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
 
 Uživo na **[srb.do.rs](https://srb.do.rs/)**.
 
@@ -12,7 +12,7 @@ Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju razli
 
 | Porodica | Koreni | Unosa | Boja |
 |---|---|---|---|
-| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 238 | zlatna |
+| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 240 | zlatna |
 | **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 50 | zelena |
 | **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 60 | tirkizna |
 | **ANT** | `ant-` `anti-` `ante-` | 17 | ljubičasta |
@@ -251,7 +251,7 @@ js/data-anti.js             # ANT · Anti (Ἄνται) (17)
 js/data-slaveni.js          # SLAV · Sclaveni / Sklavini / Slověne / Ṣaqāliba (64)
 js/data-arhaizmi.js         # ARH  · arhaizirajući egzonimi i ilirsko ime u upravi (44)
 js/data-paleobalkan.js      # PAL  · paleobalkanski narodi i izvedena geografija (120)
-js/data-varijante.js        # SRB · sueb-/suav- grupa, rodbina *sьrbъ, grafije, recepcija 1519–1696, dosije Suavi (52)
+js/data-varijante.js        # SRB · sueb-/suav- grupa, rodbina *sьrbъ, grafije, recepcija 1519–1696, dosije Suavi (54)
 js/data-ras.js              # RAS  · raški kompleks, etrursko Rasna, semitsko raʾs, ie. *ros- (50)
 js/app.js                   # karta, filteri, tabele, izvoz
 js/translit.js              # preslovljavanje lat↔ćir sa zaštitom stranih oblika
@@ -328,7 +328,7 @@ sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `o
 detaljni panel radi za svaku porodicu. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
 ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
 stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
-da povratni prolaz vrati tačno original i — najvažnije — da svih 593 naziva u tabeli stoji doslovno
+da povratni prolaz vrati tačno original i — najvažnije — da svih 595 naziva u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 
 ---

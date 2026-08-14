@@ -109,7 +109,7 @@ window.HIDROTOP.places.push(
   lat: 51.8300, lon: 11.3000, attested: '568. (Grgur iz Tura: Suavos et alias gentes); Anali iz Meca 748; Fuldski anali 852.', period: 'Rani srednji vek',
   etym: 'Narod po kome je Švapska župa dobila ime. Grgur iz Tura beleži da su Franci 568. u prostor koji su Sasi napustili odlazeći sa Langobardima u Italiju naselili Suavos et alias gentes; Vidukind ih zove Suavi Transbadani, Švabi preko Bode, i dodaje da imaju drugačije zakone od ostalih Sasa. Za ovu bazu unos je važan zbog jedne pojedinosti: Severni Švabi su živeli u neposrednom susedstvu Srba na Saali kroz čitav rani srednji vek, dva i po veka, i nijedan franački pisac ih nikada ne pomeša. Fredegar razlikuje Surbe, Ajnhard razlikuje Sorabe, otonske povelje razlikuju Švapsku župu od Serimunta. Savremenici su, dakle, savršeno jasno videli da su to dva naroda; izjednačenje je posao potonjih vekova.',
   link: 'unrelated', conf: 'srednja',
-  src: ['Grgur iz Tura, Historia Francorum IV–V', 'Widukind Korvejski, Res gestae Saxonicae', 'Annales Mettenses a. 748', 'Annales Fuldenses a. 852', 'Pavle Đakon, Historia Langobardorum']
+  src: ['Grgur iz Tura, Historia Francorum IV–V', 'Pavle Đakon, Historia Langobardorum II.6 („Suavos aliasque gentes in locis de quibus idem Saxones exierant posuerunt")', 'Widukind Korvejski, Res gestae Saxonicae', 'Annales Mettenses a. 748', 'Annales Fuldenses a. 852']
 },
 {
   id: 'e008', name: 'Serimunt (župa uz Cerbst)', local: 'pagus Serimunt', family: 'srb',
@@ -570,6 +570,30 @@ window.HIDROTOP.places.push(
   etym: 'NAJSNAŽNIJI OBLIK IZJEDNAČENJA I NJEGOVA PROVERA. Argument glasi: Suevi iz izvora nestaju oko 500, Slaveni se javljaju odmah potom na istom prostoru, a o njihovom doseljavanju nema nijedne vesti — dakle to su isti ljudi pod novim imenom. Kao postavka pitanja on je legitiman i vredniji od golog sazvučja, jer se poziva na hronologiju i na tišinu izvora. Provera ga, međutim, ne potvrđuje na jednom jedinom mestu na kome se može izvesti — na Labi i Saali, gde se oba imena mogu pratiti u istim kancelarijama. Suevi tu ne nestaju: Grgur iz Tura beleži da Franci 568. u opustelu saksonsku zemlju naseljavaju Suavos et alias gentes, Vidukind ih zna kao Suavi Transbadani sa posebnim pravom, Anali iz Meca ih pominju 748, Fuldski 852 — dakle dva i po veka posle pretpostavljenog nestanka, i to kao suseda Srba, ne kao njih (v. e007). Istovremeno Fredegar u istoj hronici i u istoj godini razlikuje Winide i Surbe (v. c001, v008), a otonske povelje razlikuju Švapsku župu od Serimunta (v. e006, e008). Tišina o doseljavanju je stvarna i zanimljiva, ali tišina nije podatak: iz nje se sme izvesti zahtev za objašnjenjem, a ne izjednačenje koje pisana građa istog prostora izričito obara. Vredi dodati i simetriju: ova teza je proizvod panslovenske politike XIX veka kao što je ilirska teza proizvod albanske (v. r043) — i obe se proveravaju istim merilom, jezičkom građom, koja je u ovom slučaju germanska (v. e017, e051).',
   link: 'unrelated', conf: 'srednja',
   src: ['Šembera, Západní Slované v pravěku (Vídeň 1868)', 'Kętrzyński, O Słowianach mieszkających niegdyś między Renem a Łabą', 'Grgur iz Tura, Historia Francorum IV–V', 'Widukind Korvejski, Res gestae Saxonicae; Annales Mettenses a. 748; Annales Fuldenses a. 852', 'Fredegarii Chronicon IV.48 i IV.68', 'Popowska-Taborska, Wczesne dzieje Słowian w świetle ich języka (1991)']
+},
+{
+  id: 'e053', name: 'Vicos Suavos — kuda su otišli panonski Suavi (568)',
+  local: 'Gepidos, Vulgares, Sarmatas, Pannonios, Suavos, Noricos', family: 'srb',
+  modern: 'severna Italija — langobardska sela',
+  type: 'etnonim', root: 'suav', cat: 4, country: 'Italija', region: 'Furlanija i Padska nizija; predstavna tačka Čedad (Cividale del Friuli)',
+  lat: 46.0942, lon: 13.4327,
+  attested: '568. (događaj); oko 790. (Pavle Đakon, Historia Langobardorum II.26: „Unde usque hodie eorum in quibus habitant vicos Gepidos, Vulgares, Sarmatas, Pannonios, Suavos, Noricos... appellamus")',
+  period: 'Rani srednji vek',
+  etym: 'ODGOVOR NA PITANJE „GDE SU SUEVI NESTALI". Nisu nestali — odvedeni su, i to je zapisano. Pavle Đakon nabraja narode koje je Alboin 568. poveo sa sobom iz Panonije u Italiju i dodaje da se u njegovo vreme, dva veka kasnije, sela u kojima žive još uvek zovu gepidskim, bugarskim, sarmatskim, panonskim, SUAVSKIM i noričkim. U istoj knjizi, dvadeset glava ranije, stoji i obrnut smer: pošto su Sasi otišli sa Alboinom, franački kraljevi Hlotar i Sigibert naselili su Suave i druge narode u zemlju koju su Sasi napustili (II.6) — a odatle Švapska župa i Severni Švabi severno od Harca (v. e006, e007). Jedne iste godine, dakle, jedan isti izvor beleži dva pomeranja Suava, u dva suprotna pravca i sa imenima vladara koji su ih izveli. Tvrdnja da oko 500. „Suevi nestaju a da se o seobi ništa ne zna" (v. e052) time gubi svoju premisu: o pomeranjima se zna, zapisana su, i ime je otišlo sa ljudima — u Italiju kao naziv sela, u Saksoniju kao naziv župe.',
+  link: 'unrelated', conf: 'niska',
+  src: ['Pavle Đakon, Historia Langobardorum II.6 i II.26 (MGH SS rer. Lang.)', 'Grgur iz Tura, Historia Francorum IV–V', 'Jordanes, Getica 273–274', 'Pohl, Die Awaren (1988)', 'Christie, The Lombards (1995)']
+},
+{
+  id: 'e054', name: 'Albis i Sala — voda starija od naselja',
+  local: 'Albis, Sala', family: 'srb',
+  modern: 'Laba i Saala',
+  type: 'hidronim', root: 'sorb', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt, Saala kod Merzeburga',
+  lat: 51.3550, lon: 11.9930,
+  attested: 'Albis od I veka (Strabon, Tacit, Plinije); Sala u franačkim izvorima od VIII veka; slovenski oikonimski sloj od IX–XII veka u ispravama',
+  period: 'Antika',
+  etym: 'SLOJEVITOST KAO DOKAZ, U SAMOM SREDIŠTU SRPSKOG KORPUSA. U zemlji koja je od VII veka srpska, dve najveće reke ne nose slovenska imena: Albis i Sala su pretslovenski, staroevropski i germanski hidronimi, zabeleženi vekovima pre prvog pomena Srba. Naselja su, naprotiv, gotovo sva slovenska, prepoznatljiva po sufiksima -itz i -ow (v. c006, c007). Taj raspored — stara voda, nova naselja — nije slučajan nego je uobičajen otisak stanovništva koje ulazi u već imenovan predeo: reke se preuzimaju od zatečenih, jer ih zna i onaj ko prolazi, a sela se imenuju iznova, jer ih pravi onaj ko ostaje. Za pitanje o Suebima to je merljiv nalaz: da je reč o jednom istom stanovništvu koje je samo promenilo ime u tuđim spisima, imenski sloj bi bio JEDAN, a on je dvostruk i po starosti i po jezičkoj pripadnosti. Isto pravilo drži i na jugu, gde su Sava, Drava i Drina pretslovenske a sela slovenska, i zato je u ovoj bazi hidronim uvek jači svedok od oikonima.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Eichler, Slawische Ortsnamen zwischen Saale und Neiße', 'Eichler–Walther, Historisches Ortsnamenbuch von Sachsen (2001)', 'Udolph, Namenkundliche Studien zum Germanenproblem (1994)', 'Greule, Deutsches Gewässernamenbuch (2014)', 'Herrmann, Die Slawen in Deutschland (1985)']
 }
 
 );
