@@ -78,6 +78,11 @@
   var STRANE_REČI = ('rascia rasciani rascie rasna rasnal rasneas rasenna ' +
     'suebi suebicum suevi suavi suavia semnones suiones ' +
     'surbi surbiorum sorabi sorabici sorabos zeriuani ' +
+    // panonski niz oko Ptolomejevog Σέρβινον i stanice na Savi
+    'serbinon serbinum serbitium seruitio servitii servitium altinom ' +
+    'certissa certissia jovallum berbis iazyges ravennatis cosmographia ' +
+    // rečenica Bavarskog geografa o Zeriuanima, koja se navodi u celini
+    'quod tantum est ut eo et cunctae gentes sclavorum sint originem sicut affirmant ducant ' +
     'servia serbia serboi servus servi sclavus sclavi sclaveni sclavonia ' +
     'sclavinia saqaliba veneti venedi venethi venetae enetoi antes antae ' +
     'naissus scupi ulpiana viminacium singidunum astibo stobi salona ' +
@@ -160,9 +165,35 @@
   // jesu, a rečenica oko njih prelazi u ćirilicu.
   var REČ = /[A-Za-zČčĆćĐđŠšŽž\u00C0-\u024F]+/g;
 
+  /* Niz slova spojen sa cifrom nije reč nego oznaka: haplogrupe (R1a, E-V13,
+   * I2a-CTS10228, PH908) i unutrašnje oznake zapisa (b061, e041). Takve oznake
+   * se citiraju kao oblici i ostaju latinicom — „И2а-ЦТС10228" ne znači ništa.
+   * Traži se po celoj grozdi vezanoj crticama, jer je u E-V13 slovo E odvojeno
+   * od cifre pa bi samo ono prešlo u ćirilicu i dalo mešavinu pisama. */
+  var GROZD = /[A-Za-z0-9-]/;
+
+  function jeOznaka(tekst, poč, kraj) {
+    var i = poč, j = kraj;
+    while (i > 0 && GROZD.test(tekst.charAt(i - 1))) i--;
+    while (j < tekst.length && GROZD.test(tekst.charAt(j))) j++;
+    return /\d/.test(tekst.slice(i, j));
+  }
+
+  /* Rimski brojevi se u srpskom ćiriličnom tekstu pišu latinicom — „II vek",
+   * ne „ИИ век". Provera ide pravim obrascem rimskog broja, a ne spiskom
+   * slova, da reči kao ILI ne bi upale u zaštitu. Izuzetak je samo jednoslovno
+   * „I", koje je u srpskom veznik i mnogo češće nego rimska jedinica. */
+  var RIMSKI = /^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
+
+  function jeRimskiBroj(reč) {
+    return reč !== 'I' && RIMSKI.test(reč);
+  }
+
   function uĆirilicu(tekst) {
     if (!tekst) return tekst;
-    return tekst.replace(REČ, function (w) {
+    return tekst.replace(REČ, function (w, poč, ceo) {
+      if (jeRimskiBroj(w)) return w;
+      if (jeOznaka(ceo, poč, poč + w.length)) return w;
       return jeSrpska(w) ? slova(w) : w;
     });
   }
