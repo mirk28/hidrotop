@@ -6,6 +6,8 @@ analizom svakog naziva.
 
 **578 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
 
+Uživo na **[srb.do.rs](https://srb.do.rs/)**.
+
 Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju različitim bojama:
 
 | Porodica | Koreni | Unosa | Boja |
