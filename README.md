@@ -4,7 +4,7 @@ Interaktivna svetska karta i baza toponima, hidronima i oronima izvedenih iz če
 sa paleobalkanskim slojem, arhaizirajućim egzonimima i raškim korpusom, i sa kritičkom etimološkom
 analizom svakog naziva.
 
-**589 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+**593 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
 
 Uživo na **[srb.do.rs](https://srb.do.rs/)**.
 
@@ -12,7 +12,7 @@ Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju razli
 
 | Porodica | Koreni | Unosa | Boja |
 |---|---|---|---|
-| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 234 | zlatna |
+| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 238 | zlatna |
 | **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 50 | zelena |
 | **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 60 | tirkizna |
 | **ANT** | `ant-` `anti-` `ante-` | 17 | ljubičasta |
@@ -64,6 +64,13 @@ srpskog imena. On ima tri dela, sa tri različite ocene veze:
   *Dalmatinci*), ali i njihova prva kritika — 1675. se izričito obaraju i izjednačenje Srba sa
   Vandalima i postojanje slovenskog runskog pisma. Disputacija se danas redovno pripisuje češkom
   jezuiti Georgiju Krugeriju († 1671), što je nemoguće; razgraničenje stoji u samom unosu.
+- **Dosije „Suavi".** Građa na kojoj počiva najozbiljniji oblik izjednačenja *Suebi* = *Srbi* =
+  *Sclavi*, izložena tako da se svaki korak može proveriti do rukopisa: Prokopijeva rečenica
+  *Σίσκιοί τε καὶ Σουάβοι — οὐχ οἱ Φράγγων κατήκοοι, ἀλλὰ παρὰ τούτους ἕτεροι* (I.15) i Kasiodorova
+  *provincia Suavia*; strana 589 Zeussovog dela iz 1837, koja se navodi kao potkrepa a zaključuje da
+  su ti Σουάβοι stanovnici provincije **Savia**; starovisokonemačko *Suâbo* kao kontrola za glasovni
+  zakon; i sam argument iz odsustva („gde *Suevi* nestanu, javljaju se *Slavi*"), uz labsko-saalsku
+  građu koja pokazuje da tamo Suevi ne nestaju nego se pominju do 852, pored Srba a ne kao Srbi.
 
 ### Zašto `ras-` ima svoju porodicu
 
@@ -244,7 +251,7 @@ js/data-anti.js             # ANT · Anti (Ἄνται) (17)
 js/data-slaveni.js          # SLAV · Sclaveni / Sklavini / Slověne / Ṣaqāliba (64)
 js/data-arhaizmi.js         # ARH  · arhaizirajući egzonimi i ilirsko ime u upravi (44)
 js/data-paleobalkan.js      # PAL  · paleobalkanski narodi i izvedena geografija (120)
-js/data-varijante.js        # SRB · sueb-/suav- grupa, rodbina *sьrbъ, grafije, recepcija 1519–1696 (48)
+js/data-varijante.js        # SRB · sueb-/suav- grupa, rodbina *sьrbъ, grafije, recepcija 1519–1696, dosije Suavi (52)
 js/data-ras.js              # RAS  · raški kompleks, etrursko Rasna, semitsko raʾs, ie. *ros- (50)
 js/app.js                   # karta, filteri, tabele, izvoz
 js/translit.js              # preslovljavanje lat↔ćir sa zaštitom stranih oblika
@@ -321,7 +328,7 @@ sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `o
 detaljni panel radi za svaku porodicu. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
 ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
 stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
-da povratni prolaz vrati tačno original i — najvažnije — da svih 589 naziva u tabeli stoji doslovno
+da povratni prolaz vrati tačno original i — najvažnije — da svih 593 naziva u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 
 ---

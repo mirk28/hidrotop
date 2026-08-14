@@ -31,6 +31,14 @@
  *      kao naučno pitanje — i tu nastaju dve zablude koje traju do danas
  *      (Vendi = Vandali, Daleminci = Dalmatinci), ali i njihova prva kritika.
  *
+ *   E. DOSIJE „SUAVI" (link: unrelated)
+ *      Građa na kojoj počiva najozbiljniji oblik izjednačenja Suebi = Srbi =
+ *      Sclavi: Prokopijeva rečenica o Suavima „koji nisu franački podanici",
+ *      Zeussova strana 589 na koju se ona redovno naslanja, starovisokonemački
+ *      oblik Suâbo kao kontrola za glasovni zakon, i sam argument iz odsustva
+ *      („gde Suevi nestanu, javljaju se Slavi"). Blok postoji zato što se ta
+ *      građa daje proveriti do zapisa u rukopisu — i tu se i rešava.
+ *
  * Sve je u porodici SRB, po već ustaljenom pravilu ove baze: porodica kaže
  * koji se korpus ispituje, a `link` kaže kako je ispitivanje ispalo.
  */
@@ -171,9 +179,9 @@ window.HIDROTOP.places.push(
   modern: 'srednja Laba kod Magdeburga',
   type: 'etnonim', root: 'cervet', cat: 2, country: 'Nemačka', region: 'srednji tok Labe',
   lat: 52.1205, lon: 11.6276, attested: 'IV–V vek (Vibius Sequester, De fluminibus: „Albis Germaniae Suevos a Cerveciis dividit")', period: 'Kasna antika',
-  etym: 'Jedina antička rečenica u kojoj Suebi i nešto što liči na Srbe stoje jedno pored drugog: Laba u Germaniji deli Sueve od Cerveka. Deo istraživača, počev od Hovorta, u Cervetiis vidi Srbe, i to bi bio njihov najstariji pomen — ali oprez je obavezan iz tri razloga. Prvo, rukopisna tradicija je nesigurna i oblik varira (Cervetiis, Cerveciis, Servetiis). Drugo, Oberlin je 1778. u svom izdanju prešao na Cherusci, po tuđoj konjekturi, i to čitanje je ušlo u mnoga izdanja. Treće, i najvažnije: čak i ako su Cerveci Srbi, rečenica ih od Sueba RAZLIKUJE i deli rekom — ona je, dakle, argument protiv izjednačenja, a ne za njega. Upravo tako je i treba čitati.',
+  etym: 'Jedina antička rečenica u kojoj Suebi i nešto što liči na Srbe stoje jedno pored drugog: Laba u Germaniji deli Sueve od Cerveka. Deo istraživača, počev od Hovorta, u Cervetiis vidi Srbe, i to bi bio njihov najstariji pomen. Rukopisni aparat treba navesti tačno, jer se često prepričava pogrešno u oba smera. Oberlinovo izdanje iz 1778. u tekstu štampa Cheruscis, ali u belešci samo popisuje šta rukopisi stvarno imaju: cod. Rev. Cervetiis, cod. Paris. I Cervetiis, cod. Paris. II Servitiis, starije izdanje Cerveciis. NIJEDAN rukopis, dakle, ne nosi Cherusci — to je konjektura (pripisuje se Simleru) koja je preko tog izdanja ušla u kasniju literaturu. Ali ista beleška kaže i drugo: gde izdanja štampaju Suevos, rukopisi imaju Suedos, a završne reči mergitur in oceanum u tri rukopisa uopšte ne stoje. U rečenici su, prema tome, OBA imena uspostavljena uredničkom rukom, i zato ona ne može nositi ni tezu o Srbima ni tezu o Suebima. Presudno je uz to i ono što rečenica kaže i pod najpovoljnijim čitanjem: ako su Cerveci Srbi, ona ih od Sueba RAZLIKUJE i deli rekom — dakle argument je protiv izjednačenja, a ne za njega.',
   link: 'disputed', conf: 'niska',
-  src: ['Vibius Sequester, De fluminibus fontibus lacubus (ed. Riese)', 'Oberlin, Vibii Sequestris De fluminibus (1778)', 'Howorth, The Spread of the Slaves (1878)', 'Niederle, Slovanské starožitnosti', 'Schuster-Šewc (1985)']
+  src: ['Vibius Sequester, De fluminibus fontibus lacubus (ed. Riese)', 'Oberlin, Vibii Sequestris De fluminibus (1778), aparat uz odrednicu Albis', 'digilibLT, Vibius Sequester (elektronsko izdanje)', 'Howorth, The Spread of the Slaves (1878)', 'Niederle, Slovanské starožitnosti', 'Schuster-Šewc (1985)']
 },
 {
   id: 'e016', name: 'Sueui non sunt nati sed seminati (Bavarski geograf)', local: 'Sueui n. s. nati s. seminati', family: 'srb',
@@ -510,6 +518,58 @@ window.HIDROTOP.places.push(
   etym: 'Disputacija iz 1675. navodi, po Goldastu, stih „starog nepouzdanog germanskog pesnika" stavljen u usta Hajnrihu I: Vend, Dan, Sorb, Bomen, Markoman, Delmanc su moji podanici. Kao izvor za X vek stih ne vredi ništa — novovekovni je prenos poznog speva, a i sama disputacija pesnika naziva nepouzdanim. Vrednost mu je druga i vrlo precizna: u istom nizu Vend, Sorb i Delmanc stoje kao TRI odvojene stavke, dakle učena tradicija oko 1600. te nazive razlikuje, dok ih savremena popularna literatura redovno stapa u jedan (v. v058, e045). Za stvarnu potvrdu imena u ranom srednjem veku v. c001 i c055.',
   link: 'disputed', conf: 'niska',
   src: ['Goldast, Rerum Alamannicarum scriptores / Rerum Bohemicarum scriptores (XVII vek)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka VI.2', 'Widukind Korvejski, Res gestae Saxonicae', 'Lübke, Regesten zur Geschichte der Slaven an Elbe und Oder']
+},
+
+/* ==================================================================
+   E. DOSIJE „SUAVI": PROKOPIJEVA REČENICA I ŠTA JE OD NJE NAPRAVLJENO
+   ================================================================== */
+{
+  id: 'e049', name: 'Prokopije I.15: „ne oni podložni Francima, nego drugi"',
+  local: 'Σουάβοι, Σίσκιοι, Suavia provincia', family: 'srb',
+  modern: 'porečje Save, provincija Savia',
+  type: 'etnonim', root: 'suav', cat: 2, country: 'Hrvatska / Slovenija', region: 'provincija Savia, od Siscije uz Savu',
+  lat: 45.4900, lon: 16.5500,
+  attested: 'oko 550. (Prokopije, De bello Gothico I.15: Σίσκιοί τε καὶ Σουάβοι — οὐχ οἱ Φράγγων κατήκοοι, ἀλλὰ παρὰ τούτους ἕτεροι); Kasiodor, Variae 4.49, 5.14–15, 9.8 (possessores Suaviae; ad Dalmatiarum atque Suaviae provincias)',
+  period: 'Kasna antika',
+  etym: 'KLJUČNA REČENICA CELOG SPORA, I NAJČEŠĆE POGREŠNO NAVOĐENA. Prokopije nabraja narode u zaleđu Venetije: Siskijci i Suavi — „ne oni podložni Francima, nego drugi mimo njih" — drže unutrašnju zemlju, a iza njih su Karni i Norici. Ta ograda u zagradi je najvažniji deo: Prokopije zna DVA skupa koja se latinski i grčki pišu isto, franačke podanike (Alamane, tj. Švabe) i ove druge, pa mora da kaže na koje misli. To pokazuje da „Suavi" u VI veku nije ime jednog naroda nego etiketa; ista etiketa se u istom veku upotrebljava i u trećem smislu, za Alamaniju, i to izričito: Suavia, hoc est Alamannorum patria (Pavle Đakon II.15), patria Suavorum, quae et Alamannorum patria (Ravenski geograf IV.26). Šta su onda Prokopijevi Suavi? Kasiodorova kancelarija na to odgovara sasvim prozaično: Suavia je PROVINCIJA — possessores Suaviae, ad Dalmatiarum atque Suaviae provincias — dakle Savia, panonska provincija na Savi, u gotskoj kancelariji pisana germanskije (v. e005, e050). Ko rečenicu citira bez zagrade i bez Kasiodora, dobija „Suave" koji se pojavljuju tamo gde će se javiti Sloveni; ko je citira celu, dobija stanovnike jedne rimske provincije, imenovane po reci.',
+  link: 'unrelated', conf: 'srednja',
+  src: ['Prokopije, De bello Gothico I.15 (izd. Haury–Wirth)', 'Cassiodorus, Variae 4.49; 5.14–15; 9.8', 'Pavle Đakon, Historia Langobardorum II.15', 'Geographus Ravennas IV.26', 'Zeuss, Die Deutschen und die Nachbarstämme (1837), str. 589–590', 'Mócsy, Pannonia and Upper Moesia (1974)']
+},
+{
+  id: 'e050', name: 'Zeuss 1837, str. 589: Σουάβοι = žitelji provincije Savia',
+  local: 'Die Deutschen und die Nachbarstämme', family: 'srb',
+  modern: 'Minhen — izdanje iz 1837.',
+  type: 'horonim', root: 'suav', cat: 2, country: 'Nemačka', region: 'Minhen; predmet: Savia i Gotšeje',
+  lat: 48.1372, lon: 11.5755,
+  attested: '1837. (Kaspar Zeuss, Die Deutschen und die Nachbarstämme, str. 589–590 i 315–317)',
+  period: 'Moderno doba',
+  etym: 'UNOS O CITIRANJU, NE O LOKALITETU — I O JEDNOJ OMILJENOJ POTKREPI. Zeussova strana 589 redovno se navodi kao naučni oslonac za tvrdnju da Prokopijevi Σουάβοι nisu Švabe, pa dalje, u zagradi koju dodaje onaj ko citira, „dakle Sloveni". Prva polovina je tačna i Zeussova; druga nije, i Zeuss je izričito isključuje. Njegove reči na tom mestu su: Σουάβοι kod Prokopija „nikako se ne mogu tumačiti" kao nemačka kolonija u Gotšeju, jer tim nazivom — koji se izjednačio sa nemačkim narodnim imenom — pisac označava, „kao što sa Σίσκιοι žitelje grada Σίσκια, stanovništvo provincije Savia, od Gota germanskije uobličeno u Suavia". Zeussov zaključak je, dakle, da je reč o žiteljima jedne provincije i o imenu izvedenom od reke, a ne o etnonimu — ni germanskom ni slovenskom. Zeuss uz to na str. 315–317 pokazuje i ono što autohtonističko čitanje preskače: Suevi i Suavi se u VI–VIII veku dosledno javljaju uporedo sa Alamanima i kao njihova zamena, prvi put u obliku sa -a- kod Jordanesa, a labski ostatak istog imena su Nordsuevi (v. e007). Obrazac je isti kao kod Jakoba Grima (v. e018): navodi se tačno zapažanje jednog filologa, a njegov zaključak se u zagradi zameni suprotnim.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Zeuss, Die Deutschen und die Nachbarstämme (München 1837), str. 589–590 („die Bevölkerung der Provinz Savia, von den Gothen mehr deutsch geformt Suavia")', 'Zeuss, ibid., str. 315–317 (Suevi/Suavi uporedo sa Alamanima; Nordsuevi na Labi)', 'Zeuss, Grammatica Celtica (1853) — za piščev metod', 'Rübekeil, Suebica (1992)']
+},
+{
+  id: 'e051', name: 'Otfridovo Suâbo-rîhhi i vesobrunsko Suapa',
+  local: 'Suâbo rîhhi, Suapa', family: 'srb',
+  modern: 'Vajsenburg (Wissembourg), Alzas',
+  type: 'etnonim', root: 'sueb', cat: 4, country: 'Francuska', region: 'Alzas, Vajsenburg — Otfridov skriptorij',
+  lat: 49.0378, lon: 7.9425,
+  attested: 'oko 865. (Otfrid iz Vajsenburga, Evangelienbuch — oblik Suâbo, kako ga navodi literatura XIX veka); vesobrunski rukopis: glosa Suapa za Suevi',
+  period: 'Rani srednji vek',
+  etym: 'KONTROLNI OBLIK ZA GLASOVNI ZAKON. Otfridovo starovisokonemačko Suâbo („Švab") i vesobrunska glosa Suapa najstariji su domaći, neposredni zapisi imena — nisu latinske ni grčke transkripcije nego reč u živom jeziku onih koji su se tako zvali. Zbog toga imaju posebnu težinu u ovom sporu, i to na neočekivanoj strani: u autohtonističkoj literaturi Otfridovo Suâbo-rîhhi navodi se da bi se pokazalo kako antički Suevi nisu isto što i kasniji Švabi (i to je ispravno, v. e049), ali isti oblik istovremeno pokazuje da u tom imenu NEMA nikakvog /r/ — ni u IX veku, ni u pragermanskom *swēbaz, ni u današnjem Schwabe. Ako bi se pretpostavilo da je prvobitni oblik imao /r/ (kako traži izjednačenje sa Srbima), morao bi se objasniti njegov gubitak u celom nizu Suebi > Suâbo > Schwabe, a takvog gubitka nemačka istorijska gramatika ne poznaje. Rečeno kratko: oblik koji se navodi kao potkrepa istovremeno je i najjasniji protivdokaz.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Otfrid von Weissenburg, Evangelienbuch (izd. Erdmann, ATB 49)', 'Zeuss, Die Deutschen und die Nachbarstämme (1837), str. 316 (vesobrunska glosa Suapa)', 'Kluge, Etymologisches Wörterbuch der deutschen Sprache, s.v. Schwabe', 'Braune–Reiffenstein, Althochdeutsche Grammatik', 'Rübekeil, Suebica (1992)']
+},
+{
+  id: 'e052', name: '„Gde Suevi nestanu, javljaju se Slavi" — argument iz odsustva',
+  local: 'argumentum ex silentio', family: 'srb',
+  modern: 'ušće Saale u Labu — granica dvaju imena',
+  type: 'etnonim', root: 'sueb', cat: 2, country: 'Nemačka', region: 'Barbi, ušće Saale u Labu',
+  lat: 51.9700, lon: 11.8800,
+  attested: 'teza panslovenske istoriografije XIX veka (Šembera 1868, Kentšinjski, Kujot); građa protiv nje: Grgur iz Tura 568, Anali iz Meca 748, Fuldski anali 852, Fredegar 631',
+  period: 'Moderno doba',
+  etym: 'NAJSNAŽNIJI OBLIK IZJEDNAČENJA I NJEGOVA PROVERA. Argument glasi: Suevi iz izvora nestaju oko 500, Slaveni se javljaju odmah potom na istom prostoru, a o njihovom doseljavanju nema nijedne vesti — dakle to su isti ljudi pod novim imenom. Kao postavka pitanja on je legitiman i vredniji od golog sazvučja, jer se poziva na hronologiju i na tišinu izvora. Provera ga, međutim, ne potvrđuje na jednom jedinom mestu na kome se može izvesti — na Labi i Saali, gde se oba imena mogu pratiti u istim kancelarijama. Suevi tu ne nestaju: Grgur iz Tura beleži da Franci 568. u opustelu saksonsku zemlju naseljavaju Suavos et alias gentes, Vidukind ih zna kao Suavi Transbadani sa posebnim pravom, Anali iz Meca ih pominju 748, Fuldski 852 — dakle dva i po veka posle pretpostavljenog nestanka, i to kao suseda Srba, ne kao njih (v. e007). Istovremeno Fredegar u istoj hronici i u istoj godini razlikuje Winide i Surbe (v. c001, v008), a otonske povelje razlikuju Švapsku župu od Serimunta (v. e006, e008). Tišina o doseljavanju je stvarna i zanimljiva, ali tišina nije podatak: iz nje se sme izvesti zahtev za objašnjenjem, a ne izjednačenje koje pisana građa istog prostora izričito obara. Vredi dodati i simetriju: ova teza je proizvod panslovenske politike XIX veka kao što je ilirska teza proizvod albanske (v. r043) — i obe se proveravaju istim merilom, jezičkom građom, koja je u ovom slučaju germanska (v. e017, e051).',
+  link: 'unrelated', conf: 'srednja',
+  src: ['Šembera, Západní Slované v pravěku (Vídeň 1868)', 'Kętrzyński, O Słowianach mieszkających niegdyś między Renem a Łabą', 'Grgur iz Tura, Historia Francorum IV–V', 'Widukind Korvejski, Res gestae Saxonicae; Annales Mettenses a. 748; Annales Fuldenses a. 852', 'Fredegarii Chronicon IV.48 i IV.68', 'Popowska-Taborska, Wczesne dzieje Słowian w świetle ich języka (1991)']
 }
 
 );
