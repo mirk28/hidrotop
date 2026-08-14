@@ -321,6 +321,12 @@ out += `
 - **Mletački arhivi** — Srbija se dosledno piše *Servia*, što menja strategiju pretrage.
 - **Renesansna kartografija** — Merkator, Ortelius, Blaeu, Homann: *Servia*, *Seruia*, *Rascia*.
 
+**Novi vek — učena literatura o Srbima i Vendima**
+- **Albert Krantz, *Wandalia* (1519)** — izvor navike da se ceo slovenski sever zove Vandalijom; odatle najdugovečnija zabuna porodice VEN.
+- **Reiner Reineck (1570), Joachim Cureus (1571), Johannes Leunclavius (1591), David Chytraeus (1593), Johann Micraelius (1639)** — hronike i anali u kojima se formiraju tri novovekovne teze o poreklu srpskog imena (azijska, getska i češko-kolonizatorska) i u kojima stoje prve potvrde samoimena *Serbi* iz strane ruke.
+- **Krüger–Jetze, *Disputatio historica de Serbis, Venedorum natione vulgo dictis die Wenden* (Wittenberg 1675)** — prva monografska obrada Lužičkih Srba, u šest tačaka: opis, poreklo, jezik, običaji, vera, „republika". Već tu se odbacuju izjednačenje Srba sa Vandalima i postojanje slovenskog runskog pisma.
+- **Abraham Frentzel, *Historia populi et linguae Lusatiae superioris* (1696)** — suprotna pozicija istog pokolenja: vandalsko poreklo Lužičkih Srba.
+
 ### Aticizirajuća konvencija — zašto „Tribali" nisu dokaz porekla
 
 Vizantijska visoka proza pisala se na veštački arhaizovanom grčkom, po uzoru na Tukidida i Herodota. Norma je tražila da se savremena „varvarska" imena zamene klasičnim ekvivalentima **po geografskom položaju**: ko živi tamo gde su nekada bili Tribali, taj se u tekstu zove *Τριβαλλοί*. Tri obeležja te konvencije isključuju svaku njenu upotrebu kao dokaza:

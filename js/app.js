@@ -484,6 +484,12 @@
         '<li><strong>Codex diplomaticus regni Croatiae</strong> — župa Srb 1345.</li>' +
         '<li><strong>Mletački arhivi</strong> — Srbija se dosledno piše <em>Servia</em>, što menja strategiju pretrage.</li>' +
       '</ul>' +
+      '<h3>Novi vek — učena literatura o Srbima i Vendima</h3><ul>' +
+        '<li><strong>Albert Krantz, <em>Wandalia</em> (1519)</strong> — izvor navike da se ceo slovenski sever zove Vandalijom; odatle najdugovečnija zabuna porodice VEN.</li>' +
+        '<li><strong>Reineck (1570), Cureus (1571), Leunclavius (1591), Chytraeus (1593), Micraelius (1639)</strong> — hronike i anali u kojima se formiraju tri novovekovne teze o poreklu srpskog imena (azijska, getska i češko-kolonizatorska), i u kojima stoje prve potvrde samoimena <em>Serbi</em> iz strane ruke.</li>' +
+        '<li><strong>Krüger–Jetze, <em>Disputatio historica de Serbis, Venedorum natione vulgo dictis die Wenden</em> (Wittenberg 1675)</strong> — prva monografska obrada Lužičkih Srba, u šest tačaka: opis, poreklo, jezik, običaji, vera, „republika". Već tu se odbacuju izjednačenje Srba sa Vandalima i postojanje slovenskog runskog pisma.</li>' +
+        '<li><strong>Frentzel, <em>Historia populi et linguae Lusatiae superioris</em> (1696)</strong> — suprotna pozicija istog pokolenja: vandalsko poreklo Lužičkih Srba.</li>' +
+      '</ul>' +
       '<h3>Onomastička literatura</h3><ul>' +
         '<li>Skok, <em>Etimologijski rječnik hrvatskoga ili srpskoga jezika</em>; Loma za istočnu Srbiju</li>' +
         '<li>Profous, <em>Místní jména v Čechách</em>; Hosák–Šrámek za Moravsku</li>' +
