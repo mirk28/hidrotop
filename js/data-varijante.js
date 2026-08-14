@@ -24,6 +24,13 @@
  *      Oblici iz izvora koje pretraga po „srb" ne hvata: Zribia, Ciervisti,
  *      Suurbi, Surpe, Sorabiet, Serbulia, Swrbjn.
  *
+ *   D. NOVOVEKOVNA UČENA RECEPCIJA IMENA (link: direct / disputed / unrelated)
+ *      Sloj između srednjovekovnih izvora i moderne slavistike: nemačke i
+ *      šleske hronike XVI veka i vitenberška disputacija „De Serbis" iz 1675,
+ *      prva monografska obrada Lužičkih Srba. Tu se ime prvi put ispituje
+ *      kao naučno pitanje — i tu nastaju dve zablude koje traju do danas
+ *      (Vendi = Vandali, Daleminci = Dalmatinci), ali i njihova prva kritika.
+ *
  * Sve je u porodici SRB, po već ustaljenom pravilu ove baze: porodica kaže
  * koji se korpus ispituje, a `link` kaže kako je ispitivanje ispalo.
  */
@@ -391,6 +398,118 @@ window.HIDROTOP.places.push(
   etym: 'Zapadni oblik imena, izveden iz latinskog Servia, koji u srednjovekovnom francuskom i engleskom daje Serviani i Servians. Otuda i savremeni engleski Serbs preko oblika Servians, i holandski Serviër. Grafija sa -v- je posledica latinskog posredovanja i vizantijskog Σερβία, ne nekog posebnog izgovora. Za bazu je ovo poslednja karika u nizu koji počinje kod Fredegara: Surbi u VII veku, Sorabi u IX, Σέρβλοι u X, Zribia u XII, Servians u XIV — isto ime, sedam vekova i pet pisarskih tradicija.',
   link: 'direct', conf: 'srednja',
   src: ['francuske hronike XIII–XV veka', 'Perugini, Dizionario italiano-latino, s.v. Serbia', 'OnzeTaal, Serf, Serven / Serviër', 'Ćirković, Srbi među evropskim narodima']
+},
+
+/* ==================================================================
+   D. NOVOVEKOVNA UČENA RECEPCIJA — HRONIKE XVI VEKA I DISPUTACIJA 1675.
+   ================================================================== */
+{
+  id: 'e040', name: 'Disputatio historica de Serbis (Vitenberg 1675)',
+  local: 'Disputatio Historica De Serbis, Venedorum Natione vulgo dictis die Wenden', family: 'srb',
+  modern: 'Vitenberg (Lutherstadt Wittenberg)',
+  type: 'etnonim', root: 'serb', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt, Vitenberg — filozofski fakultet',
+  lat: 51.8667, lon: 12.6444,
+  attested: '1675. (Wittebergae, typis Matthaei Henckelii; „Praeses M. Georgius Krüger / Liberosensis Lusatus & Laurentius Jetze / Rezens. Neo-March. Respondens"); primerci u Sammlung Ponickau (ULB Halle) i u SLUB Dresden',
+  period: 'Novi vek',
+  etym: 'STOŽERNI UNOS BLOKA. Akademska disputacija odbranjena na luteranskom univerzitetu u Vitenbergu 1675, po današnjoj sorabistici jedna od prvih monografskih obrada Lužičkih Srba uopšte (Polak 2012). Ima šest tačaka — opis, poreklo, jezik, običaji, vera i „republika" Srba — i već u naslovu iznosi ono što je za ovu bazu presudno: Serbi su venedski narod „koji se prostački naziva die Wenden", dakle Wenden je tuđe i, kako spis kaže, iskvareno ime, a Serbi pravo (v. v058, c009). Predsedavajući je bio magistar Georg Krüger (oko 1643–1707), rodom iz Liberoze u Donjoj Lužici, koji se na naslovnoj strani potpisuje kao Lusatus i o Srbima piše u prvom licu množine; branilac je bio Lorenc Jece iz Reca u Novoj marki. Spis nije samostalno istraživanje nego pregled stanja rasprave — ali upravo zato je za ovu bazu koristan: u njemu se na jednom mestu vidi sve što je učena Evropa 1675. mislila o srpskom imenu, sa izvorima koje navodi po imenu (v. e041–e048). UPOZORENJE O AUTORSTVU: disputacija se u novije vreme redovno pripisuje češkom jezuiti Georgiju Krugeriju (Jiří Kruger, 1608–1671), sastavljaču dvanaestotomnog hagiografskog kompendijuma iz Balbinovog kruga. To ne stoji, i to iz tri nezavisna razloga: taj Kruger je umro četiri godine pre disputacije, bio je katolički jezuita u Češkoj, a Vitenberg je bio središte luteranske učenosti — dok vitenberški Krüger posle 1675. postaje pomoćnik Hevelijusa u Danciku i kurlandski dvorski astronom. Podudarno je samo ime.',
+  link: 'direct', conf: 'visoka',
+  src: ['Krüger–Jetze, Disputatio historica de Serbis, Venedorum natione vulgo dictis die Wenden (Wittenberg 1675)', 'VD17; Deutsche Digitale Bibliothek — ULB Halle (Sammlung Ponickau) i SLUB Dresden (Coll.diss.B.33)', 'Pollack, Die Entdeckung des Fremden. Wahrnehmung und Darstellung der Lausitzer Sorben im gelehrten Schrifttum des 17. und 18. Jahrhunderts (Bautzen 2012)', 'Pollack, „In allen Merkwürdigkeiten der Wenden-Nation", Lětopis 59 (2012)', 'Biografický slovník českých zemí, s.v. Crugerius Georgius 1608–1671 (za razgraničenje od istoimenog jezuite)']
+},
+{
+  id: 'e041', name: 'Samoime Serbi i „Serbski zbor" u saksonskim hronikama',
+  local: 'Serbi', family: 'srb',
+  modern: 'Rostok — Chytraeusova katedra; opisani prostor: Polablje i stara Lužica',
+  type: 'etnonim', root: 'serb', cat: 2, country: 'Nemačka', region: 'Meklenburg, Rostok',
+  lat: 54.0887, lon: 12.1404,
+  attested: 'druga polovina XVI veka (David Chytraeus, Chronicon Saxoniae et vicini orbis arctoi, knj. 1); citirano u disputaciji iz 1675.',
+  period: 'Novi vek',
+  etym: 'SVEDOK IZVANA. Rostočki profesor David Chytraeus (1530–1600), pišući o Vandaliji, beleži da se na labskim obalama i u staroj Lužici mogu naći još samo „Eneti ili Sloveni", da se oni MEĐU SOBOM zovu Serbi, a svoj jezik nazivaju „Serbski zbor". Vrednost unosa nije u novom obliku imena nego u tome čiji je zapis: u XVI veku nemačka upotreba poznaje gotovo isključivo Wenden (v. v058), pa potvrda da je samoime Serb- dolazi od stranca koji piše o njima, a ne od njih samih — što je u onomastici uvek teža vrsta dokaza. Tako se zatvara niz koji počinje Fredegarovim Surbima 631. (c001) i traje do današnjeg Serbja / Serby (c002): ime nikada nije prekinuto, samo je nemačka kancelarija vekovima pisala drugo. OPREZ: pomen je ovde uzet iz druge ruke, iz disputacije 1675. koja ga pripisuje Chytraeusu, a oblik naziva jezika ne odgovara današnjem lužičkosrpskom (rěč „jezik"), pa je verovatno reč o posredničkoj grafiji ili o prevodilačkoj slobodi. Unos zato stoji sa smanjenom pouzdanošću i traži proveru u samom Chytraeusovom tekstu.',
+  link: 'direct', conf: 'srednja',
+  src: ['Chytraeus, Chronicon Saxoniae et vicini orbis arctoi (1593)', 'Krüger–Jetze, Disputatio historica de Serbis (Wittenberg 1675), tačka I.1', 'Schuster-Šewc, Historisch-etymologisches Wörterbuch der ober- und niedersorbischen Sprache', 'Pollack, Die Entdeckung des Fremden (2012)']
+},
+{
+  id: 'e042', name: 'Sirbia / Sorabia — Mišnja pod srpskim imenom',
+  local: 'Sirbia, Sorabia', family: 'srb',
+  modern: 'Mišnja (Meissen) i Mišnjanska marka',
+  type: 'horonim', root: 'sirb', cat: 2, country: 'Nemačka', region: 'Saksonija, Mišnja — od Labe do Gornje Lužice',
+  lat: 51.1660, lon: 13.4790,
+  attested: 'Aventinus, Annales Boiorum (1554), str. 191; Reineck, Von der Meissner anfenglichem Herkommen (Lajpcig 1570), str. 88 i 97; oba citirana u disputaciji 1675.',
+  period: 'Novi vek',
+  etym: 'Dve nemačke hronike XVI veka izričito kažu da se Mišnja po Srbima naseljenim između Labe i Saale nazivala Sirbija ili Sorabija, i da se taj „vendski" pojas proteže od Mišnje do Gornje Lužice. Time novovekovna učenost ponavlja ono što je Kozma Praški oko 1120. zapisao kao Zribia (v. e033): srpsko ime nije samo ime sela nego ime ZEMLJE, i to zemlje čije je današnje ime Mišnja, a ne Lužica. Praktična posledica je ona koja se u ovoj bazi stalno vraća: ko građu traži pod Lausitz i Lužica, promašuje mišnjanski korpus, jer je on upisan pod drugim horonimom (upor. c003, c004, c056). Uz to Aventinova napomena da su Srbi „ponekad nazivani Mezima" nije podatak nego arhaizam istog tipa kao vizantijsko Μυσοί za Bugare (v. r004): antičko ime prilepljeno savremenom narodu po položaju zemlje.',
+  link: 'direct', conf: 'visoka',
+  src: ['Aventinus, Annales Boiorum (1554)', 'Reineck (Reineccius Steinhemius), Von der Meissner anfenglichem Herkommen (Leipzig 1570, 1576)', 'Cosmas Pragensis, Chronica Boemorum', 'Eichler, Slawische Ortsnamen zwischen Saale und Neiße', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka I.1']
+},
+{
+  id: 'e043', name: 'Leunclavius: Sirbi od Meotide do Saale',
+  local: 'Sirbi Asiatici', family: 'srb',
+  modern: 'Frankfurt na Majni — mesto štampanja',
+  type: 'etnonim', root: 'sirb', cat: 2, country: 'Nemačka', region: 'Frankfurt na Majni; predmet: od Azovskog mora do Polablja',
+  lat: 50.1109, lon: 8.6821,
+  attested: '1591. (Johannes Leunclavius, Historiae Musulmanae Turcorum, Frankfurt); citirano u disputaciji 1675., tačka II.2',
+  period: 'Novi vek',
+  etym: 'NAJSTARIJA RAZVIJENA VERZIJA SEOBENE TEZE. Johanes Leunklavije (Löwenklau, 1533–1593) u svojoj turskoj istoriji spaja Plinijeve i Ptolomejeve Serbe kod Meotide (v. a001, c050) sa srednjovekovnim Srbima i izvodi put: jedan deo krenuo je ka Dunavu i Gornjoj Meziji, drugi ka Sarmatiji i Poljskoj, pa se naselio u širokim ravnicama „sada nazvanim Lužica", između Labe i Saale. To je, dva i po veka pre Šafarika, cela današnja seobena hipoteza u jednoj rečenici. Razlika prema modernoj raspravi (v. e028) nije u zaključku nego u dokazu: Leunklavije radi sa sazvučjem imena i sa geografijom, a današnja rasprava sa glasovnim zakonima i sa svešću da je i sama rukopisna tradicija tih oblika nesigurna (v. a023). Vredi zabeležiti i ogradu koju vitenberška disputacija tu stavlja: tezu prihvata „radi verovatnoće povezivanja, ne da bi odbranio Ptolomeja i Plinija" — dakle 1675. razlikuje verovatno od dokazanog jasnije nego deo literature koja se na nju danas poziva.',
+  link: 'disputed', conf: 'srednja',
+  src: ['Leunclavius, Historiae Musulmanae Turcorum libri XVIII (Frankfurt 1591)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka II.2', 'Šafařík, Slovanské starožitnosti (1837)', 'Trubačev, Etnogenez i kultura drevnejših slavjan', 'Loma, Neki slavistički aspekti srpske etnogeneze (1993)']
+},
+{
+  id: 'e044', name: '„Serbi Getae" i Sarmatae Limigantes',
+  local: 'Sarmatae Limigantes, Serbi Getae', family: 'srb',
+  modern: 'sarmatska ravnica između Dunava i Tise',
+  type: 'etnonim', root: 'sarmat', cat: 2, country: 'Srbija / Rumunija', region: 'Banat i Bačka, levo Podunavlje',
+  lat: 45.6000, lon: 20.5000,
+  attested: 'Amijan Marcelin XVII.12–13 i XIX.11 (ustanak i preseljenje 358–359); izjednačenje sa Srbima kod Aventina, Annales Boiorum; citirano u disputaciji 1675.',
+  period: 'Kasna antika',
+  etym: 'DRUGA OD DVE NOVOVEKOVNE TEZE O POREKLU. Uz azijske Sirbe po Leunklaviju (v. e043), disputacija iz 1675. beleži i suparničko rešenje: da Srbi potiču od „getskih Srba", a kao trag se navode Limiganti koje Amijan Marcelin pominje i koje je Konstancije II pokorio i preselio. Amijan ih, međutim, zove Sarmatae Limigantes i opisuje sasvim određeno: podložnički sloj sarmatskog stanovništva u ravnici između Dunava i Tise, nasuprot slobodnim Sarmatima, koji se 358. diže na ustanak i 359. biva razbijen i preseljen. Izjednačenje sa Srbima ne počiva ni na jednom jezičkom argumentu — u imenu Limigantes nema /r/ koje je u *sьrbъ deo korena (v. e019), ime nema prihvaćenu etimologiju i najčešće se objašnjava kao latinski nadimak za naseljene uz limes, a sam Amijan nijednom ne upotrebi oblik blizak nizu srb-. U raspravu o Srbima ta tvrdnja ulazi preko Aventinovog autoriteta i preko geografskog poklapanja, uz pomoć samog naziva „Serbi Getae", koji spaja etnonim sa getskim arhaizmom (v. r009). Disputacija tu, izuzetno, ne presuđuje: kaže da „dođe na isto" od koga ime potiče — što je i mera koliko je pitanje 1675. bilo otvoreno.',
+  link: 'unrelated', conf: 'srednja',
+  src: ['Ammianus Marcellinus XVII.12–13, XIX.11', 'Aventinus, Annales Boiorum (1554)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka II.3', 'Barkóczi–Mócsy, Die römischen Inschriften Ungarns (za sarmatsku ravnicu)', 'Papazoglu, Srednjobalkanska plemena (za metod ocene)']
+},
+{
+  id: 'e045', name: 'Daleminci / Glomači naspram Dalmata',
+  local: 'Daleminci, Deleminci, Glomaci', family: 'srb',
+  modern: 'okolina Lomača (Lommatzsch), Saksonija',
+  type: 'etnonim', root: 'dalmat', cat: 2, country: 'Nemačka', region: 'Saksonija, između Mišnje i Labe',
+  lat: 51.1992, lon: 13.3061,
+  attested: '929. (Vidukind Korvejski, o osvajanju Gane); Titmar Merzeburški I.3: „regionem quam nos Teutonice Deleminci vocamus, Sclavi autem Glomaci appellant"',
+  period: 'Rani srednji vek',
+  etym: 'DRUGI, NEZAVISAN PUT KOJIM „DALMATINCI" ULAZE U SRPSKO PITANJE. Daleminci su srpsko pleme oko današnjeg Lomača, između Mišnje i Labe; Titmar izričito objašnjava da je Deleminci nemačko ime, a slovensko Glomači, po izvoru i jezeru Glomuzi. U hronikama XVI i XVII veka nemački oblik se piše i Dalmanci, Delmanz, i tako dolazi u opasnu blizinu imena Dalmata — odakle teza da su lužički Srbi doseljeni iz Dalmacije i Bosne (v. e046). Disputacija iz 1675. tu zabunu ne krije nego je zapisuje kao svoju: „sve nas buni blizina Dalmatinaca sa našim Dalamincima". Za ovu bazu unos je uzoran, jer se ime Dalmata prilepljuje srpskom pitanju DVAPUT i po dva potpuno nepovezana puta: jednom kao vizantijski arhaizam Δαλμάται za Srbe u XII veku (v. r007), drugi put kao nemačka grafija imena jednog lužičkog plemena. Ni jedan ni drugi nisu dokaz o poreklu — a njihovo spajanje daje tvrdnju koja izgleda potkrepljena sa dve strane.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Thietmari Merseburgensis Chronicon I.3', 'Widukind Korvejski, Res gestae Saxonicae I.17', 'Eichler–Walther, Historisches Ortsnamenbuch von Sachsen', 'Herrmann, Die Slawen in Deutschland (1985)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka II.3']
+},
+{
+  id: 'e046', name: 'Reineck: lužički Srbi od bosanskih Srba',
+  local: 'Zirbi, Sirbi, Sorbs', family: 'srb',
+  modern: 'pretpostavljena postojbina po toj tezi',
+  type: 'etnonim', root: 'sirb', cat: 1, country: 'Bosna i Hercegovina', region: 'srednja Bosna (tačka je konvencionalna)',
+  lat: 44.2000, lon: 18.3000,
+  attested: '1570/1576. (Reineck, Von der Meissner anfenglichem Herkommen, str. 97); ponovljeno u disputaciji 1675., tačka II.3',
+  period: 'Novi vek',
+  etym: 'OBRNUT SMER SEOBE. Rajner Rajnek, govoreći o bosanskim Srbima, tvrdi da su mišnjanski Srbi poreklom od njih — Zirbi, Sirbi, Sorbs — i tu istu tvrdnju disputacija iz 1675. navodi kao ono što se „čini najizvesnijim". Danas je odnos suprotan: Porfirogenit u DAI 32 Srbe na Balkan dovodi sa severa, iz „Bojki" (v. c011), najstarije potvrde imena su severne (Fredegar 631, v. c001; Sorabi 822), a balkansko srpsko ime javlja se vekom kasnije. Teza je, dakle, tačna u tome da su dva srpska imena jedno ime, a naopaka u smeru. Poučno je i odakle joj oslonac: Rajnek je do nje došao preko blizine imena Dalmata i Daleminaca (v. e045), dakle preko homonimije, a ne preko izvora. Unos stoji zato što pokazuje da je učena Evropa lužičke i balkanske Srbe povezala dva veka pre Šafarika i pre svakog modernog nacionalizma — i da je i tada veza išla preko sazvučja.',
+  link: 'disputed', conf: 'niska',
+  src: ['Reineck (Reineccius Steinhemius), Von der Meissner anfenglichem Herkommen (Leipzig 1570, 1576)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka II.3', 'Constantinus Porphyrogenitus, DAI 32', 'Novaković, Odakle su Srbi došli na Balkansko poluostrvo', 'Ćirković, Srbi među evropskim narodima']
+},
+{
+  id: 'e047', name: 'Cureus: Sorabi kao koloni vojvode Čeha',
+  local: 'Gentis Silesiae Annales', family: 'srb',
+  modern: 'Glogov (Głogów), Šlezija',
+  type: 'etnonim', root: 'sorab', cat: 2, country: 'Poljska', region: 'Dolnošlesko vojvodstvo, Glogov',
+  lat: 51.6636, lon: 16.0856,
+  attested: '1571. (Joachim Cureus, Gentis Silesiae Annales, Wittenberg)',
+  period: 'Novi vek',
+  etym: 'TREĆA TEZA: SRPSKO IME KAO DEO ČEŠKE OSNIVAČKE PRIČE. Šleski anali glogovskog lekara Joahima Kureusa vezuju srpsko ime za predanje o vojvodi Čehu: on je doveo naseljenike koji se između Labe i Saale zovu Sorabi i sarmatskog su porekla, a druge poslao ka Baltiku, i to su Vindi. Reč je o učenoj genealoškoj konstrukciji tipa Leh–Čeh–Rus, kakvu Kozma Praški postavlja za Bojemiju, a ne o izvoru; disputacija iz 1675. odbacuje je kao „mnogo manje verovatnu" od meotidskog puta (v. e043). Unos je uvršten zbog jednog opšteg nalaza koji se iz njega vidi: sve tri novovekovne teze o poreklu srpskog imena — azijska, getska i češko-kolonizatorska — počivaju na predanju i na sazvučju, i nijedna ne donosi nov izvor. To je isti obrazac koji se u ovoj bazi vidi kod tribalizma (v. r044): rasprava se vekovima obnavlja nad istim, malobrojnim tekstovima.',
+  link: 'disputed', conf: 'visoka',
+  src: ['Cureus (Curaeus), Gentis Silesiae Annales (Wittenberg 1571)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka II.3', 'Neugebauer, Historia rerum Polonicarum (1618)', 'Cosmas Pragensis, Chronica Boemorum', 'Popowska-Taborska, Wczesne dzieje Słowian w świetle ich języka (1991)']
+},
+{
+  id: 'e048', name: 'Wend, Dan, Sorb, Bohem, Marcoman, Delmanz — stih pripisan Hajnrihu I',
+  local: 'Wend, Sorb, Bohem, Marcoman, Delmanz', family: 'srb',
+  modern: 'carsko sedište u Kvedlinburgu',
+  type: 'etnonim', root: 'sorb', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt, Kvedlinburg',
+  lat: 51.7886, lon: 11.1417,
+  attested: 'stih iz zbirke Melhiora Goldasta (XVII vek), pripisan Hajnrihu I (919–936); citirano u disputaciji 1675., tačka VI.2',
+  period: 'Novi vek',
+  etym: 'Disputacija iz 1675. navodi, po Goldastu, stih „starog nepouzdanog germanskog pesnika" stavljen u usta Hajnrihu I: Vend, Dan, Sorb, Bomen, Markoman, Delmanc su moji podanici. Kao izvor za X vek stih ne vredi ništa — novovekovni je prenos poznog speva, a i sama disputacija pesnika naziva nepouzdanim. Vrednost mu je druga i vrlo precizna: u istom nizu Vend, Sorb i Delmanc stoje kao TRI odvojene stavke, dakle učena tradicija oko 1600. te nazive razlikuje, dok ih savremena popularna literatura redovno stapa u jedan (v. v058, e045). Za stvarnu potvrdu imena u ranom srednjem veku v. c001 i c055.',
+  link: 'disputed', conf: 'niska',
+  src: ['Goldast, Rerum Alamannicarum scriptores / Rerum Bohemicarum scriptores (XVII vek)', 'Krüger–Jetze, Disputatio historica de Serbis (1675), tačka VI.2', 'Widukind Korvejski, Res gestae Saxonicae', 'Lübke, Regesten zur Geschichte der Slaven an Elbe und Oder']
 }
 
 );
