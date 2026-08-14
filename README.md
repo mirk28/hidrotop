@@ -4,7 +4,7 @@ Interaktivna svetska karta i baza toponima, hidronima i oronima izvedenih iz če
 sa paleobalkanskim slojem, arhaizirajućim egzonimima i raškim korpusom, i sa kritičkom etimološkom
 analizom svakog naziva — **izvedenom dvaput, po jednom za svaki model porekla**.
 
-**581 unos · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+**582 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
 
 ### Dva modela, jedna baza
 
@@ -36,7 +36,7 @@ Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju razli
 
 | Porodica | Koreni | Unosa | Boja |
 |---|---|---|---|
-| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `zeriuan-` `sueb-` `suav-` `sebr-` `pasrb-` | 228 | zlatna |
+| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `zeriuan-` `sueb-` `suav-` `sebr-` `pasrb-` | 229 | zlatna |
 | **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 50 | zelena |
 | **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 58 | tirkizna |
 | **ANT** | `ant-` `anti-` `ante-` | 17 | ljubičasta |
@@ -254,6 +254,12 @@ preslovljavanje ne sme da pokvari, pa ono nije doslovno nego u tri sloja zaštit
    sadrže i srpska imena i srpske naslove — iz njih bi u zaštitu upale obične srpske reči.
 4. **Imenovani izuzeci** — ostalo što pravila 2 i 3 ne hvataju: *Suebi*, *olim*, *Superior*, nazivi
    formata i marki. Uz to `<code>` u metodologiji drži jezičke oblike i ne preslovljava se.
+5. **Rimski brojevi i oznake sa cifrom.** Rimski broj se u srpskom ćiriličnom tekstu piše latinicom, pa
+   „II vek" ostaje „II век", a ne „ИИ век"; provera ide pravim obrascem rimskog broja, tako da reč *ILI*
+   u njega ne upada, a jednoslovno *I* je izuzeto jer je veznik. Isto važi za nizove slova spojene sa
+   cifrom, koji su oznake a ne reči: haplogrupe (`R1a-Z93`, `I2a-CTS10228`, `E-V13`) i unutrašnje oznake
+   zapisa (`b061`). Traži se po celoj grozdi vezanoj crticama, jer je u `E-V13` slovo *E* odvojeno od
+   cifre pa bi samo ono prešlo u ćirilicu i dalo mešavinu pisama.
 
 Pravilo 3 ima i svoj protivteg: `IZ_BAZE_STOP` u `js/translit.js` izuzima reči koje se u polju
 `local` javljaju kao deo imena ali su u prozi obične srpske reči — *ras*, *rosa*, *narod*, *Srbi*,
@@ -369,7 +375,7 @@ dve ocene stvarno preboji kad se režim promeni — inače bi treći režim bio 
 prikaže obe ocene i oba čitanja, a da zapis sa jednom ocenom ne dobije napomenu o dva modela. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
 ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
 stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
-da povratni prolaz vrati tačno original i — najvažnije — da svih 581 naziv u tabeli stoji doslovno
+da povratni prolaz vrati tačno original i — najvažnije — da svih 582 naziva u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 
 ---

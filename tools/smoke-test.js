@@ -171,7 +171,22 @@ const LINKS = Object.keys(META.links);
     ['srpski narod i Sloveni', 'српски народ и Словени'],
     ['Srbi, Vlasi i Slovenci', 'Срби, Власи и Словенци'],
     ['rosa i vlaga', 'роса и влага'],
-    ['XII vek', 'XII век']
+    ['XII vek', 'XII век'],
+    // Rimski brojevi ostaju latinicom i kad ne sadrže X: „ИИ век" nije srpski
+    // zapis. Veznik „I" je izuzetak, jer je češći od rimske jedinice.
+    ['II vek', 'II век'],
+    ['V vek p.n.e.', 'V век п.н.е.'],
+    ['II–IV vek n.e.', 'II–IV век н.е.'],
+    ['I ovde je isto', 'И овде је исто'],
+    ['ili ovako ILI onako', 'или овако ИЛИ онако'],
+    // Oznake spojene sa cifrom su citirani oblici, ne reči — uključujući i
+    // grozd vezan crticom, gde bi se pisma inače pomešala („Е-V13").
+    ['I2a-CTS10228', 'I2a-CTS10228'],
+    ['E-V13', 'E-V13'],
+    ['R1a-Z93 i I2a-PH908', 'R1a-Z93 и I2a-PH908'],
+    ['v. b061 i e041', 'в. b061 и e041'],
+    ['XIX-vekovnog', 'XIX-вековног'],
+    ['do 45,8 odsto', 'до 45,8 одсто']
   ]) {
     ok(T.uĆirilicu(ulaz) === izlaz,
       `"${ulaz}" preslovljeno u "${T.uĆirilicu(ulaz)}", očekivano "${izlaz}"`);
