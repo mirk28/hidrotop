@@ -78,6 +78,11 @@
   var STRANE_REČI = ('rascia rasciani rascie rasna rasnal rasneas rasenna ' +
     'suebi suebicum suevi suavi suavia semnones suiones ' +
     'surbi surbiorum sorabi sorabici sorabos zeriuani ' +
+    // panonski niz oko Ptolomejevog Σέρβινον i stanice na Savi
+    'serbinon serbinum serbitium seruitio servitii servitium altinom ' +
+    'certissa certissia jovallum berbis iazyges ravennatis cosmographia ' +
+    // rečenica Bavarskog geografa o Zeriuanima, koja se navodi u celini
+    'quod tantum est ut eo et cunctae gentes sclavorum sint originem sicut affirmant ducant ' +
     'servia serbia serboi servus servi sclavus sclavi sclaveni sclavonia ' +
     'sclavinia saqaliba veneti venedi venethi venetae enetoi antes antae ' +
     'naissus scupi ulpiana viminacium singidunum astibo stobi salona ' +

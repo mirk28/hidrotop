@@ -51,7 +51,7 @@ window.HIDROTOP.meta = {
   version: '1.0',
   roots: ['srb', 'srbi', 'serb', 'serbi', 'sarb', 'sarbi', 'sorb', 'sorbi',
           'sorab', 'sorabi', 'sard', 'sardi', 'serd', 'sirb', 'surb', 'sirv',
-          'sorv', 'zerv', 'serv',
+          'sorv', 'zerv', 'serv', 'zeriuan',
           // germanski koren *swe- „svoj, sopstveni" i njegovi izdanci; ulazi u
           // bazu kao kontrolna grupa, jer se sueb-/suav- redovno brka sa srb-
           'sueb', 'suev', 'suav', 'semnon', 'suion',

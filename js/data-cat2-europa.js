@@ -88,7 +88,9 @@ window.HIDROTOP.places.push(
   type: 'horonim', root: 'serb', cat: 2, country: 'Nemačka / Češka / Poljska', region: 'Boiohaemum — Lužica — Šlezija',
   lat: 51.0000, lon: 13.5000, attested: '949–952. (DAI, gl. 32)', period: 'Rani srednji vek',
   etym: 'Konstantin VII Porfirogenit navodi da su Srbi došli iz „Bojki", zemlje koja se graniči sa Franačkom i „Velikom Hrvatskom, nekrštenom, zvanom i Bela", i da se nekrštena Srbija nalazi „iza Turske" (Ugarske). Lokacija je predmet dvovekovne rasprave: Lužica, Šlezija, Boiohaemum (Češka) ili Galicija (Bojki/Bojkovina u Karpatima). Kartografska tačka je konvencionalna, u središtu najprihvaćenije (lužičko-češke) hipoteze.',
-  link: 'direct', conf: 'niska',
+  link: 'direct',
+  etymAuto: 'Oba modela ovaj naziv ocenjuju isto — ime jeste etnonimsko — ali iz istog poglavlja izvode suprotno. Migracionističko čitanje u DAI 32 vidi izveštaj o seobi: Srbi dolaze sa severa u vreme Iraklija. Kontinuitetno ga čita kao carsku konstrukciju o poreklu, kakvih u istom spisu ima i za Hrvate, i navodi tri stvari koje idu u tu stranu: Porfirogenit piše tri veka posle događaja o kome govori, u istom poglavlju daje očito netačnu etimologiju imena Srba od latinskog servus, a njegov opis „Bele Srbije" toliko je neodređen da nauka o njegovoj lokaciji dve stotine godina nije postigla saglasnost. Relja Novaković je upravo iz te neodređenosti izveo tezu da izvor beleži smer suprotan od pretpostavljenog — širenje ka severu, a ne sa severa. Ovde treba biti tačan: iz nesigurne ubikacije ne sledi obrnut smer, sledi samo da izvor ne nosi težinu koja mu se pripisuje.',
+  conf: 'niska',
   src: ['Constantinus Porphyrogenitus, DAI 32', 'Novaković, Odakle su Srbi došli na Balkansko poluostrvo', 'Ćirković, Srbi među evropskim narodima']
 },
 {
@@ -491,6 +493,22 @@ window.HIDROTOP.places.push(
   etym: 'Preko 100 slovenskih gradišta u Lužici (Radibor, Göda/Hodźij, Zahsdorf) nemački se nazivaju „Slawenburg" ili „Sorbenwall". Reč je o arheološkoj, ne o zabeleženoj toponimiji, ali je najneposredniji materijalni trag srpskog imena u Nemačkoj.',
   link: 'direct', conf: 'srednja',
   src: ['Herrmann, Die Slawen in Deutschland (1985)', 'Billig, Die Burgwardorganisation im obersächsisch-meißnischen Raum']
+},
+/* Jedini izvor koji izričito govori o jednoj postojbini iz koje se šire svi
+   slovenski narodi. Stoji kao samostalan unos, a ne kao napomena uz popis
+   (v. s013), zato što je to središnji pisani oslonac kontinuitetnog modela. */
+{
+  id: 'c061', name: 'Zeriuani (Bavarski geograf)', local: 'Zeriuani', modern: 'neubicirano',
+  type: 'etnonim', root: 'zeriuan', cat: 2, country: 'Ukrajina / Poljska',
+  region: 'istočna granica popisa; najčešće Volinj ili Srednje Podnjeprovlje',
+  lat: 50.7000, lon: 25.3000,
+  attested: 'oko 850. (Descriptio civitatum ad septentrionalem plagam Danubii)', period: 'Rani srednji vek',
+  etym: 'Bavarski geograf o ovom narodu kaže jednu jedinu, ali izuzetnu rečenicu: „Zeriuani, quod tantum est regnum ut ex eo cunctae gentes Sclavorum exortae sint et originem, sicut affirmant, ducant" — Zeriuani, čije je kraljevstvo toliko da su iz njega potekli svi slovenski narodi i, kako tvrde, iz njega vode poreklo. Ubikacija je nepoznata i predlozi se razilaze: Severjani na Desni, Volinjani, Sarmati, ili iskvaren zapis nekog drugog imena. Izjednačenje sa Srbima predložio je Šafarik i za njim deo srpske istoriografije, oslanjajući se na to što isti popis na drugom mestu navodi i Surbi sa pedeset gradova. Migracionističko čitanje na to odgovara da su Surbi i Zeriuani u spisu dve odvojene stavke u dva odvojena dela teksta (v. e016), da rečenica sadrži izričito „sicut affirmant" — dakle prenosi tuđu tvrdnju, a ne nalaz sastavljača — i da je reč o učenoj konstrukciji o postojbini, kakvih u ranosrednjovekovnoj etnografiji ima mnogo. Tačka je konvencionalna, u Volinju.',
+  link: 'disputed',
+  linkAuto: 'probable',
+  etymAuto: 'Za kontinuitetni model ovo je najvažniji pisani izvor koji ima, i to iz dva razloga. Prvo, jedini je tekst koji izričito tvrdi da svi slovenski narodi potiču iz jednog kraljevstva — dakle da postoji jedno jezgro i da je širenje išlo iz njega, što je upravo oblik tvrdnje koji ovaj model postavlja. Drugo, stoji u istom spisu u kome su i Surbi sa pedeset gradova, pa se ta dva podatka čitaju zajedno: ime Zeriuani se izvodi iz istog niza kao Serb-, sa istočnoslovenskim ozvučenjem početnog s-. Slabo mesto je ubikacija, i ono je ozbiljno: ako Zeriuani leže na Desni ili u Volinju, jezgro ispada severoistočno od Karpata, a ne u Podunavlju — pa isti izvor koji govori o jednoj postojbini ne govori nužno o balkanskoj. Zato „verovatna veza" sa imenom, uz izričitu napomenu da smer širenja iz ovog izvora ne sledi sam po sebi.',
+  conf: 'niska',
+  src: ['Descriptio civitatum ad septentrionalem plagam Danubii (Bavarski geograf), oko 850', 'Šafařík, Slovanské starožitnosti (1837)', 'Herrmann, Zur Struktur und Datierung des Bayerischen Geographen', 'Novaković, Odakle su Sloveni došli na Balkan', 'Ćirković, Srbi među evropskim narodima']
 }
 
 );

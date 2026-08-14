@@ -6,17 +6,25 @@ window.HIDROTOP.places.push(
 {
   id: 'b001', name: 'Servitium', local: 'Servitium', modern: 'Gradiška (Bosanska Gradiška)',
   type: 'toponim', root: 'serv', cat: 1, country: 'Bosna i Hercegovina', region: 'Posavina, Republika Srpska',
-  lat: 45.1442, lon: 17.2506, attested: 'II–IV vek n.e.', period: 'Antika',
-  etym: 'Rimska putna stanica i rečna luka na Savi u Panoniji Inferior, ubeležena na Tabuli Peutingerijani i u Itinerarium Antonini (na trasi Siscia–Sirmium). Naziv se najčešće izvodi iz latinskog servitium („služba, posada, stanica"), moguće preko vojne terminologije, ili iz predrimske (panonsko-ilirske) osnove romanizovane po latinskom modelu. Nema nikakve dokumentovane veze sa slovenskim etnonimom, koji se u ovoj oblasti javlja tek 500 godina kasnije; sličnost je čisto fonetska. Uprkos tome, mesto se često navodi u amaterskoj literaturi kao „dokaz" antičkih Srba u Posavini.',
-  link: 'unrelated', conf: 'visoka',
-  src: ['Tabula Peutingeriana, segm. V', 'Itinerarium Antonini 265,6', 'Miller, Itineraria Romana (1916)']
+  lat: 45.1442, lon: 17.2506,
+  attested: 'II–IV vek n.e.; Servitium (It. Ant. 265,6), Seruitio (Tab. Peut.), Servitii (Not. Dign.), Serbitium (Ravenjanin IV.19)',
+  period: 'Antika',
+  etym: 'Rimska putna stanica i rečna luka na Savi u Panoniji Inferior, na trasi Siscia–Sirmium, zabeležena u četiri izvora: Itinerarium Antonini (Servitium), Tabula Peutingeriana (Seruitio), Notitia Dignitatum (Servitii) i Ravenska kosmografija (Serbitium). Naziv se najčešće izvodi iz latinskog servitium („služba, posada, stanica"), moguće preko vojne terminologije, ili iz predrimske panonsko-ilirske osnove romanizovane po latinskom modelu. Po migracionističkom čitanju veze sa slovenskim etnonimom nema: on se u ovoj oblasti javlja pet vekova kasnije, tri od četiri zapisa imaju v a ne b, a oblik iz Ravenske kosmografije je najpozniji i najnepouzdaniji od sva četiri. Priručnici ovu stanicu obično izjednačavaju i sa Ptolomejevim Σέρβινον, ali Ptolomejeve koordinate padaju znatno severnije — v. b061.',
+  link: 'unrelated',
+  linkAuto: 'disputed',
+  etymAuto: 'Kontinuitetni model polazi od toga da je b u ovom imenu posvedočeno dvaput nezavisno — kod Ptolomeja (Σέρβινον, II vek) i kod Ravenjanina (Serbitium, VII–VIII vek) — dakle na oba kraja predaje, pa ga ne drži za pisarsku omašku nego za stariji oblik koji je latinska putna nomenklatura prilagodila razumljivom servitium. Ako je tako, ime bi bilo posvedočeno na Savi vekovima pre 631, i to na prostoru na kome Srbi kasnije nesporno jesu. Ocena ostaje „sporno", a ne viša, i to iz dva razloga koja i sam ovaj model mora priznati: tri od četiri zapisa imaju v, a latinsko servitium je za rimsku putnu stanicu semantički savršeno objašnjenje koje ne traži nikakav etnonim. Napomena o susedstvu: današnji Srbac je nekoliko kilometara odavde, ali je to ime iz XIX veka i sa antičkim nema veze (v. b033).',
+  conf: 'visoka',
+  src: ['Tabula Peutingeriana, segm. V', 'Itinerarium Antonini 265,6', 'Notitia Dignitatum', 'Anonymi Ravennatis Cosmographia IV.19', 'Miller, Itineraria Romana (1916)', 'Gračanin, „Rimske prometnice i komunikacije u kasnoantičkoj južnoj Panoniji", Scrinia Slavonica 10 (2010)']
 },
 {
   id: 'b002', name: 'Serdica / Sardica', local: 'Σαρδική / Ulpia Serdica', modern: 'Sofija (София)',
   type: 'toponim', root: 'serd', cat: 1, country: 'Bugarska', region: 'Sofijska kotlina',
   lat: 42.6975, lon: 23.3242, attested: 'I vek p.n.e. (Dion Kasije); Ulpia Serdica od 106. n.e.', period: 'Antika',
   etym: 'Grad tračkog plemena Serdi (Σέρδοι), koje Plinije i Ptolomej smeštaju u gornje Porečje Iskra. Ime plemena je tračko ili keltsko (postoji hipoteza o keltskom sloju posle invazije 279. p.n.e.). Oblik Sardica javlja se u kasnoantičkim izvorima (Sardički sabor 343). Uprkos učestalom navođenju u pseudoetimologiji, veza sa etnonimom Srb ne postoji — tračko Serdi ima drugu tvorbu i drugu hronologiju. Za mesto ovog grada u paleobalkanskom sloju — kao prestonice provincije Dacia Mediterranea i kao još jednog primera prenosa imena preko romanskog posrednika (Serdica > Sredec) — v. p032 i p008.',
-  link: 'unrelated', conf: 'visoka',
+  link: 'unrelated',
+  linkAuto: 'disputed',
+  etymAuto: 'Kontinuitetni model i ovde traži da se ime ne otpiše zbog datuma: Serdi su posvedočeni od I veka p.n.e., osnova Serd- je na Balkanu domaća, a grad je pod slovenskim imenom Sredec nastavio život bez prekida. Argument protiv je jak i tvorbeni: tračko Serdi ima drugu tvorbu, a prelaz Serdica > Sredec fonetski traži romanski ili grčki posrednik. Zato „sporno": osnova jeste balkanska i starija od seoba, ali njena veza sa *sьrbъ nije pokazana ni jednim glasovnim pravilom.',
+  conf: 'visoka',
   src: ['Ptolemaeus, Geographia III.11', 'Plinius, NH IV.11', 'Detschew, Die thrakischen Sprachreste (1957)']
 },
 {
@@ -24,7 +32,10 @@ window.HIDROTOP.places.push(
   type: 'etnonim', root: 'sard', cat: 1, country: 'Bosna i Hercegovina', region: 'Srednja Bosna, dolina Plive/Vrbasa',
   lat: 44.3400, lon: 17.2700, attested: 'I vek n.e. (Plinije, Nat. Hist. III.143)', period: 'Antika',
   etym: 'Ilirska civitas navedena među peregrinskim zajednicama provincije Dalmacije. Osnova Sard- je ilirska (upor. Sardis u Lidiji, Sardones u Galiji, Sardi na Sardiniji — svi nezavisni refleksi široko rasprostranjene predindoevropske ili staroevropske osnove *sard-). Nema veze sa etnonimom Srb; navodi se ovde jer je koren sard- izričito tražen. Njihovo pravo mesto je među dvadesetak dalmatinskih civitates iz Plinijevog poreskog popisa, o kojima se ne zna ništa osim broja dekurija — v. p051.',
-  link: 'unrelated', conf: 'srednja',
+  link: 'unrelated',
+  linkAuto: 'disputed',
+  etymAuto: 'Kontinuitetni model ovde ima geografski argument koji nije bez težine: Sardeati su posvedočeni tačno u srednjoj Bosni, u dolini Plive i Vrbasa, dakle u kraju koji će vekovima kasnije biti srpski, i to kao domaća zajednica a ne kao došljaci. Ali ostaje ono što ga zaustavlja na „sporno": osnova Sard- javlja se nezavisno od Sardinije do Lidije, pa sama po sebi ne pokazuje ništa, a o jeziku Sardeata nemamo ni jedne reči — ime je jedini podatak koji o njima postoji.',
+  conf: 'srednja',
   src: ['Plinius, NH III.143', 'Bojanovski, Bosna i Hercegovina u antičko doba (1988)']
 },
 {
@@ -32,9 +43,29 @@ window.HIDROTOP.places.push(
   modern: 'zapadna Trakija, dolina Strume',
   type: 'etnonim', root: 'serd', cat: 1, country: 'Bugarska / Grčka', region: 'Trakija',
   lat: 41.6000, lon: 23.4000, attested: 'V vek p.n.e. (Tukidid II.96)', period: 'Antika',
-  etym: 'Tračka plemenska imena sa osnovom Ser-/Serd- (Serretes, Serdi, grad Sirra/Serrai — današnji Seres). Osnova je tračka, verovatno srodna sa ie. *ser- „teći" (hidronimski sloj) ili *ser- „štititi". Ovo je jedan od najstarijih fonetskih „lažnih prijatelja" na Balkanu; nikakva kontinuitetna veza sa slovenskim Srbima nije dokaziva. Serdi su obično tračko pleme Sofijske kotline, potpuno uporedivo sa Dentheletima (p014) ili Timasima (p012); v. i p032.',
-  link: 'unrelated', conf: 'srednja',
+  etym: 'Tračka plemenska imena sa osnovom Ser-/Serd- (Serretes, Serdi, grad Sirra/Serrai — današnji Seres). Osnova je tračka, verovatno srodna sa ie. *ser- „teći" (hidronimski sloj) ili *ser- „štititi". Ovo je jedan od najstarijih fonetskih „lažnih prijatelja" na Balkanu; kontinuitetna veza sa slovenskim Srbima nije dokaziva. Serdi su obično tračko pleme Sofijske kotline, potpuno uporedivo sa Dentheletima (p014) ili Timasima (p012); v. i p032.',
+  link: 'unrelated',
+  linkAuto: 'disputed',
+  etymAuto: 'Isti odnos kao kod b002, i isti ishod: ime je balkansko i starije od seoba, ali je tračko, a prelaz na *sьrbъ nije pokazan. Kontinuitetni model ovde stiče manje nego kod panonskih potvrda, jer Serretes i Serdi leže duboko na jugu, u Trakiji, gde ni sam ne traži jezgro.',
+  conf: 'srednja',
   src: ['Thucydides II.96', 'Detschew, Die thrakischen Sprachreste (1957)']
+},
+/* Ptolomejev Σέρβινον stoji odvojeno od stanice Servitium (b001) zato što se po
+   koordinatama ne poklapaju; identifikacija je pretpostavka priručnikā, ne
+   podatak izvora. */
+{
+  id: 'b061', name: 'Serbinon / Serbinum (Ptolomej)', local: 'Σέρβινον',
+  modern: 'Cabuna ili Gradina kod Virovitice (ubikacija sporna)',
+  type: 'toponim', root: 'serb', cat: 1, country: 'Hrvatska',
+  region: 'Virovitičko-podravska županija; ant. Pannonia Inferior',
+  lat: 45.7570, lon: 17.5778,
+  attested: 'oko 150. n.e. (Ptolemaeus, Geographia 2.16.5, i na Ptolomejevoj karti)', period: 'Antika',
+  etym: 'NAJSTARIJI ZAPIS NIZA serb- NA PROSTORU BIVŠE JUGOSLAVIJE. Ptolomej u Panoniji Inferior navodi Σέρβινον, u nizu sa Βέρβις, Ἰού(β)ολ(λ)ον (Jovallum, verovatno Valpovo) i Κέρτισσα (Certissia, Štrbinci kod Đakova). Priručnici ime obično izjednačavaju sa stanicom Servitium i smeštaju u Gradišku (v. b001), ali Ptolomejeve koordinate padaju oko pola stepena severnije — u okolinu Cabune i Gradine kod Virovitice, odnosno Villánykövesda u Mađarskoj. Veljković i Ilić-Pisum (2022) izvode ga kao panonsko-ilirski oikonim *Sérbinom, iz ie. *serbh- „srkati, gutati; ždrelo, provalija" i ilirskog sufiksa -inom (kao u *Altinom), sa značenjem „mesto izvora, ždrelo sa hučnom vodom", i izričito odbacuju „prasrpsko" čitanje. Tvorbeni argument je jak: sufiks -inom je ilirski, ne slovenski. Tačka je na Cabuni; pouzdanost ubikacije je niska jer se predlozi razilaze i preko državne granice.',
+  link: 'unrelated',
+  linkAuto: 'probable',
+  etymAuto: 'Za kontinuitetni model ovo je središnja potvrda, i tri stvari joj daju težinu. Hronologija: zapis je iz II veka, oko 450 godina pre Fredegarovih Surbi, i to u Panoniji — na prostoru na kome Srbi kasnije nesporno jesu. Oblik: b nije pisarska omaška, jer se isti suglasnik nezavisno javlja i u Ravenskoj kosmografiji (Serbitium, v. b001), dakle na drugom kraju predaje. I koren: *serbh-, kojim se ime objašnjava kao ilirsko, isti je onaj iz koga Šuster-Ševc izvodi i sam etnonim *sьrbъ — pa spor ovde nije o glasovima nego o tvorbi i o hronologiji. Ono što i ovaj model mora prihvatiti jeste da mu sufiks ne pomaže: -inom je panonsko-ilirski, i iz imena se najviše može izvesti da je osnova bila živa na tom prostoru u antici, ne i da je zajednica koja ga je nosila bila slovenska. Zato „verovatna veza", a ne „potvrđena". Ime navode Novaković, Luković-Pjanović i Deretić; Radić i Loma ta čitanja odbacuju, a Putanec je nezavisno, na drugim panonskim toponimima, branio tezu o slovenskom prisustvu u I veku.',
+  conf: 'niska',
+  src: ['Ptolemaeus, Geographia 2.16.5', 'Veljković–Ilić-Pisum, „Je Ptolemajev Serbinon antično srbsko mesto?", Keria 24/1 (2022), 145–155', 'Anreiter, Die vorrömischen Namen Pannoniens (2001)', 'Pokorny, Indogermanisches etymologisches Wörterbuch II, s.v. *serbh-', 'Sciaretta, Toponymy — Ancient Toponymy: Pannonia (2012)', 'Putanec, Ubikacija klasičnih toponima Sisopa i Soroga u Zagreb (1992)', 'Loma, „Toponomastika kao izazov", Književnost i jezik 48 (2001)', 'Radić, Srbi pre Adama i posle njega (2003)']
 },
 
 /* ---------- VIZANTIJSKI I RANOSREDNJOVEKOVNI SLOJ ---------- */

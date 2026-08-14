@@ -46,9 +46,10 @@ for (const p of P) {
       err('linkAuto bez etymAuto — druga ocena mora biti obrazložena');
     }
   }
-  if (p.etymAuto !== undefined && p.linkAuto === undefined) {
-    err('etymAuto bez linkAuto — ako se čitanja razlikuju, razlikuje se i ocena');
-  }
+  // etymAuto sam po sebi je dopušten: postoje nazivi oko kojih se modeli slažu
+  // u oceni veze (ime jeste etnonimsko), a razilaze u tome šta iz njega sledi —
+  // DAI 32 i „Bojki" su takav slučaj.
+  if (p.etymAuto !== undefined && !String(p.etymAuto).trim()) err('prazno polje "etymAuto"');
   if (!META.families[p.family]) err(`nepoznata porodica "${p.family}"`);
   if (!META.categories[p.cat]) err(`nepoznata kategorija "${p.cat}"`);
   if (!META.types[p.type]) err(`nepoznat tip "${p.type}"`);

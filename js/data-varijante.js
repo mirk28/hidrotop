@@ -165,6 +165,7 @@ window.HIDROTOP.places.push(
   type: 'etnonim', root: 'cervet', cat: 2, country: 'Nemačka', region: 'srednji tok Labe',
   lat: 52.1205, lon: 11.6276, attested: 'IV–V vek (Vibius Sequester, De fluminibus: „Albis Germaniae Suevos a Cerveciis dividit")', period: 'Kasna antika',
   etym: 'Jedina antička rečenica u kojoj Suebi i nešto što liči na Srbe stoje jedno pored drugog: Laba u Germaniji deli Sueve od Cerveka. Deo istraživača, počev od Hovorta, u Cervetiis vidi Srbe, i to bi bio njihov najstariji pomen — ali oprez je obavezan iz tri razloga. Prvo, rukopisna tradicija je nesigurna i oblik varira (Cervetiis, Cerveciis, Servetiis). Drugo, Oberlin je 1778. u svom izdanju prešao na Cherusci, po tuđoj konjekturi, i to čitanje je ušlo u mnoga izdanja. Treće, i najvažnije: čak i ako su Cerveci Srbi, rečenica ih od Sueba RAZLIKUJE i deli rekom — ona je, dakle, argument protiv izjednačenja, a ne za njega. Upravo tako je i treba čitati.',
+  etymAuto: 'Kontinuitetni model iz iste rečenice izvlači ono što u njoj i stoji: da na srednjoj Labi u IV ili V veku živi zajednica čije ime počinje sa Serv-/Cerv-, dakle dva veka pre Fredegara i tačno tamo gde će kasnije biti lužički Srbi. Za tu ocenu ne treba nikakvo izjednačenje sa Suebima — naprotiv, razlikovanje koje rečenica pravi ovom modelu ide u korist, jer pokazuje dva različita naroda na dve obale. Ostaje što ostaje: rukopisna predaja koleba (Cervetiis, Cerveciis, Servetiis), Oberlinova konjektura Cherusci je ušla u izdanja, a i sam Vibije Sekvester je kompilator koji imena prepisuje iz starijih spiskova. Zato oba modela ovaj unos ocenjuju isto — kao sporan — a razlikuju se samo u tome koliko iz njega izvode.',
   link: 'disputed', conf: 'niska',
   src: ['Vibius Sequester, De fluminibus fontibus lacubus (ed. Riese)', 'Oberlin, Vibii Sequestris De fluminibus (1778)', 'Howorth, The Spread of the Slaves (1878)', 'Niederle, Slovanské starožitnosti', 'Schuster-Šewc (1985)']
 },
@@ -391,6 +392,19 @@ window.HIDROTOP.places.push(
   etym: 'Zapadni oblik imena, izveden iz latinskog Servia, koji u srednjovekovnom francuskom i engleskom daje Serviani i Servians. Otuda i savremeni engleski Serbs preko oblika Servians, i holandski Serviër. Grafija sa -v- je posledica latinskog posredovanja i vizantijskog Σερβία, ne nekog posebnog izgovora. Za bazu je ovo poslednja karika u nizu koji počinje kod Fredegara: Surbi u VII veku, Sorabi u IX, Σέρβλοι u X, Zribia u XII, Servians u XIV — isto ime, sedam vekova i pet pisarskih tradicija.',
   link: 'direct', conf: 'srednja',
   src: ['francuske hronike XIII–XV veka', 'Perugini, Dizionario italiano-latino, s.v. Serbia', 'OnzeTaal, Serf, Serven / Serviër', 'Ćirković, Srbi među evropskim narodima']
+},
+{
+  id: 'e040', name: 'Serboi sa Jazigima u Panoniji — hipoteza', local: 'Serboi, Iazyges', family: 'srb',
+  modern: 'Panonska nizija po hipotezi',
+  type: 'etnonim', root: 'serb', cat: 2, country: 'Srbija / Mađarska', region: 'Panonska nizija između Dunava i Tise',
+  lat: 46.1000, lon: 20.1000,
+  attested: 'I vek n.e. (dolazak Jaziga u Panoniju) kao oslonac hipoteze; teza XX–XXI vek', period: 'Antika',
+  etym: 'Hipoteza koja povezuje dva podatka koji sami po sebi nisu sporni: Ptolomejeve Σέρβοι u Sarmatiji (v. a001) i doseljenje sarmatskih Jaziga u Panonsku niziju u I veku n.e., posvedočeno kod Plinija i Tacita i arheološki dobro potvrđeno. Pretpostavka je da je deo Serboa došao sa Jazigima i da je po njima nazvano panonsko Σέρβινον (v. b061). Prednost ove hipoteze nad ostalima je što ne zahteva ni slovenski jezik u antici ni prazan prostor: traži samo jednu sarmatsku grupu na dokumentovanom putu. To je ujedno i njena granica — ako su Serboi bili iranofoni Sarmati, njihovo ime u Panoniji ne dokazuje slovensko prisustvo nego prenos imena, pa se veza sa *sьrbъ i dalje mora dokazati zasebno (v. e028 za iransku etimologiju istog imena). Nijedan izvor Serboe u Panoniji ne pominje; ceo niz je konjektura.',
+  link: 'disputed',
+  linkAuto: 'probable',
+  etymAuto: 'Kontinuitetni model ovu hipotezu koristi kao most, ali mu ona nije neophodna, i to treba razlikovati. Ako je prihvati, dobija posrednika koji objašnjava kako se isto ime u II veku javlja i iza Volge i u Panoniji, bez pozivanja na seobe VI veka. Ako je ne prihvati, ostaje mu jače tumačenje: da je ime u Podunavlju bilo domaće, a da su azijski Σέρβοι istočni izdanak istog niza. U oba slučaja dobija ono što traži — da je ime starije od Fredegara. Ocena „verovatna" odnosi se na vezu imena, ne na hipotezu o Jazigima, koja ostaje konjektura bez ijednog izvora.',
+  conf: 'niska',
+  src: ['Ptolemaeus, Geographia V.8.13', 'Plinius, NH IV.80 i Tacitus, Annales XII.29–30 (Jazigi u Panoniji)', 'Sciaretta, Toponymy — Ancient Toponymy: Pannonia (2012)', 'Vaday, Die sarmatischen Denkmäler des Komitats Szolnok (1989)', 'Trubačev, Etnogenez i kultura drevnejših slavjan']
 }
 
 );

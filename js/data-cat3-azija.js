@@ -8,7 +8,10 @@ window.HIDROTOP.places.push(
   type: 'etnonim', root: 'serb', cat: 3, country: 'Rusija', region: 'Azijska Sarmatija, između Keraunskih planina i reke Rhe (Volge)',
   lat: 44.5000, lon: 44.5000, attested: 'oko 150. n.e. (Claudius Ptolemaeus, Geographia V.8.13)', period: 'Antika',
   etym: 'KLJUČNI ANTIČKI POMEN. Ptolomej u opisu Azijske Sarmatije nabraja plemena između Keraunskih gora i Volge i navodi Σέρβοι (Serboi) uz Orinaje i Vale. Rasprava traje od Šafarika (1837): (a) romantičarska škola vidi u njima pretke Slovena-Srba, tvrdeći kavkasko-sarmatsku prapostojbinu; (b) savremena nauka (Trubačev delimično, većina slavista i iranista) smatra da je reč o iranofonom sarmatskom plemenu čije ime je fonetski slično, ali genetski nepovezano sa slovenskim *sьrbъ; (c) srednja pozicija dopušta da je slovenski etnonim iranskog (sarmatskog) porekla, preuzet u epohi slovensko-iranskih dodira u Podnjeprovlju. Nijedna varijanta nije dokazana; jezički materijal je preoskudan. Koordinate su rekonstrukcija Ptolomejevog opisa, ne merenje.',
-  link: 'disputed', conf: 'srednja',
+  link: 'disputed',
+  linkAuto: 'probable',
+  etymAuto: 'Kontinuitetni model ovaj pomen čita kao potvrdu imena, a ne kao homonim: Ptolomej beleži etnonim, ne toponim, i beleži ga u II veku — četiri i po veka pre Fredegara. Smer izvođenja je pri tome obrnut od romantičarskog: ne traži se kavkaska prapostojbina iz koje su Srbi došli, nego se azijski Σέρβοι tumače kao istočni izdanak imena koje se iz podunavsko-balkanskog jezgra širilo na sve strane, kao što se isto ime nalazi i u Lužici i u Panoniji. Za taj obrnuti smer govori i to što je najveća gustina imena na zapadu i jugu, a ne na istoku. Ono što ostaje neodgovoreno, i zbog čega ocena nije „potvrđena", jeste kako bi se ime prenelo preko dve hiljade kilometara stepe bez ijednog posrednog zapisa, i to u tekstu koji isti pisac piše o iranofonoj Sarmatiji. V. i b061 za panonsku potvrdu istog niza kod istog pisca.',
+  conf: 'srednja',
   src: ['Ptolemaeus, Geographia V.8.13 (ed. Müller)', 'Šafařík, Slovanské starožitnosti (1837)', 'Trubačev, Etnogenez i kultura drevnejših slavjan', 'Popović, Prilog o Serbima kod Ptolomeja']
 },
 {
@@ -16,7 +19,10 @@ window.HIDROTOP.places.push(
   type: 'etnonim', root: 'serb', cat: 3, country: 'Rusija', region: 'iza Meotide (Azovsko more), uz Kimerijski Bospor',
   lat: 45.3000, lon: 37.5000, attested: '77. n.e. (Plinius, Naturalis Historia VI.19)', period: 'Antika',
   etym: 'Plinije, nabrajajući narode iznad Meotide, pominje „Serbi" (u nekim rukopisima Serri, Serboi) pored Arreha i Zinha. Zapis je stariji od Ptolomejevog za oko 70 godina i lokalizuje ime u kubanjsko-azovsku zonu. Isti problemi kao kod a001: rukopisna tradicija je nesigurna (varijante Serbi/Serri/Sirbi), a kontekst je nedvosmisleno severnokavkaski i iranofoni. Za ozbiljno istraživanje etnonima ovo je, uz Ptolomeja i Fredegara, jedan od tri stožerna teksta.',
-  link: 'disputed', conf: 'srednja',
+  link: 'disputed',
+  linkAuto: 'probable',
+  etymAuto: 'Isto čitanje kao kod a001, sa jednom prednošću: Plinijev zapis je iz 77. godine, dakle najstariji pomen imena uopšte, i time — po kontinuitetnom modelu — dokaz da je ime u upotrebi bilo pre svake seobe o kojoj vizantijski izvori govore. Slabost je ista i priznaje se: rukopisna predaja koleba između Serbi, Serri i Sirbi, pa se na jednom slovu ne može zasnovati ni jedna hronologija. Zato „verovatna", ne „potvrđena" veza.',
+  conf: 'srednja',
   src: ['Plinius, Naturalis Historia VI.19 (ed. Mayhoff)', 'Šafařík, Slovanské starožitnosti', 'Ćirković, Srbi među evropskim narodima']
 },
 {
@@ -195,8 +201,11 @@ window.HIDROTOP.places.push(
   id: 'a024', name: 'Serboi na Tabuli Peutingerijani (odsustvo)', local: 'Tabula Peutingeriana', modern: 'kartografski izvor',
   type: 'horonim', root: 'serb', cat: 3, country: '—', region: 'rimska putna karta (kopija XII–XIII v. po originalu IV–V v.)',
   lat: 44.0000, lon: 22.0000, attested: 'IV–V vek (original), XIII vek (sačuvana kopija)', period: 'Kasna antika',
-  etym: 'NEGATIVAN NALAZ — VAŽAN ZA METODU. Na Tabuli Peutingerijani nema nijednog etnonimskog zapisa „Serbi/Sorabi"; jedini relevantan zapis je stanica Servitium u Panoniji (v. b001). Odsustvo je informativno: rimska putna kartografija IV veka ne poznaje Srbe ni na Balkanu ni u Podunavlju, što je saglasno sa datovanjem prvog pomena u 631. (Fredegar). Tačka je postavljena na deonicu Panonije radi vizuelne reference.',
-  link: 'unrelated', conf: 'visoka',
+  etym: 'NEGATIVAN NALAZ — VAŽAN ZA METODU. Na Tabuli Peutingerijani nema nijednog etnonimskog zapisa „Serbi/Sorabi"; jedini relevantan zapis je stanica Seruitio u Panoniji (v. b001). Odsustvo je informativno: rimska putna kartografija IV veka ne poznaje Srbe ni na Balkanu ni u Podunavlju, što je saglasno sa datovanjem prvog pomena u 631. (Fredegar). Argument je utoliko jači što ista karta Venede navodi dvaput (v. v006), dakle nije reč o karti koja narode uopšte ne beleži. Tačka je postavljena na deonicu Panonije radi vizuelne reference.',
+  link: 'unrelated',
+  linkAuto: 'disputed',
+  etymAuto: 'Kontinuitetni model ne spori nalaz nego njegovu dokaznu vrednost, i to sa dva razloga koja treba odvojiti. Prvi je slabiji: Tabula je putna karta, njen posao su stanice i rastojanja, a etnonimi na njoj stoje uzgredno i neravnomerno. Drugi je jači, i tiče se ovog konkretnog imena: na istoj karti stoji Seruitio (v. b001), koje ovaj model upravo drži za zapis imena — pa nalaz nije „nijednog pomena" nego „nijednog pomena u obliku koji priznaje suprotna strana". Protiv oba stoji poređenje sa Venedima, koje je stvarna asimetrija i ne da se objasniti vrstom izvora (v. v006). Zato „sporno": nalaz ostaje, njegova težina je manja nego što izgleda, ali nije nikakva.',
+  conf: 'visoka',
   src: ['Tabula Peutingeriana (Codex Vindobonensis 324)', 'Miller, Itineraria Romana (1916)', 'Talbert, Rome\'s World: The Peutinger Map Reconsidered (2010)']
 },
 {
