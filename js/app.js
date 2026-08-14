@@ -15,11 +15,17 @@
 
   var state = {
     q: '',
-    family: new Set(), cat: new Set(), link: new Set(), type: new Set(), root: new Set(),
-    period: new Set(), group: new Set(),
+    family: new Set(), cat: new Set(), link: new Set(), linkAuto: new Set(),
+    type: new Set(), root: new Set(), period: new Set(), group: new Set(),
     colorMode: 'family',
     filtered: ALL
   };
+
+  // Ocena po kontinuitetnom modelu. Gde je polje izostavljeno, dva modela
+  // čitaju naziv isto, pa se vraća ocena migracionističkog — tako se `linkAuto`
+  // dopisuje samo tamo gde razlika stvarno postoji.
+  function linkAutoOf(p) { return p.linkAuto || p.link; }
+  function modelsDiffer(p) { return linkAutoOf(p) !== p.link; }
 
   var PERIOD_ORDER = ['Antika', 'Kasna antika', 'Rani srednji vek', 'Srednji vek', 'Novi vek', 'Moderno doba'];
   var CONF_LABEL = { visoka: 'pouzdanost visoka', srednja: 'pouzdanost srednja', niska: 'pouzdanost niska' };
@@ -70,14 +76,19 @@
   }
   function coordText(p) { return p.lat.toFixed(4) + ', ' + p.lon.toFixed(4); }
 
-  // U režimu "po porodici" boja nosi porodicu, a šupalj marker označava homonimiju,
-  // tako da su obe analitičke ose vidljive istovremeno.
+  // U režimu "po porodici" boja nosi porodicu, a šupalj marker označava
+  // homonimiju po OBA modela, tako da su obe analitičke ose vidljive
+  // istovremeno. Imena oko kojih se modeli ne slažu ostaju puna, jer ih jedan
+  // od dva modela drži za etnonimska.
   function pinColor(p) {
-    return state.colorMode === 'link' ? META.links[p.link].color : META.families[p.family].color;
+    if (state.colorMode === 'link') return META.links[p.link].color;
+    if (state.colorMode === 'linkauto') return META.links[linkAutoOf(p)].color;
+    return META.families[p.family].color;
   }
   function pinHtml(p) {
     var color = pinColor(p);
-    var hollow = state.colorMode === 'family' && p.link === 'unrelated';
+    var hollow = state.colorMode === 'family' &&
+      p.link === 'unrelated' && linkAutoOf(p) === 'unrelated';
     // Oronim je isečen clip-path-om pa nema ivicu koja bi nosila "šuplji" prikaz;
     // za njega homonimiju označavamo prozirnom ispunom uz obojen obris.
     var style = !hollow
@@ -88,8 +99,21 @@
     return '<div class="pin ' + p.type + (hollow ? ' hollow' : '') + '" style="' + style + '"></div>';
   }
 
+  // Oznaka ocene: jedna kad se modeli slažu, dve kad se razilaze — jer je
+  // razlika između njih glavni podatak takvog unosa, a ne fusnota.
+  function badgeHtml(o, key, prefix) {
+    var lk = META.links[key], tag = o.tag || 'div';
+    return '<' + tag + ' class="' + o.cls + '" style="background:' + lk.color + '22;color:' + lk.color +
+      ';border:1px solid ' + lk.color + '55">' + (prefix ? esc(prefix) + ' ' : '') +
+      esc(lk[o.text || 'short']) + '</' + tag + '>';
+  }
+  function badgesHtml(p, o) {
+    return modelsDiffer(p)
+      ? badgeHtml(o, p.link, 'mig.') + badgeHtml(o, linkAutoOf(p), 'kont.')
+      : badgeHtml(o, p.link);
+  }
+
   function markerFor(p) {
-    var color = META.links[p.link].color;
     var icon = L.divIcon({ className: '', html: pinHtml(p), iconSize: [15, 15], iconAnchor: [7, 7] });
     var m = L.marker([p.lat, p.lon], { icon: icon, riseOnHover: true });
 
@@ -103,8 +127,7 @@
         'Prvi trag: <span data-lat>' + esc(p.attested) + '</span>' +
       '</div>' +
       '<div class="t-coord">' + coordText(p) + '  ·  ' + dms(p.lat, true) + ' ' + dms(p.lon, false) + '</div>' +
-      '<div class="t-badge" style="background:' + color + '22;color:' + color + ';border:1px solid ' + color + '55">' +
-        esc(META.links[p.link].short) + '</div>' +
+      badgesHtml(p, { cls: 't-badge' }) +
       '<div class="t-cta">klik za etimološku analizu i izvore</div>',
       { className: 'tip', direction: 'auto', offset: [0, 0], sticky: false }
     );
@@ -120,7 +143,8 @@
   /* ============================ DETALJ ============================ */
 
   function openDetail(p) {
-    var lk = META.links[p.link], ct = META.categories[p.cat], fm = META.families[p.family];
+    var ct = META.categories[p.cat], fm = META.families[p.family];
+    var mm = META.models.mig, mk = META.models.cont;
     var wikiQ = encodeURIComponent(p.name.replace(/\s*\(.*?\)\s*/g, '').split('/')[0].trim());
     var html =
       '<span class="d-root">koren <span data-lat>' + esc(p.root) + '-</span></span>' +
@@ -128,7 +152,7 @@
       (p.local ? '<div class="d-local" data-lat>' + esc(p.local) + '</div>' : '') +
       '<div class="d-badges">' +
         '<span class="d-badge" style="background:' + fm.color + '22;color:' + fm.color + ';border:1px solid ' + fm.color + '55">' + esc(fm.label) + '</span>' +
-        '<span class="d-badge" style="background:' + lk.color + '22;color:' + lk.color + ';border:1px solid ' + lk.color + '55">' + esc(lk.label) + '</span>' +
+        badgesHtml(p, { cls: 'd-badge', tag: 'span', text: 'label' }) +
         '<span class="d-badge" style="background:' + ct.color + '22;color:' + ct.color + ';border:1px solid ' + ct.color + '55">Kat. ' + p.cat + ' — ' + esc(ct.short) + '</span>' +
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(CONF_LABEL[p.conf]) + '</span>' +
         (p.group && META.groups[p.group]
@@ -144,8 +168,19 @@
         '<dt>Prvi pisani trag</dt><dd data-lat>' + esc(p.attested) + '</dd>' +
         '<dt>Period</dt><dd>' + esc(p.period) + '</dd>' +
       '</dl>' +
-      '<div class="d-section-title">Etimologija i kritička beleška</div>' +
-      '<p class="d-etym">' + esc(p.etym) + '</p>' +
+      // Gde postoji drugo čitanje, naslov prvog mora reći čije je — inače bi
+      // migracionističko izgledalo kao ocena baze, a drugo kao primedba na nju.
+      (p.etymAuto || modelsDiffer(p)
+        ? '<div class="d-two-models">' + esc(mm.label) + ' i ' + esc(mk.label) +
+          ' ovaj naziv čitaju različito.</div>' +
+          '<div class="d-section-title">Čitanje po migracionističkom modelu</div>' +
+          '<p class="d-etym">' + esc(p.etym) + '</p>' +
+          (p.etymAuto
+            ? '<div class="d-section-title">Čitanje po kontinuitetnom modelu</div>' +
+              '<p class="d-etym">' + esc(p.etymAuto) + '</p>'
+            : '')
+        : '<div class="d-section-title">Etimologija i kritička beleška</div>' +
+          '<p class="d-etym">' + esc(p.etym) + '</p>') +
       '<div class="d-section-title">Izvori i literatura</div>' +
       '<ul class="d-src" data-lat>' + p.src.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
       '<div class="d-links">' +
@@ -198,6 +233,17 @@
   buildChips('#f-link', 'link', Object.keys(META.links).map(function (k) {
     return { val: k, label: META.links[k].short, n: linkCounts[k] || 0, color: META.links[k].color };
   }));
+  // Druga osa: ista pet vrednosti, ali po kontinuitetnom modelu. Brojači se
+  // računaju preko linkAutoOf, pa unosi bez tog polja ulaze u istu klasu kao
+  // po migracionističkom.
+  var linkAutoCounts = {};
+  ALL.forEach(function (p) {
+    var k = linkAutoOf(p);
+    linkAutoCounts[k] = (linkAutoCounts[k] || 0) + 1;
+  });
+  buildChips('#f-linkauto', 'linkAuto', Object.keys(META.links).map(function (k) {
+    return { val: k, label: META.links[k].short, n: linkAutoCounts[k] || 0, color: META.links[k].color };
+  }));
   buildChips('#f-type', 'type', Object.keys(META.types).map(function (k) {
     return { val: k, label: META.types[k].icon + ' ' + k, n: typeCounts[k] || 0 };
   }).filter(function (e) { return e.n; }));
@@ -245,12 +291,14 @@
     if (state.family.size && !state.family.has(p.family)) return false;
     if (state.cat.size && !state.cat.has(String(p.cat))) return false;
     if (state.link.size && !state.link.has(p.link)) return false;
+    if (state.linkAuto.size && !state.linkAuto.has(linkAutoOf(p))) return false;
     if (state.type.size && !state.type.has(p.type)) return false;
     if (state.root.size && !state.root.has(p.root)) return false;
     if (state.period.size && !state.period.has(p.period)) return false;
     if (state.group.size && !state.group.has(p.group)) return false;
     if (state.q) {
-      var hay = [p.name, p.local, p.modern, p.country, p.region, p.etym, p.attested, p.root,
+      var hay = [p.name, p.local, p.modern, p.country, p.region, p.etym, p.etymAuto || '',
+                 p.attested, p.root,
                  META.families[p.family].label,
                  p.group && META.groups[p.group] ? META.groups[p.group].label : '',
                  p.src.join(' ')].join(' ').toLowerCase();
@@ -328,7 +376,6 @@
         '</tr></thead><tbody>';
 
       rows.forEach(function (p) {
-        var lk = META.links[p.link];
         html += '<tr data-id="' + p.id + '">' +
           '<td class="nm" data-lat>' + esc(p.name) + (p.local && p.local !== p.name ? '<br><span style="color:var(--fg-dim);font-weight:400">' + esc(p.local) + '</span>' : '') + '</td>' +
           '<td data-label="Danas">' + (p.modern ? '<span data-lat>' + esc(p.modern) + '</span>' : '<span style="color:#5c6473">—</span>') + '</td>' +
@@ -336,7 +383,8 @@
           '<td data-label="Lokacija">' + esc(p.country) + '<br><span style="color:var(--fg-dim)">' + esc(p.region) + '</span></td>' +
           '<td class="co" data-label="Koordinate">' + coordText(p) + '</td>' +
           '<td data-label="Prvi trag"><span data-lat>' + esc(p.attested) + '</span><br><span style="color:var(--fg-dim)">' + esc(p.period) + '</span></td>' +
-          '<td class="et" data-label="Etimologija"><span class="tag" style="background:' + lk.color + '22;color:' + lk.color + '">' + esc(lk.short) + '</span><br>' +
+          '<td class="et" data-label="Etimologija">' +
+            badgesHtml(p, { cls: 'tag', tag: 'span' }) + '<br>' +
             esc(p.etym.length > 230 ? p.etym.slice(0, 230).replace(/\s\S*$/, '') + '…' : p.etym) + '</td>' +
         '</tr>';
       });
@@ -527,11 +575,17 @@
   }
 
   $('#exp-csv').addEventListener('click', function () {
+    // `linkAuto` se u izvozu razrešava, a ne prazni: korisnik tabele nema
+    // pravilo o podrazumevanoj vrednosti, pa mu se daje ocena za svaki red.
     var cols = ['id', 'name', 'local', 'modern', 'family', 'type', 'root', 'group', 'cat', 'country', 'region',
-                'lat', 'lon', 'attested', 'period', 'link', 'conf', 'etym', 'src'];
+                'lat', 'lon', 'attested', 'period', 'link', 'linkAuto', 'conf', 'etym', 'etymAuto', 'src'];
     var q = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
     var csv = cols.join(';') + '\n' + state.filtered.map(function (p) {
-      return cols.map(function (c) { return q(c === 'src' ? p.src.join(' | ') : p[c]); }).join(';');
+      return cols.map(function (c) {
+        if (c === 'src') return q(p.src.join(' | '));
+        if (c === 'linkAuto') return q(linkAutoOf(p));
+        return q(p[c]);
+      }).join(';');
     }).join('\n');
     download('srb-onomasticon.csv', csv, 'text/csv');
   });
@@ -545,6 +599,7 @@
       type: 'FeatureCollection',
       features: state.filtered.map(function (p) {
         var props = {}; Object.keys(p).forEach(function (k) { if (k !== 'lat' && k !== 'lon') props[k] = p[k]; });
+        props.linkAuto = linkAutoOf(p);
         return { type: 'Feature', geometry: { type: 'Point', coordinates: [p.lon, p.lat] }, properties: props };
       })
     };
@@ -611,7 +666,11 @@
   function renderLegend() {
     var byFam = state.colorMode === 'family';
     var src = byFam ? META.families : META.links;
-    $('#legend-title').textContent = byFam ? 'Legenda — porodica etnonima' : 'Legenda — veza sa etnonimom';
+    $('#legend-title').textContent = byFam
+      ? 'Legenda — porodica etnonima'
+      : state.colorMode === 'linkauto'
+        ? 'Legenda — veza po kontinuitetnom modelu'
+        : 'Legenda — veza sa etnonimom (migracionistički model)';
     // Redosled mora pratiti isti ključ kao filteri i tabele — `order` za
     // porodice, `rank` za vrednosti veze — a ne redosled pisanja u core.js.
     var keys = byFam ? FAM_KEYS : Object.keys(src).sort(function (a, b) {
@@ -621,11 +680,13 @@
       return '<li><span class="dot" style="background:' + src[k].color + '"></span>' +
         src[k].label + '</li>';
     }).join('') + (byFam
-      ? '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>šupalj marker = homonimija</li>'
+      ? '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>šupalj marker = homonimija po oba modela</li>'
       : '');
     $('#legend-note').textContent = byFam
       ? 'Oblik ikone označava tip objekta. Pređite mišem preko markera za brzi pregled, kliknite za punu analizu.'
-      : 'Boja prikazuje da li ime zaista potiče od etnonima. Oblik ikone označava tip objekta.';
+      : state.colorMode === 'linkauto'
+        ? 'Isti nazivi, ocenjeni po kontinuitetnom modelu. Uporedite sa režimom „po vezi": razlika su unosi oko kojih se dva modela ne slažu.'
+        : 'Boja prikazuje da li ime potiče od etnonima po većinskom stanovištu struke. Oblik ikone označava tip objekta.';
   }
 
   // setIcon ne dopire do markera koji su trenutno sakriveni unutar klastera,

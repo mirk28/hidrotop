@@ -22,14 +22,29 @@
 |---|---|
 | Ukupno unosa | **578** |
 | Država i teritorija | 62 |
-| Potvrđena veza sa etnonimom | **260** |
-| Verovatna veza | 37 |
-| Sporni slučajevi | 32 |
-| Nepovezano (homonimija) | **206** |
-| Arhaizirajući egzonimi | 43 |
+| Naziva koje dva modela čitaju različito | **0** |
 | Toponima / hidronima / oronima / horonima / etnonima | 281 / 28 / 4 / 108 / 157 |
 
-> **Osnovni zaključak.** Od 578 pregledanih naziva, 297 ima potvrđenu ili verovatnu vezu sa etnonimom, dok je 206 nazivā nepovezano. Većina „srpski zvučnih" imena na svetu potiče iz latinskog `sorbus` (oskoruša), rimskog imena `Servius`, persijskog `sar-` („čelo, glava"), lidijskog `Sfard` i grčkog `zervós` („levi"). Kod porodice VEN istu ulogu igra keltski pridev \*vindo- „beo" i britski apelativ *venta*; kod porodice ANT grčko ἀντί i hrišćansko ime Anton; kod porodice SLAV, ubedljivo najmasovnije, praslovensko \*slava „slava" u dvočlanim ličnim imenima. Prava etnonimska imena grupišu se u **dva areala**: Lužica sa češko-poljskim zaleđem, i zapadni Balkan.
+Ocena veze sa etnonimom dvaput je izvedena — po jednom za svaki model porekla:
+
+| Ocena | Migracionistički model | Kontinuitetni model |
+|---|---|---|
+| Potvrđena veza sa etnonimom | **260** | **260** |
+| Verovatna veza | 37 | 37 |
+| Sporni slučajevi | 32 | 32 |
+| Nepovezano (homonimija) | **206** | **206** |
+| Arhaizirajući egzonimi | 43 | 43 |
+
+> **Osnovni nalaz.** Od 578 pregledanih naziva, po migracionističkom modelu 297 ima potvrđenu ili verovatnu vezu sa etnonimom a 206 je nepovezano; po kontinuitetnom je odnos 297 prema 206. Razlika je, dakle, **0 naziva** — i tu je cela rasprava. Ono u čemu se modeli slažu vredi izdvojiti, jer se u polemici obično izgubi: većina „srpski zvučnih" imena na svetu nastala je nezavisno, iz latinskog `sorbus` (oskoruša), rimskog imena `Servius`, persijskog `sar-` („čelo, glava"), lidijskog `Sfard` i grčkog `zervós` („levi"). Kod porodice VEN istu ulogu igra keltski pridev \*vindo- „beo" i britski apelativ *venta*; kod porodice ANT grčko ἀντί i hrišćansko ime Anton; kod porodice SLAV, ubedljivo najmasovnije, praslovensko \*slava „slava" u dvočlanim ličnim imenima. Nijedan model od tih imena ne dobija ništa.
+
+### Dva modela, jedna baza
+
+Rasprava o poreklu Srba vodi se između dva modela, a ova baza ne presuđuje između njih nego ih **oba primenjuje na istu građu**:
+
+- **Migracionistički model.** Sloveni su na Balkan došli u VI i VII veku sa severa, iz prostora između Visle i Dnjepra, a Srbi se pod tim imenom prvi put nesporno javljaju 631. kod Fredegara i 822. u Franačkim analima. Sve što je starije od tog datuma i zvuči srpski jeste homonimija dok se ne dokaže drugačije. Najjači argumenti: pisani izvori (Prokopije, Jordanes, Miracula S. Demetrii) koji seobe opisuju kao savremeni događaj; supstratni rečnik koji rumunski i albanski dele a srpski ne; prelaz antičkih imena preko romanskog posrednika (Astibo > Štip); i datovanje šireg grananja dinarske grane I2a-CTS10228 u zadnje dve hiljade godina, a ne u mezolit. *Nosioci:* Većinsko stanovište slavistike, arheologije i istoriografije; u srpskoj nauci Jireček, Novaković, Ćirković, Loma, Kalić.
+- **Kontinuitetni (autohtonistički) model.** Stanovništvo Balkana i Podunavlja je od mezolita neprekinuto, seobe VI i VII veka bile su promena imena i vlasti a ne smena naroda, a slovensko ime i jezik šire se iz podunavsko-balkanskog jezgra ka severu i istoku — ne obrnuto. Antičke potvrde na srb- zato su građa, a ne šum. Najjači argumenti: neprekinuta hidronimija; antičke potvrde imena (Ptolomejev Σέρβινον u Panoniji, Plinijevi Serbi, Ptolomejevi Σέρβοι) koje su starije od 631; Zeriuani Bavarskog geografa kao izvor koji izričito kaže da iz jednog kraljevstva potiču svi slovenski narodi; i arheogenetski nalaz da je muška linija I2a-PH908 na Balkanu domaća i najraznovrsnija, dok rimska vlast i stepske seobe u njoj nisu ostavile prevlast. *Nosioci:* Manjinsko stanovište; u srpskoj literaturi Šafarik (delom), Relja Novaković, Luković-Pjanović, Pešić, Deretić; u novije vreme čitanja arheogenetskih studija u popularnoj publicistici.
+
+Otuda dve ocene uz svaki naziv: polje `link` nosi ocenu po migracionističkom modelu, polje `linkAuto` po kontinuitetnom, a gde drugog polja nema, oba modela naziv čitaju isto. To važi za veliku većinu unosa — Zerbst, Wrocław i Ras Šamra ne zavise od datuma seoba. Razilaženje je usredsređeno na jedan sloj: **antičke potvrde starije od 631.**
 
 ### Jordanesova trijada — i zašto su sve porodice prikazane zajedno
 
@@ -62,6 +77,8 @@ Zanimljivo je i da je svako od četiri imena završilo u vladarskoj tituli ili i
 
 Uz svaki unos stoji i pouzdanost **lokacije i identifikacije** (visoka / srednja / niska) — ona se odnosi na ubikaciju, ne na etimologiju.
 
+Kod naziva oko kojih se modeli ne slažu u istoj koloni stoje **dve oznake**, uvedene sa `mig.` i `kont.`, i ispod njih dva čitanja. Kad je oznaka jedna, oba modela naziv čitaju isto.
+
 ---
 
 ---
@@ -70,13 +87,13 @@ Uz svaki unos stoji i pouzdanost **lokacije i identifikacije** (visoka / srednja
 
 Izvorni korpus ovog kataloga. Koreni `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-`.
 
-Etnonim je ime **jednog konkretnog naroda**, prvi put nesporno zabeleženo 631. godine kod Fredegara. Toponimski je najproduktivniji od tri korena: daje na stotine imena naselja, gotovo isključivo oikonima (imena mesta), koncentrisanih u dva areala — Lužica sa češko-poljskim zaleđem, i zapadni Balkan.
+Etnonim je ime **jednog konkretnog naroda**. Po migracionističkom čitanju prvi nesporni pomen je Fredegarov iz 631, a sve starije je homonimija; po kontinuitetnom, potvrde počinju vekovima ranije — Ptolomejev Σέρβινον u Panoniji (II vek), Plinijevi *Serbi* iznad Meotide, Ptolomejevi Σέρβοι u Sarmatiji. **Ovde je i najveći deo razilaženja dva modela u celoj bazi.** Nezavisno od modela, koren je toponimski najproduktivniji: daje na stotine imena naselja, gotovo isključivo oikonima (imena mesta), koncentrisanih u dva areala — Lužica sa češko-poljskim zaleđem, i zapadni Balkan.
 
 *225 unosa — potvrđenih: 83, verovatnih: 33, spornih: 24, nepovezanih: 85, arhaizama: 0*
 
 ## SRB · Kategorija 1: Balkansko poluostrvo
 
-Tri jasno razdvojena sloja: antički (nijedno ime nije etnonimsko), srednjovekovni (vizantijski spisi, srpske povelje, osmanski defteri — etnonimsko imenovanje nesumnjivo) i moderni sloj političkih preimenovanja 1848–2004.
+Tri sloja: antički, srednjovekovni (vizantijski spisi, srpske povelje, osmanski defteri — tu je etnonimsko imenovanje nesumnjivo za oba modela) i moderni sloj političkih preimenovanja 1848–2004. **Antički sloj je sporan sloj cele baze**: migracionistički model u njemu ne priznaje ni jedno etnonimsko ime, kontinuitetni ga drži za najstariju građu — Serbinum/Servitium u Posavini, Ptolomejev Σέρβινον, Sardeati, Serdi.
 
 *64 unosa — potvrđenih: 37, verovatnih: 5, spornih: 9, nepovezanih: 13, arhaizama: 0*
 
@@ -150,7 +167,7 @@ Tri jasno razdvojena sloja: antički (nijedno ime nije etnonimsko), srednjovekov
 
 ## SRB · Kategorija 2: Centralna i Istočna Evropa
 
-Sadrži najstariji nesporni pomen etnonima uopšte (Fredegarovi *Surbi*, 631) i najbolje dokumentovane etnonimske toponime u Evropi (Zerbst 949, Zörbig 961). Napomena: Nemci su Srbe zvali *Wenden*, pa se veliki deo korpusa krije pod korenom Wend-.
+Sadrži pomen koji migracionistički model drži za najstariji nesporni (Fredegarovi *Surbi*, 631), najbolje dokumentovane etnonimske toponime u Evropi (Zerbst 949, Zörbig 961) i *Zeriuani* Bavarskog geografa — jedini izvor koji izričito kaže da iz jednog kraljevstva potiču svi slovenski narodi, i glavni pisani oslonac kontinuitetnog modela. Napomena: Nemci su Srbe zvali *Wenden*, pa se veliki deo korpusa krije pod korenom Wend-.
 
 *89 unosa — potvrđenih: 37, verovatnih: 27, spornih: 11, nepovezanih: 14, arhaizama: 0*
 
@@ -249,7 +266,7 @@ Sadrži najstariji nesporni pomen etnonima uopšte (Fredegarovi *Surbi*, 631) i 
 
 ## SRB · Kategorija 3: Kavkaz, Mala Azija i Bliski istok
 
-Dva prava antička pomena (Plinije, Ptolomej) i jedna stvarna vizantijska naseobina (Gordoservon); sve ostalo su nezavisni anadolski, semitski i iranski koreni.
+Dva antička pomena imena (Plinije, Ptolomej) i jedna stvarna vizantijska naseobina (Gordoservon); sve ostalo su nezavisni anadolski, semitski i iranski koreni. Ta dva pomena su za kontinuitetni model dokaz da je ime starije od seoba, a za migracionistički svedočanstvo o nekoj drugoj, verovatno iranskoj skupini.
 
 *29 unosa — potvrđenih: 3, verovatnih: 1, spornih: 4, nepovezanih: 21, arhaizama: 0*
 
@@ -360,7 +377,7 @@ Niz `ras-` **nije jedan koren nego najmanje četiri nezavisna**, i ova porodica 
 3. **Semitsko `raʾs`** „glava, rt" — od Ras Šamre i Ras Tanure do Ras Dašena i etiopske titule *ras*, odakle i rastafarijanstvo.
 4. **Indoevropsko `*ros-`** „rosa, vlaga" — hidronimski koren koji daje Rasinu, istarsku Rašu (ant. *Arsia*), Ptolomejevo `Ῥᾶ` za Volgu, vedsku *Rasā* i litavsko *rasà*.
 
-Polje `link` ovde meri vezu sa **raškim** kompleksom kao referentnim imenom porodice; sve ostalo nosi oznaku `nepovezano`. Porodica sadrži i posebnu grupu unosa o **slovenskim čitanjima etrurskih natpisa**, od Volanjskog (1846) preko Bilbije (1984) do Pešića i Luković-Pjanović — jer je izjednačenje Rašana sa Etrurcima jedna od najraširenijih tvrdnji autohtonističke literature, i ovde se može videti tačno gde puca.
+Polje `link` ovde meri vezu sa **raškim** kompleksom kao referentnim imenom porodice; sve ostalo nosi oznaku `nepovezano`. Porodica sadrži i posebnu grupu unosa o **slovenskim čitanjima etrurskih natpisa**, od Volanjskog (1846) preko Bilbije (1984) do Pešića i Luković-Pjanović. Ta teza je ovde izložena sa svojim navodima i sa protivnalazima — Riksovom tirsenskom klasifikacijom i značenjem reči *rasna* „narod" u samim natpisima — pa se čitalac ne mora osloniti na tuđ zaključak. Vredi zabeležiti i da razdvajanje četiri korena nije argument protiv kontinuitetnog modela: taj model počiva na potvrdama imena *Srb*, a ne na Etrurcima, i ne pada ako etrurska teza padne.
 
 *50 unosa — potvrđenih: 13, verovatnih: 0, spornih: 0, nepovezanih: 37, arhaizama: 0*
 
@@ -730,7 +747,7 @@ Najveći izvor lažnih pogodaka je praslovensko \*`slava` „slava" i \*`slovo` 
 
 Imena koja pisci **svesno pozajmljuju iz antičke literature** da bi njima označili savremene narode. Koreni `tribal-` `mizij-` `moes-` `get-` `dak-` `skit-` `paion-` `ilir-` `ilirik-` `dalmat-` `sarmat-` `got-`.
 
-Vizantijska aticizirajuća istoriografija Srbe zove *Τριβαλλοί*, Bugare *Μυσοί*, Mađare *Παίονες*, Osmanlije *Σκύθαι*. **Nijedan od tih naziva ne tvrdi poreklo** — reč je o književnom registru koji izbegava „varvarska" imena nepoznata klasičnim uzorima. Halkokondil, koji Srbe dosledno zove Tribalima, u istom delu piše da Tribali, Bugari, Poljaci, Rusi i Iliri govore istim jezikom.
+Vizantijska aticizirajuća istoriografija Srbe zove *Τριβαλλοί*, Bugare *Μυσοί*, Mađare *Παίονες*, Osmanlije *Σκύθαι*. Da je reč o **književnom registru** a ne o obaveštenju o poreklu, pokazuje to što se ime menja sa modom (*Δαλμάται* u XII veku, *Τριβαλλοί* od XIV) i što Halkokondil, koji Srbe dosledno zove Tribalima, u istom delu piše da Tribali, Bugari, Poljaci, Rusi i Iliri govore istim jezikom. Oko toga se dva modela slažu; ne slažu se o tome zašto je konvencija bila tako žilava — za migracionistički model zato što se ime dodeljivalo po zemlji, za kontinuitetni zato što je i stanovništvo te zemlje ostajalo isto.
 
 Porodica obuhvata i renesansni slavizam (Pribojević 1532, Orbini 1601, Vitezović 1700), gotsku tezu *Gesta Regum Sclavorum*, i **administrativno stvaran život imena Illyria**: habzburške *Privilegia Illyrica* (1690–95) pod kojima su Srbi službeno *Natio Illyrica*, *Illyrische Hofdeputation* (1745), Napoleonove Ilirske provincije (1809–13), Kraljevinu Iliriju (1816–49) i Gajev ilirski pokret.
 
@@ -820,9 +837,11 @@ Gotovo svi unosi nose oznaku `ARHAIZAM`: ni „potvrđena veza" ni „nepovezano
 
 **Stvarni** gvozdenodopski narodi Balkana, njihove teritorije i rimske provincije i gradovi izvedeni iz tih imena. Koreni `tribal-` `moes-` `dardan-` `ilir-` `delmat-` `dak-` `get-` `trak-` `panon-` `paion-` `makedon-` i preko trideset drugih plemenskih osnova.
 
-Njihova sudbina nije bilo poslovenjavanje nego **romanizacija** severno od Jirečekove linije i **helenizacija** južno od nje. Jezički potomci su Vlasi i Aromuni, delimično i Albanci — ne Sloveni. Presudan negativan dokaz je supstratni rečnik: rumunski i albanski dele oko stotinu reči nepoznatog, paleobalkanskog porekla (*brad / bredh*, *vatră / vatër*, *ţap / cjap*); u srpskom takvog sloja nema.
+Po migracionističkom modelu njihova sudbina nije bilo poslovenjavanje nego **romanizacija** severno od Jirečekove linije i **helenizacija** južno od nje; jezički potomci su Vlasi i Aromuni, delimično i Albanci, ne Sloveni. Presudan negativan dokaz je supstratni rečnik: rumunski i albanski dele oko stotinu reči nepoznatog, paleobalkanskog porekla (*brad / bredh*, *vatră / vatër*, *ţap / cjap*); u srpskom takvog sloja nema.
 
-Ono što jeste prešlo Slovenima jesu **imena mesta**, i to preko romanskih govornika kao posrednika: Naissus → Niš, Scupi → Skopje, Ulpiana → Lipljan, Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid. Kontrolni primeri potvrđuju pravilo sa druge strane: tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo, Bylazora → Veles, Mursa → Osijek).
+Po kontinuitetnom modelu romanizacija je bila gradska i upravna a ne seoska, pa su ti narodi većim delom ostali na mestu i ušli u srednjovekovno stanovništvo; odsustvo supstrata se objašnjava time da zatečeni govor nije bio tuđ. **Taj odgovor je u struci sporan** i baza ga tako i označava — ali ostaje činjenica da je prenos imena masovan, a da je hidronimija neprekinuta.
+
+Ono što je nesporno jesu **prenesena imena mesta**: Naissus → Niš, Scupi → Skopje, Ulpiana → Lipljan, Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid. Spor je o posredniku: migracionistički model traži romanske govornike između antike i Slovena, kontinuitetni ne traži nikoga. Kontrolni primeri suze polje spora sa druge strane: tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo, Bylazora → Veles, Mursa → Osijek) — dakle prenosila ga je zajednica koja je na mestu ostala, ma kojim jezikom govorila.
 
 Porodica se mora čitati zajedno sa porodicom ARH i **strogo odvojeno od nje**. Polje `link` ovde meri vezu sa etnonimom same porodice: `POTVRĐENA` znači da je ime izvedeno iz paleobalkanskog etnonima (Dardania < Dardani), `nepovezano` da je reč o imenu mesta koje sa etnonimom nema veze (Naissus, Scupi). Uz to svaki unos nosi i **jezičku pripadnost** (ilirska, tračka, dačko-getska, keltska, pajonska, grčka, romanska, neutvrđena).
 
@@ -971,10 +990,12 @@ Porodica se mora čitati zajedno sa porodicom ARH i **strogo odvojeno od nje**. 
 ### Pregledani primarni izvori
 
 **Antika i kasna antika**
-- **Klaudije Ptolomej, *Geographia* V.8.13** — Σέρβοι u Azijskoj Sarmatiji, između Keraunskih gora i reke Rhe (Volge). Jedini grčki geografski pomen; rukopisna tradicija nesigurna.
+- **Klaudije Ptolomej, *Geographia* V.8.13** — Σέρβοι u Azijskoj Sarmatiji, između Keraunskih gora i reke Rhe (Volge). Rukopisna tradicija nesigurna.
+- **Klaudije Ptolomej, *Geographia* 2.16.5** — Σέρβινον u Panoniji Inferior, uz Βέρβις, Ἰού(β)ολ(λ)ον i Κέρτισσα. Ime je zabeleženo i na Ptolomejevoj karti; po njegovim koordinatama ne pada u Gradišku nego severnije, u okolinu Cabune i Gradine kod Virovitice u Hrvatskoj (ili Villánykövesda u Mađarskoj). **Najstarija potvrda niza *serb-* na prostoru bivše Jugoslavije**, i središnji dokaz kontinuitetnog modela.
 - **Plinije Stariji, *Naturalis Historia* VI.19** — *Serbi* iznad Meotide (rukopisne varijante: Serri, Sirbi).
-- **Tabula Peutingeriana** — pregledana u celini. **Negativan nalaz**: nijedan etnonimski zapis; jedini relevantan unos je panonska stanica *Servitium*.
-- **Itinerarium Antonini**, **Notitia Dignitatum** — daju *Sorviodunum* (Britanija) i *Sorviodurum* (Recija), oba keltska.
+- **Itinerarium Antonini** (265,6), **Tabula Peutingeriana** (*Seruitio*), **Notitia Dignitatum** (*Servitii*), **Anonymi Ravennatis Cosmographia** IV.19 (*Serbitium*) — četiri zapisa iste panonske stanice. Niz oblika sa *-b-* na početku (Ptolomej) i na kraju (Ravenjanin) središnji je argument u sporu o tom imenu.
+- **Tabula Peutingeriana** — pregledana u celini. **Negativan nalaz**: nijedan etnonimski zapis; jedini relevantan unos je panonska stanica *Seruitio*. Napomena o dokaznoj vrednosti: reč je o putnoj karti, koja narode ne popisuje sistematski.
+- **Itinerarium Antonini**, **Notitia Dignitatum** — daju i *Sorviodunum* (Britanija) i *Sorviodurum* (Recija), oba keltska.
 - **Herodot, Strabon, Diodor** — za jezero Sirbonis i za Sardis.
 
 **Izvori za Venede i Ante**
@@ -1035,15 +1056,25 @@ Vizantijska visoka proza pisala se na veštački arhaizovanom grčkom, po uzoru 
 
 > **Kako nastaje tvrdnja da Srbi potiču od Tribala.** U tri koraka, i svaki se može tačno pokazati. (1) Halkokondil i Kritovul u XV veku iz stilskih razloga Srbe zovu Tribalima. (2) **Jovan Rajić 1794.** u *Istoriji raznih slavenskih narodov* taj naziv preuzima kao istorijski podatak; njegova knjiga je pola veka bila osnovni srpski istorijski udžbenik. (3) Savremena publicistika iz Rajića izvodi zaključak o poreklu. Nijedan korak ne dodaje nov izvor — sva tri se pozivaju na isti tekst iz XV veka. Između stvarnih Tribala, koji nestaju iz izvora u I veku, i prvog pisca koji tim imenom naziva Srbe stoji **hiljadu i trista godina bez ijednog pomena**. Zato su te dve pojave u ovoj bazi razdvojene u dve porodice: `PAL` za stvarne narode, `ARH` za književnu konvenciju.
 
-### Romanizacija i Jirečekova linija — kako su antička imena stvarno stigla do Slovena
+### Romanizacija i Jirečekova linija — dva čitanja istog niza imena
 
-Sudbina paleobalkanskih naroda nije bilo poslovenjavanje. Bila je to **romanizacija** severno od Jirečekove linije i **helenizacija** južno od nje. Konstantin Jireček je 1901. na osnovu rasporeda latinskih i grčkih natpisa povukao tu granicu od *Lisa* na Jadranu, preko Skoplja i Serdice, do Crnog mora. Njeni nosioci bili su vojska (domaći regruti služe dvadeset pet godina na latinskom), rudnici, gradovi i dva puta — *Via Militaris* od Singidunuma do Konstantinopolja i *Via Egnatia* od Drača do Soluna. Do IV veka natpisi u Gornjoj Meziji su gotovo isključivo latinski, a domaća lična imena nestaju iz epigrafije.
+Ovo je najvažniji spor cele baze, i vredi ga izložiti kao spor a ne kao zaključak. Po migracionističkom modelu sudbina paleobalkanskih naroda nije bilo poslovenjavanje nego **romanizacija** severno od Jirečekove linije i **helenizacija** južno od nje. Konstantin Jireček je 1901. na osnovu rasporeda latinskih i grčkih natpisa povukao tu granicu od *Lisa* na Jadranu, preko Skoplja i Serdice, do Crnog mora. Njeni nosioci bili su vojska (domaći regruti služe dvadeset pet godina na latinskom), rudnici, gradovi i dva puta — *Via Militaris* od Singidunuma do Konstantinopolja i *Via Egnatia* od Drača do Soluna. Do IV veka natpisi u Gornjoj Meziji su gotovo isključivo latinski, a domaća lična imena nestaju iz epigrafije.
 
 Jezički potomci Tribala, Dardanaca i Meza zato nisu Sloveni nego **Vlasi i Aromuni**, delimično i Albanci. Presudan negativan dokaz je supstratni rečnik: rumunski i albanski dele oko stotinu reči koje ne potiču ni iz latinskog, ni iz grčkog, ni iz slovenskog (*brad / bredh* „jela", *vatră / vatër* „ognjište", *ţap / cjap* „jarac", *mal* „brdo"). **U srpskom takvog sloja nema.** Da su Sloveni bili neposredni naslednici paleobalkanskih naroda, on bi morao postojati.
 
-Poseban oprez traže **timočki Vlasi**: govore romanski, žive tačno na teritoriji antičkih Tribala, i ipak nisu njihovi neprekinuti potomci — istorijski i dijalektološki dokazi upućuju na doseljavanje iz Vlaške i Banata u XVIII i početkom XIX veka. Sve tri komponente — mesto, jezik i tip privrede — poklapaju se sa antičkom slikom, a reč je o novovekovnoj seobi.
+Poseban oprez traže **timočki Vlasi**: govore romanski, žive tačno na teritoriji antičkih Tribala, i ipak nisu njihovi neprekinuti potomci — istorijski i dijalektološki dokazi upućuju na doseljavanje iz Vlaške i Banata u XVIII i početkom XIX veka. Sve tri komponente — mesto, jezik i tip privrede — poklapaju se sa antičkom slikom, a reč je o novovekovnoj seobi. To je najbolji primer koliko je opasno iz zatečenog stanja izvoditi kontinuitet, i ta opomena važi za oba modela.
 
-> **Šta jeste prešlo Slovenima: imena.** Naissus → Niš, Scupi → Skopje, Ulpiana → Lipljan, Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid, Siscia → Sisak, Iader → Zadar. Svaki od tih prelaza fonetski je moguć **samo preko romanskog ili grčkog posrednika** — Astibo > \*Stibus > Štip ne može se objasniti neposrednim preuzimanjem od Peonaca. Kontrolni primeri to potvrđuju sa druge strane: tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo, Bylazora → Veles, Mursa → Osijek, Pautalia → Velbužd → Ćustendil). Najtrajniji sloj su **hidronimi** — Dunav, Sava, Drava, Drina, Morava, Timok, Neretva — koji su Slovenima prešli bez prekida. To je jedini kontinuitet koji se može dokazati: **onomastički, ne etnički.**
+Kontinuitetni model na supstratni argument odgovara u tri koraka: da je romanizacija bila gradska, vojna i upravna, a ne seoska (Nikita Remesijanski propoveda tračkom stanovništvu latinski — dakle stanovništvo nije bilo latinsko); da hidronimija ostaje neprekinuta, a hidronimi se prenose od zatečenih ljudi a ne iz knjiga; i da supstrata u srpskom nema zato što zatečeni govor nije bio tuđ. **Prvi korak stoji, drugi stoji, treći je sporan** — jer da je stanovništvo Balkana govorilo slovenski pre VI veka, očekivali bismo bar jednu slovensku glosu u obilnoj antičkoj epigrafiji Gornje Mezije i Dardanije, a nemamo je. Ovde baza staje: ovo je otvoreno pitanje, ne rešeno u nijednu stranu, i unosi ga tako nose.
+
+> **Šta je nesporno prešlo: imena.** Naissus → Niš, Scupi → Skopje, Ulpiana → Lipljan, Doclea → Duklja, Astibo → Štip, Serdica → Sredec, Lychnidos → Ohrid, Siscia → Sisak, Iader → Zadar. Svaki od tih prelaza fonetski je moguć **samo preko romanskog ili grčkog posrednika** — Astibo > \*Stibus > Štip ne može se objasniti neposrednim preuzimanjem od Peonaca. Kontrolni primeri to potvrđuju sa druge strane: tamo gde je gradski život prekinut, ime je nestalo (Viminacium → Braničevo, Bylazora → Veles, Mursa → Osijek, Pautalia → Velbužd → Ćustendil). Najtrajniji sloj su **hidronimi** — Dunav, Sava, Drava, Drina, Morava, Timok, Neretva — koji su Slovenima prešli bez prekida. Onomastički kontinuitet je, dakle, dokazan; **spor je o tome šta iz njega sledi o ljudima.**
+
+### Arheogenetika — šta ona o imenima može, a šta ne može reći
+
+Kontinuitetni model se u zadnjih dvadeset godina najviše poziva na genetiku, pa je pošteno izložiti i šta ti podaci pokazuju i gde im je granica.
+
+**Šta stoji.** Muška linija I2a-PH908 (starije: I2a1b, CTS10228) najčešća je kod Srba i dostiže najviše poznate učestalosti u dinarskim visoravnima; njena raznovrsnost je najveća na Balkanu, ne na severu. Kod đerdapskih mezolitskih lovaca sa Lepenskog Vira i Vlasca zabeležena je grana istog šireg roda I2a, a majčinske linije K1, U4 i H tamo potvrđene javljaju se i danas. Neolitski doseljenici iz Anadolije (E1b1b-V13, G2a, J2) stopili su se sa domaćim stanovništvom, ne zamenili ga, i iz te mešavine izrasla je vinčanska kultura. Stepske seobe posle 3000. p.n.e. donele su autozomni uticaj, ali Srbija ima jednu od najnižih učestalosti R1b u Evropi. Rim je, uz hiljadu godina vlasti, ostavio zapanjujuće mali italski trag: sekvencirani ostaci iz Viminacijuma daju anadolsko, levantsko i severnoafričko poreklo pomoćnih trupa i doseljenika, ne latinsko. **Populacijski kontinuitet na Balkanu je, dakle, dobro potvrđen** i to je ozbiljan nalaz koji nijedan model ne sme da prećuti.
+
+**Gde je granica.** Grananje same dinarske linije I2a-CTS10228 datuje se u zadnje dve hiljade godina, a ne u mezolit — što znači da današnja učestalost potiče iz relativno pozne demografske ekspanzije i efekta osnivača u dinarskim zbegovima, a ne iz neprekinute prevlasti od Lepenskog Vira. Autozomne procene istovremeno pripisuju savremenim Srbima znatan deo porekla vezanog za seobe ranog srednjeg veka. I najvažnije za ovu bazu: **genetika datuje ljude, ne jezik i ne imena.** Etrurci su najbolji primer — genetski istovetni sa susednim Latinima, a govorili su jezik koji sa tim poreklom nema veze. Zato se ni jedan unos u ovoj bazi ne ocenjuje genetikom: ocena počiva na potvrdama i glasovnim zakonima, a genetika stoji uz nju kao okvir, ne kao dokaz.
 
 ### Etimologija imena *Srb* i suebska zamka
 
@@ -1085,6 +1116,10 @@ Ostaje pitanje otkud uopšte toliko imena na `ras-`. Odgovor je da ih proizvode 
 10. **Isto ime ≠ isti narod.** Ime *Veneti* nose tri antička naroda koji među sobom nemaju nikakve veze — jadranski (sopstveni indoevropski jezik), armorički (Kelti) i vislanski (verovatno Sloveni) — plus paflagonski Eneti kod Homera. To je najjači dokaz da je \*wen- prosto vrlo produktivan indoevropski koren, a ne trag jednog naroda koji se raselio Evropom. Isti zaključak važi i za `vent-`: baltička reka Venta, slovenski Vjatiči i britski *Venta Belgarum* tri su nezavisna korena u tri jezičke porodice.
 11. **Spisak sazvučja umesto jedne etimologije.** Najčešći oblik u kome se tvrdnja iznosi nije jedno ime nego *spisak*: desetine imena na `ras-` od Etiopije do Litvanije, ili na `srb-` od Sahare do Sibira, poređanih tako da sam njihov broj deluje kao dokaz. Zamka je u tome što se argument ovde ponaša suprotno od svakog drugog: **što je spisak duži, to je slabiji**, jer svaka nova stavka mora imati sopstveno objašnjenje, a čim ga dobije, ispada iz spiska. Ras Dašen je amharski „vrh", Ras Šamra arapski „rt", Rasos litavska „rosa", Râșnov nemački *Rosenau*, Razgrad od *Hrazgrad*. Kada se svaka stavka proveri pojedinačno, od spiska po pravilu ostane pregršt imena, i tek nad njima rasprava može da počne. Zato ovaj katalog svaki lažni pogodak **uvršćuje** umesto da ga prećuti: jedini način da se spisak obori jeste da se prođe do kraja.
 
+12. **Prvi pomen umesto starosti imena, i tišina umesto dokaza.** Ovo je greška simetrična svima gornjima i pravi je onaj koji brani migracionistički model bez opreza. Iz toga što je *Surbi* prvi put zapisano 631. ne sledi da je ime tada nastalo — sledi samo da je tada prvi put zapisano, a pisani izvori za Podunavlje pre VII veka su retki, posredni i pisani sa strane. Odsustvo pomena je slab dokaz uvek kad je i sam korpus izvora slab, a Tabula Peutingeriana je putna karta i ne popisuje narode sistematski. Zato negativni nalazi u ovoj bazi stoje kao **negativni nalazi**, ne kao dokaz nepostojanja: uvršćeni su i označeni, sa naznakom šta bi ih oborilo. Ista strogost koja od kontinuitetnog modela traži potvrdu traži i od migracionističkog da tišinu ne čita kao svedočenje.
+
 ### Ograničenja
+
+Baza ne presuđuje između dva modela i ne treba je citirati kao da presuđuje. Dve ocene uz naziv nisu „tačna i netačna" nego dve dosledno izvedene posledice dve pretpostavke; ko traži zaključak, mora da izabere pretpostavku i to kaže. Migracionistički model je i dalje **većinsko stanovište struke** i baza to izričito beleži; kontinuitetni je manjinski, sa jakim mestima (antičke potvrde imena, neprekinuta hidronimija, populacijski kontinuitet) i sa jednim slabim koje se ne sme prećutati (odsustvo slovenskih jezičkih tragova u antičkoj epigrafiji Balkana).
 
 Koordinate za antičke i neubicirane lokalitete (Gordoservon, Ptolomejevi Serboi, Bela Srbija) predstavljaju najprihvaćeniju naučnu pretpostavku, a ne merenje; takvi unosi nose oznaku niske pouzdanosti. Mikrotoponimi iz katastara i deftera navedeni su reprezentativnim tačkama jer ih ima previše za pojedinačno kartiranje. Svaki unos pre naučne upotrebe treba proveriti u navedenoj primarnoj literaturi.
