@@ -392,7 +392,23 @@ for (const f of FAMS) {
     if (p.etymAuto) {
       ok(d.includes(p.etymAuto.slice(0, 40)), `panel (${p.id}) ne prikazuje kontinuitetno čitanje`);
     }
-    ok($('#detail').querySelector('.d-two-models'), `panel (${p.id}) ne javlja da naziv nosi dve ocene`);
+    const napomena = $('#detail').querySelector('.d-two-models');
+    ok(napomena, `panel (${p.id}) ne javlja da naziv nosi dve ocene`);
+    ok(napomena && napomena.textContent.includes('različito'),
+      `napomena za "${p.id}" ne kaže da se ocene razlikuju: "${napomena && napomena.textContent}"`);
+  }
+  // Drugo čitanje bez druge ocene: modeli se slažu u klasi a razilaze u tome
+  // šta iz naziva izvode — napomena to mora reći tačno, inače tvrdi neistinu.
+  const istaOcena = window.HIDROTOP.places.find(x => x.etymAuto && !x.linkAuto);
+  ok(istaOcena, 'nijedan zapis ne nosi etymAuto bez linkAuto');
+  if (istaOcena) {
+    $(`#tablewrap tr[data-id="${istaOcena.id}"]`)
+      .dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    const n2 = $('#detail').querySelector('.d-two-models');
+    ok(n2 && n2.textContent.includes('ocenjuju isto'),
+      `napomena za "${istaOcena.id}" ne kaže da je ocena ista: "${n2 && n2.textContent}"`);
+    ok($('#detail').textContent.includes(istaOcena.etymAuto.slice(0, 40)),
+      `panel (${istaOcena.id}) ne prikazuje kontinuitetno čitanje`);
   }
   // Tamo gde druge ocene nema, panel ostaje kakav je bio — jedno čitanje.
   const jedno = window.HIDROTOP.places.find(x => !x.linkAuto && !x.etymAuto);
@@ -433,6 +449,10 @@ ok(about.includes('etrursko pitanje'), 'nedostaje odeljak o Rašanima i etrursko
 ok(about.includes('tirsensku porodicu'), 'odeljak o etrurskom pitanju ne pominje tirsensku porodicu');
 ok(about.includes('Spisak sazvučja umesto jedne etimologije'),
   'nedostaje stavka o spisku sazvučja u spisku grešaka');
+ok(about.includes('Konjektura umesto zapisa'),
+  'nedostaje stavka o konjekturi u spisku grešaka');
+ok(about.includes('Prvi pomen umesto starosti imena'),
+  'nedostaje simetrična stavka o prvom pomenu i tišini');
 
 /* --- 10. Filter jezičke pripadnosti radi nad paleobalkanskim slojem --- */
 const groupChips = [...window.document.querySelectorAll('.chip[data-key="group"]')];

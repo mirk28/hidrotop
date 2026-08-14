@@ -21,7 +21,7 @@ window.HIDROTOP.places.push(
   modern: 'levoobalno Podunavlje i stepa severno od Dunava',
   type: 'etnonim', root: 'ant', cat: 2, country: 'Rumunija / Ukrajina', region: 'severno od donjeg Dunava',
   lat: 46.5000, lon: 28.5000, attested: 'oko 550–555. (Procopius, De Bello Gothico VII.14)', period: 'Kasna antika',
-  etym: 'Prokopije daje najpoznatiji etnografski opis: Sklavini i Anti „ne žive pod vlašću jednog čoveka, nego od davnina žive u demokratiji", govore istim jezikom, imaju isti izgled i običaje, i „nekada su čak nosili isto ime — оба su se u davnini zvala Spori (Σπόροι)". Ta rečenica je jedan od najspornijih pasusa u slavistici: „Spori" se povezivalo i sa Srbima (Šafarik), i sa grčkim σπείρω „rasejani". Prokopije takođe beleži antske vojnike u vizantijskoj službi (Dabragez, Usigard).',
+  etym: 'Prokopije daje najpoznatiji etnografski opis: Sklavini i Anti „ne žive pod vlašću jednog čoveka, nego od davnina žive u demokratiji", govore istim jezikom, imaju isti izgled i običaje, i „nekada su čak nosili isto ime — oba su se u davnini zvala Spori (Σπόροι)". Ta rečenica je jedan od najspornijih pasusa u slavistici: „Spori" se povezivalo i sa Srbima (Šafarik), i sa grčkim σπείρω „rasejani" (v. n017 i e031). Prokopije takođe beleži antske vojnike u vizantijskoj službi (Dabragez, Usigard).',
   link: 'direct', conf: 'srednja',
   src: ['Procopius, De Bello Gothico VII.14.22–30', 'Procopius, De Bello Gothico VIII.4', 'Ćirković, Srbi među evropskim narodima']
 },
@@ -158,7 +158,8 @@ window.HIDROTOP.places.push(
   modern: 'zajedničko starije ime Sklavina i Anta (po Prokopiju)',
   type: 'etnonim', root: 'ant', cat: 2, country: 'Ukrajina', region: 'praslovenska postojbina (nesigurno)',
   lat: 50.5000, lon: 29.5000, attested: 'oko 550. (Procopius, De Bello Gothico VII.14.29)', period: 'Kasna antika',
-  etym: 'Prokopije tvrdi da su se Sklavini i Anti „u davnini oba zvala Spori". Tumačenja: (a) grčko σποράδην „rasejano, raštrkano" — dakle Prokopijev opisni prevod, a ne pravo ime; (b) Šafarikova hipoteza da je Σπόροι iskvareno Σέρβοι, čime bi Srbi bili zajedničko starije ime obe grane — ovo je razlog zbog kojeg je unos ovde, na spoju dve porodice ovog kataloga; (c) veza sa iranskim *spar-. Nijedno nije dokazano; hipoteza (a) je danas najprihvaćenija.',
+  etym: 'Prokopije tvrdi da su se Sklavini i Anti „u davnini oba zvala Spori". Tumačenja: (a) grčko σποράδην „rasejano, raštrkano" — dakle Prokopijev opisni prevod, a ne pravo ime; (b) Šafarikova hipoteza da je Σπόροι iskvareno Σέρβοι, čime bi Srbi bili zajedničko starije ime obe grane — ovo je razlog zbog kojeg je unos ovde, na spoju dve porodice ovog kataloga; (c) veza sa iranskim *spar-. Nijedno nije dokazano; hipoteza (a) je danas najprihvaćenija. Puna analiza imena i Šafarikove emendacije je u srb-korpusu (v. e031).',
+  etymAuto: 'Jedna razlika koju treba oštro odvojiti od sporne emendacije. Šta je u ovoj rečenici sporno, a šta nije: sporno je da li je to ime bilo Srbi (v. e031), a nije sporno da Prokopije tvrdi da su obe grane nekada nosile JEDNO ime. Za kontinuitetni model to drugo je važnije od prvog, jer mu potvrđuje jedno jezgro iz koga se grane razilaze. Ali tu prednost ne dobija — jer isto stoji i kod Jordanesa, „ab una stirpe exorti", a Jordanesa nijedan model ne spori. Zajedničko poreklo, dakle, nije predmet rasprave između dva modela; predmet je gde je to jezgro bilo i u kom se smeru širilo, a o tome Prokopijeva rečenica ne kazuje ništa. Zato ovaj unos ostaje ocenjen isto po oba modela.',
   link: 'disputed', conf: 'niska',
   src: ['Procopius, De Bello Gothico VII.14.29', 'Šafařík, Slovanské starožitnosti (1837)', 'Ćirković, Srbi među evropskim narodima']
 }
