@@ -545,6 +545,28 @@ window.HIDROTOP.places.push(
   etym: 'SPOJNA TAČKA DVE PORODICE OVE BAZE. Isti narod koji sebe zove Serbja (v. unose c001–c013 u srb- porodici) Nemci vekovima nazivaju Wenden. Donjolužičkosrpski zakon Brandenburga i danas u nazivu nosi oba imena: „Sorben(Wenden)-Gesetz". Otud proizlazi metodološko pravilo koje presudno određuje ovaj katalog: pretraga po korenu srb- na nemačkim kartama daje malo rezultata, a pretraga po wend- mnogo — a reč je o istom narodu. Ko traži samo jedan koren, sistematski gubi polovinu građe.',
   link: 'direct', conf: 'visoka',
   src: ['Brandenburgisches Sorben(Wenden)-Gesetz (1994)', 'Schuster-Šewc, Historisch-etymologisches Wörterbuch', 'Herrmann, Die Slawen in Deutschland']
+},
+{
+  id: 'v059', name: 'Wandalia — Vandali kao ime za Vende', local: 'Wandalia, Wandali', family: 'ven',
+  modern: 'nemačka humanistička istoriografija severa',
+  type: 'etnonim', root: 'vend', cat: 2, country: 'Nemačka', region: 'Keln (štampanje); Rostok i Grajfsvald — sedišta te tradicije',
+  lat: 50.9375, lon: 6.9603,
+  attested: '1519. (Albert Krantz, Wandalia, Köln); dalje kroz XVI–XVII vek (Chytraeus, Micraelius); osporeno 1675. (Krüger–Jetze, teza I.2)',
+  period: 'Novi vek',
+  etym: 'IZVOR NAJDUGOVEČNIJE ZABUNE OVE PORODICE. Krancova Wandalia (1519) uvela je u nemačku učenost naviku da se ceo slovenski sever zove Vandalijom a njegovi stanovnici Vandalima; Kitreus u istom veku otvoreno kaže da su „imena Vend i Vandal blizu", a Mikraelijus tako piše o Pomeraniji. Reč je o homonimiji sa dva jasno razdvojena sloja: Vandali su istočnogermanski narod koji između 406. i 429. odlazi u Galiju, Španiju i Afriku, a Vendi su Sloveni koji u taj prostor ulaze posle njih. Vitenberška disputacija o Srbima iz 1675. (v. e040) to izriče u svojoj drugoj tezi — Srbi nisu Vandali niti se s pravom tako zovu — i daje tačno objašnjenje: Venedi su zauzeli zemlju Vandala posle njihove seobe, isto kao što su Česi zauzeli Bojemiju posle odlaska Bojoara u Bavarsku, a jezik im je slovenski i bez germanskih crta. Vredi zapamtiti hronologiju te rasprave: obaranje iz 1675. STARIJE je dvadeset jednu godinu od Frencelove tvrdnje o vandalskom poreklu Lužičkih Srba (1696) — dakle nije reč o postepenom napretku znanja nego o dva mišljenja koja žive uporedo u istom pokolenju. Za vandalsko ime kao arhaizirajući egzonim v. r035, za nemačke oblike na Wendisch- v. c009.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Krantz, Wandalia (Köln 1519)', 'Chytraeus, Chronicon Saxoniae et vicini orbis arctoi (1593)', 'Micraelius, Sechs Bücher vom alten Pommerlande (1639)', 'Krüger–Jetze, Disputatio historica de Serbis (Wittenberg 1675), tačka I.2', 'Frentzel, Historia populi et linguae Lusatiae superioris (1696)']
+},
+{
+  id: 'v060', name: '„Vendski natpisi" i runsko pismo (Olaus Wormius)', local: 'Wendische Runen', family: 'ven',
+  modern: 'Kopenhagen; predmet: Rujana i Polablje',
+  type: 'etnonim', root: 'wend', cat: 2, country: 'Danska', region: 'Kopenhagen — Wormiusova katedra',
+  lat: 55.6761, lon: 12.5683,
+  attested: '1636. (Olaus Wormius, Danica literatura antiquissima); upozorenje u disputaciji 1675., tačka I.3',
+  period: 'Novi vek',
+  etym: 'RANO ODBACIVANJE „SLOVENSKIH RUNA". U trećoj tezi prvog poglavlja disputacija o Srbima iz 1675. (v. e040) upozorava da se Rugijani ne mešaju sa Runima, jer „runska slova nisu slovenska": rune su gotske i germanske, a njima se bavio Olaus Wormius (Ole Worm, 1588–1654), danski antikvar čije je delo o najstarijem danskom pismu bilo merodavno u tom veku. Uz to izričito kaže da mnogi vendske natpise pripisuju Srbima-Venedima Lužičanima i time kardinalno greše „zahvaljujući svom istorijskom neznanju". Vrednost unosa je hronološka: odbacivanje slovenskog runskog pisma izrečeno je gotovo ceo vek pre nego što su se u Meklenburgu pojavili prilvički idoli sa „vendskim runama" (objavljeni 1771), i dva veka pre Volanjskog i slovenskih čitanja etrurskih natpisa (v. g036, g037). Ista greška, dakle, ima i svoju istoriju i svoju ranu kritiku — i to iz pera pisca koji je i sam Lužičanin i koji o Srbima piše sa naklonošću.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Worm (Wormius), Danica literatura antiquissima, vulgo Gothica dicta (1636)', 'Krüger–Jetze, Disputatio historica de Serbis (Wittenberg 1675), tačka I.3', 'Masch, Die gottesdienstlichen Alterthümer der Obotriten aus dem Tempel zu Rhetra (1771)', 'Schuchhardt, Arkona, Rethra, Vineta (1926)', 'Herrmann, Die Slawen in Deutschland (1985)']
 }
 
 );

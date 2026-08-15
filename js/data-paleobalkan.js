@@ -510,7 +510,7 @@ window.HIDROTOP.places.push(
   lat: 42.4703, lon: 19.2547, attested: 'II vek n.e. (Ptolomej II.16); municipium pod Flavijevcima', period: 'Antika',
   etym: 'Rimski municipij na ušću Zete u Moraču, glavni grad Dokleata i kasnije provincije Prevalitane. Razoren u zemljotresu i avarsko-slovenskim najezdama VI–VII veka. Ime je preko vizantijskog Διόκλεια (sa naslonom na ime cara Dioklecijana, dakle narodnom etimologijom) prešlo u slovensko Duklja, koje Porfirogenit beleži u DAI 35 kao Διόκλεια i koje postaje ime prve srpske primorske države X–XII veka. Ovo je najvažniji pojedinačni primer u bazi da ime paleobalkanskog naroda može dospeti u srednjovekovnu srpsku istoriju — ali samo kao IME, prenetо preko rimskog grada i grčke kancelarije.',
   link: 'direct', conf: 'visoka',
-  src: ['Ptolomej II.16', 'Konstantin VII, DAI 35', 'Ljetopis popa Dukljanina', 'Skok, Etimologijski rječnik I', 'Wilkes, Dalmatia']
+  src: ['Ptolomej II.16', 'Konstantin VII, DAI 35', 'Letopis popa Dukljanina (Barski rodoslov)', 'Skok, Etimologijski rječnik I', 'Wilkes, Dalmatia']
 },
 {
   id: 'p055', name: 'Scodra', local: 'Σκόδρα / Scodra', modern: 'Skadar (Shkodër)', family: 'pal',

@@ -66,7 +66,7 @@ window.HIDROTOP.places.push(
   modern: 'jugozapadna Srbija, sever Crne Gore, istok BiH',
   type: 'horonim', root: 'ras', cat: 1, country: 'Srbija / Crna Gora / Bosna i Hercegovina', region: 'sliv Raške, Lima i gornjeg Ibra',
   lat: 43.1000, lon: 20.0000, attested: 'kraj XII veka (latinski izvori: Rascia); ranije samo grad Ras', period: 'Srednji vek',
-  etym: 'Oblast izvedena iz imena grada, a preko nje i ime države u zapadnim izvorima (v. b046). Hronologija je bitna i često se izvrće: u DAI iz sredine X veka Ras je samo pogranični grad, a unutrašnja Srbija se zove „krštena Srbija" — horonim Raška javlja se tek krajem XII veka, pošto je grad postao Nemanjino središte. Ranija upotreba naziva Raška za kneževinu IX veka je anahronizam, koji potiče iz Ljetopisa popa Dukljanina i odatle je ušao u istoriografiju.',
+  etym: 'Oblast izvedena iz imena grada, a preko nje i ime države u zapadnim izvorima (v. b046). Hronologija je bitna i često se izvrće: u DAI iz sredine X veka Ras je samo pogranični grad, a unutrašnja Srbija se zove „krštena Srbija" — horonim Raška javlja se tek krajem XII veka, pošto je grad postao Nemanjino središte. Ranija upotreba naziva Raška za kneževinu IX veka je anahronizam, koji potiče iz Letopisa popa Dukljanina (Barskog rodoslova) i odatle je ušao u istoriografiju.',
   link: 'direct', conf: 'visoka',
   src: ['Konstantin VII, DAI gl. 32', 'Kalić, Naziv Raška u starijoj srpskoj istoriji', 'Ćirković, Srbi među evropskim narodima', 'Novaković, Gde se nalazila Srbija od VII do XII veka']
 },

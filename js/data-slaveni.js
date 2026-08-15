@@ -200,13 +200,13 @@ window.HIDROTOP.places.push(
   src: ['Codex diplomaticus regni Croatiae', 'Klaić, Povijest Hrvata', 'Skok, Etimologijski rječnik III']
 },
 {
-  id: 's021', name: 'Regnum Sclavorum — Ljetopis popa Dukljanina', local: 'Regnum Sclavorum / Sclavorum regnum', family: 'slav',
+  id: 's021', name: 'Regnum Sclavorum — Letopis popa Dukljanina (Barski rodoslov)', local: 'Regnum Sclavorum / Sclavorum regnum', family: 'slav',
   modern: 'Duklja / Bar',
   type: 'horonim', root: 'sclav', cat: 1, country: 'Crna Gora', region: 'Duklja, Zeta, Primorje',
-  lat: 42.4300, lon: 19.2600, attested: 'XII–XV vek (Ljetopis popa Dukljanina / Gesta regum Sclavorum)', period: 'Srednji vek',
+  lat: 42.4300, lon: 19.2600, attested: 'XII–XV vek (Letopis popa Dukljanina / Barski rodoslov)', period: 'Srednji vek',
   etym: 'Barski letopis nosi latinski naslov <em>Regnum Sclavorum</em> — „Kraljevstvo Slovena", i celu istoriju južnoslovenskih zemalja izlaže pod tim krovnim imenom, unutar koga se javljaju Srbija, Bosna, Hrvatska, Zahumlje. Datiranje i verodostojnost spisa su predmet oštrog spora (od XII do XV veka), ali je onomastički nalaz nesporan: na istočnom Jadranu, u latinskoj kancelarijskoj upotrebi, Sclavi je nadređeno ime, a pojedinačna imena su mu podređena — potpuno isto kao kod Ajnharda (s012).',
   link: 'direct', conf: 'srednja',
-  src: ['Ljetopis popa Dukljanina (ed. Šišić; ed. Mošin)', 'Živković, Gesta regum Sclavorum (2009)', 'Ćirković, Srbi među evropskim narodima']
+  src: ['Letopis popa Dukljanina / Barski rodoslov (ed. Šišić; ed. Mošin)', 'isti spis pod naslovom Gesta regum Sclavorum (ed. Živković 2009)', 'Ćirković, Srbi među evropskim narodima']
 },
 {
   id: 's022', name: 'Schiavonia / Esclavonia (mletački i španski izvori)', local: 'Schiavonia, Sclavonia, Esclavonia', family: 'slav',
