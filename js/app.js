@@ -465,7 +465,7 @@
         '<li><strong>Pseudo-Mavrikijev <em>Strategikon</em> XI.4</strong> — „O Sklavima i Antima"; najbolji etnografski opis ranih Slovena.</li>' +
         '<li><strong>Teofan i Nikifor</strong> — <em>Σκλαβηνίαι</em> kao vizantijska odrednica; deportacije u Bitiniju (uz olovni pečat iz 694/695).</li>' +
         '<li><strong>Miracula Sancti Demetrii</strong> — imenovana slovenska plemena pod Solunom; <strong>DAI 50</strong> — Milinzi i Jezerci na Tajgetu.</li>' +
-        '<li><strong>Ajnhard, <em>Vita Karoli</em> 15</strong>; <strong>Bavarski geograf</strong> (oko 850); <strong>Ljetopis popa Dukljanina</strong> (<em>Regnum Sclavorum</em>).</li>' +
+        '<li><strong>Ajnhard, <em>Vita Karoli</em> 15</strong>; <strong>Bavarski geograf</strong> (oko 850); <strong>Letopis popa Dukljanina (Barski rodoslov)</strong> (<em>Regnum Sclavorum</em>).</li>' +
         '<li><strong>Evanđelistar Otona III</strong> (Clm 4453) — personifikacija <em>Sclavinia</em> uz Germaniju, Galiju i Rim.</li>' +
         '<li><strong>Arapski i persijski geografi</strong> — Ibn Hordadbeh, Ibn Rusta, al-Masudi, Ibn Fadlan (922), Ibrahim ibn Jakub (965), <em>Ḥudūd al-ʿālam</em> (982): <em>Ṣaqāliba</em>.</li>' +
         '<li><strong>Verlinden, <em>L\'esclavage dans l\'Europe médiévale</em></strong> i <strong>Du Cange</strong> — za prelaz <em>sclavus</em> → „rob".</li>' +

@@ -125,7 +125,7 @@ Najveći izvor lažnih pogodaka je praslovensko \\*\`slava\` „slava" i \\*\`sl
 
 Vizantijska aticizirajuća istoriografija Srbe zove *Τριβαλλοί*, Bugare *Μυσοί*, Mađare *Παίονες*, Osmanlije *Σκύθαι*. **Nijedan od tih naziva ne tvrdi poreklo** — reč je o književnom registru koji izbegava „varvarska" imena nepoznata klasičnim uzorima. Halkokondil, koji Srbe dosledno zove Tribalima, u istom delu piše da Tribali, Bugari, Poljaci, Rusi i Iliri govore istim jezikom.
 
-Porodica obuhvata i renesansni slavizam (Pribojević 1532, Orbini 1601, Vitezović 1700), gotsku tezu *Gesta Regum Sclavorum*, i **administrativno stvaran život imena Illyria**: habzburške *Privilegia Illyrica* (1690–95) pod kojima su Srbi službeno *Natio Illyrica*, *Illyrische Hofdeputation* (1745), Napoleonove Ilirske provincije (1809–13), Kraljevinu Iliriju (1816–49) i Gajev ilirski pokret.
+Porodica obuhvata i renesansni slavizam (Pribojević 1532, Orbini 1601, Vitezović 1700), gotsku tezu *Letopisa popa Dukljanina (Barskog rodoslova)*, i **administrativno stvaran život imena Illyria**: habzburške *Privilegia Illyrica* (1690–95) pod kojima su Srbi službeno *Natio Illyrica*, *Illyrische Hofdeputation* (1745), Napoleonove Ilirske provincije (1809–13), Kraljevinu Iliriju (1816–49) i Gajev ilirski pokret.
 
 Gotovo svi unosi nose oznaku \`ARHAIZAM\`: ni „potvrđena veza" ni „nepovezano" ne opisuju ono što se ovde dešava.`,
 
@@ -299,7 +299,7 @@ out += `
 - **Konstantin VII, *DAI* 50** — Milinzi i Jezerci na Tajgetu; **DAI 32** — etimologija Srba od *servus*.
 - **Ajnhard, *Vita Karoli* 15 (oko 830)** — *Sclavi* kao krovno ime, *Sorabi* kao jedno od četiri plemena pod njim.
 - **Bavarski geograf** (oko 850) — popis slovenskih naroda severno od Dunava, sa *Surbi* i *Zeriuani*.
-- **Ljetopis popa Dukljanina / *Gesta regum Sclavorum*** — *Regnum Sclavorum* kao krovni horonim istočnog Jadrana.
+- **Letopis popa Dukljanina (Barski rodoslov)** — *Regnum Sclavorum* kao krovni horonim istočnog Jadrana.
 - **Evanđelistar Otona III** (München, BSB Clm 4453) — personifikacija *Sclavinia* uz Germaniju, Galiju i Rim.
 - **Arapski i persijski geografi** — Ibn Ḫurradāḏbih, Ibn Rusta, al-Masʿūdī, Ibn Faḍlān (922), Ibrāhīm ibn Yaʿqūb (965), *Ḥudūd al-ʿālam* (982): *Ṣaqāliba* / *Saqlāb*.
 - **Ibn ʿIḏārī, *al-Bayān al-Muġrib*** i **Wasserstein** — slovenske *taife* u Španiji (Denija, Valensija, Tortosa, Almerija).

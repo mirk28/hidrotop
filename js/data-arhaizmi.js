@@ -164,13 +164,13 @@ window.HIDROTOP.places.push(
    B. GOTSKA TEZA I RENESANSNI SLAVIZAM
    ================================================================== */
 {
-  id: 'r016', name: 'Gesta Regum Sclavorum — gotska teza', local: 'Ljetopis popa Dukljanina', family: 'arh',
+  id: 'r016', name: 'Letopis popa Dukljanina (Barski rodoslov) — gotska teza', local: 'Regnum Sclavorum', family: 'arh',
   modern: 'Bar',
   type: 'horonim', root: 'got', cat: 1, country: 'Crna Gora', region: 'Bar, Duklja',
   lat: 42.0936, lon: 19.1000, attested: 'XII–XIV vek (rukopisi; latinska redakcija)', period: 'Srednji vek',
-  etym: 'Ljetopis počinje dolaskom Gota pod Totilom i njihovim prelaskom u „Sclavos", izjednačavajući tako Gote i Slovene. Ta gotska teza preuzeta je iz Jordanesove tradicije (v. r009) i preneta u XVI–XVII vek preko Orbinija i splitskih humanista; u XX veku oživljena je u sporovima o poreklu Hrvata. Kao istorijska tvrdnja neodrživa je — jezik i arheologija je ne podržavaju — ali kao KNJIŽEVNI POSTUPAK potpuno je razumljiva: ona je pokušaj da se novi narod uklopi u poznati okvir svetske istorije, isti onaj razlog iz koga Halkokondil Srbe zove Tribalima.',
+  etym: 'Letopis počinje dolaskom Gota pod Totilom i njihovim prelaskom u „Sclavos", izjednačavajući tako Gote i Slovene. Ta gotska teza preuzeta je iz Jordanesove tradicije (v. r009) i preneta u XVI–XVII vek preko Orbinija i splitskih humanista; u XX veku oživljena je u sporovima o poreklu Hrvata. Kao istorijska tvrdnja neodrživa je — jezik i arheologija je ne podržavaju — ali kao KNJIŽEVNI POSTUPAK potpuno je razumljiva: ona je pokušaj da se novi narod uklopi u poznati okvir svetske istorije, isti onaj razlog iz koga Halkokondil Srbe zove Tribalima.',
   link: 'literary', conf: 'srednja',
-  src: ['Ljetopis popa Dukljanina (ed. Šišić 1928; Mošin 1950)', 'Gesta Regum Sclavorum (ed. Živković 2009)', 'Bujan, La Chronique du prêtre de Dioclée', 'Goffart, The Narrators of Barbarian History']
+  src: ['Letopis popa Dukljanina / Barski rodoslov (ed. Šišić 1928; Mošin 1950)', 'isti spis pod naslovom Gesta regum Sclavorum (ed. Živković 2009)', 'Bujan, La Chronique du prêtre de Dioclée', 'Goffart, The Narrators of Barbarian History']
 },
 {
   id: 'r017', name: 'Vinko Pribojević, De origine successibusque Slavorum', local: 'Vincentius Priboevius', family: 'arh',
