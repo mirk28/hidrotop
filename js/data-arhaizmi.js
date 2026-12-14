@@ -431,5 +431,88 @@ window.HIDROTOP.places.push(
   etym: 'ZAVRŠNI UNOS PORODICE. Tvrdnja da Srbi potiču od Tribala nastaje u tri koraka, i svaki se može tačno pokazati: (1) Halkokondil i Kritovul u XV veku Srbe iz stilskih razloga zovu Tribalima (r001, r002); (2) Rajić 1794. taj naziv preuzima kao istorijski podatak (r022); (3) savremena publicistika iz Rajića izvodi zaključak o poreklu. Nijedan korak ne dodaje nov izvor — sva trojica se pozivaju na isti tekst iz XV veka. Između stvarnih Tribala, koji nestaju u I veku (p001), i prvog vizantijskog pisca koji tim imenom naziva Srbe stoji hiljadu i trista godina bez ijednog pomena. Ova baza obe pojave prikazuje, ali u dve različite porodice i dvema različitim bojama — jer to i jesu dve različite stvari.',
   link: 'literary', conf: 'visoka',
   src: ['Papazoglu, Srednjobalkanska plemena u predrimsko doba (1969)', 'Ćirković, Srbi među evropskim narodima (2004)', 'Kaldellis, Ethnography After Antiquity', 'Moravcsik, Byzantinoturcica II', 'v. unose p001, r001, r022 u ovoj bazi']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'r045', name: 'Τριβαλλοὶ καὶ Σέρβοι (Jovan Skilica)', local: 'Τριβαλλοὶ καὶ Σέρβοι', modern: 'Duklja Vojislavljevića',
+  type: 'etnonim', family: 'arh', root: 'tribal', cat: 1, country: 'Crna Gora / Albanija', region: 'Duklja (Zeta) — primorje između Kotora i Skadra',
+  lat: 42.0681, lon: 19.5119, attested: 'kraj XI veka (Jovan Skilica, Synopsis historiarum, o Mihailu Vojislavljeviću); isto kod Kedrina', period: 'Srednji vek',
+  etym: 'Jedno od najstarijih mesta na kojima se tribalsko ime vezuje za Srbe: Skilica dukljanskog vladara Mihaila naziva knezom „Tribala i Srba“. Oblik je poučan upravo zato što su oba imena stavljena jedno uz drugo — antičko kao učena glosa, savremeno kao stvarno ime. Kasniji pisci (Honijat: „Tribali, koje bi neko mogao zvati i Srbima“) okreću redosled i arhaizam čine glavnim imenom. Geografija pri tom ne odgovara: stvarni Tribali živeli su između Morave i Iskra (v. p001), a Skilica ime primenjuje na vladara primorske Duklje. Arhaizam se, dakle, od rane upotrebe ne drži ni teritorije antičkog naroda.',
+  link: 'literary', conf: 'srednja',
+  src: ['Ioannis Scylitzae Synopsis historiarum (ed. Thurn, CFHB 5, 1973)', 'John Skylitzes, A Synopsis of Byzantine History 811–1057 (tr. Wortley, 2010)', 'Vizantijski izvori za istoriju naroda Jugoslavije III (1966)', 'Papazoglu, The Central Balkan Tribes in Pre-Roman Times (1978)']
+},
+{
+  id: 'r046', name: 'Τριβαλλοί kod Nićifora Grigore — poslanstvo u Skoplje', local: 'Τριβαλλοί', modern: 'Skoplje',
+  type: 'etnonim', family: 'arh', root: 'tribal', cat: 1, country: 'Severna Makedonija', region: 'Skoplje — dvor Stefana Dečanskog; put preko Strumice',
+  lat: 41.9961, lon: 21.4317, attested: '1326/1327 (Nićifor Grigora, Ῥωμαϊκὴ ἱστορία, knj. VIII; opis poslanstva)', period: 'Srednji vek',
+  etym: 'Grigora je lično putovao kao carski poslanik na dvor Stefana Dečanskog i ostavio opis puta preko strumičkog kraja do Skoplja. Reč je o očevicu koji je boravio na srpskom dvoru i opisao ljude i krajeve kroz koje je prošao — i koji Srbe u tekstu svejedno zove Τριβαλλοί, a Bugare Μυσοί. Time otpada pretpostavka da su vizantijski pisci arhaizme koristili iz neznanja ili udaljenosti: Grigora zna tačno ko su ljudi koje opisuje, i bira klasično ime zato što to žanr traži. Unos dopunjava Halkokondila i Kritovula (r001, r002) svedočanstvom iz prve ruke, starijim više od jednog veka.',
+  link: 'literary', conf: 'visoka',
+  src: ['Nicephori Gregorae Byzantina historia (ed. Schopen, CSHB, 1829)', 'Nikephoros Gregoras, Rhomäische Geschichte II (prev. van Dieten, 1979)', 'Teoteoi, Une ambassade byzantine à la cour serbe (1327) et les Vlaques, RESEE (2017)', 'Vizantijski izvori za istoriju naroda Jugoslavije VI (1986)']
+},
+{
+  id: 'r047', name: 'Ταυροσκύθαι = Rusi (Lav Đakon)', local: 'Ταυροσκύθαι / Σκύθαι; Μυσοί', modern: 'Silistra (Dorostolon)',
+  type: 'etnonim', family: 'arh', root: 'skit', cat: 1, country: 'Bugarska', region: 'Dorostolon na Dunavu — opsada 971.',
+  lat: 44.1191, lon: 27.2601, attested: 'kraj X veka (Lav Đakon, Historia; događaji 968–971)', period: 'Srednji vek',
+  etym: 'Lav Đakon, savremenik pohoda Jovana Cimiskija, Svjatoslavljeve Ruse zove Ταυροσκύθαι, uz napomenu da ih obični govor zove Ῥῶς, a Bugare Μυσοί. Ime je složeno po geografskoj logici — Tauri sa Krima plus Skiti iz stepe — i ne nosi nikakvu tvrdnju o poreklu Rusa. Ovo je rani i jasan primer da pisac sam odvaja dva registra: književno ime i ono koje se stvarno govori. Unos dopunjava r006 i r011: isti narod je kod Lava Tauroskit, kod Halkokondila Sarmat, kod drugih prosto Skit — tri antička imena za jedan savremeni narod.',
+  link: 'literary', conf: 'visoka',
+  src: ['Leonis Diaconi Historiae (ed. Hase, CSHB, 1828)', 'The History of Leo the Deacon (tr. Talbot – Sullivan, Dumbarton Oaks, 2005)', 'Moravcsik, Byzantinoturcica II']
+},
+{
+  id: 'r048', name: 'Γέται = Sloveni (Teofilakt Simokata)', local: 'τὸ Γετικόν / Γέται', modern: 'donje Podunavlje i Trakija',
+  type: 'etnonim', family: 'arh', root: 'get', cat: 1, country: 'Bugarska / Rumunija', region: 'donji Dunav — pohodi Mavrikijevih vojskovođa 584–602.',
+  lat: 43.5000, lon: 27.5000, attested: 'oko 630. (Teofilakt Simokata, Historiae, knj. III i VII)', period: 'Rani srednji vek',
+  etym: 'Najstariji poznat slučaj da se Slovenima daje antičko ime: Teofilakt piše „Geti, to jest čopori Sklavina“ i na drugom mestu objašnjava da je Geti „starije ime tih varvara“. Razlog je čisto geografski — Sloveni prelaze Dunav tamo gde su antički pisci smeštali Gete (v. p021). Vek ranije Jordanes je istim imenom nazvao Gote (v. r009), po sazvučju. Dva pisca, isto antičko ime, dva nesrodna naroda — i nijedan od dvojice time ne dokazuje poreklo. Ko Teofilakta uzme kao dokaz da su Sloveni Geti, mora uzeti i Jordanesa kao dokaz da su to Goti; arhaizam poništava sam sebe.',
+  link: 'literary', conf: 'srednja',
+  src: ['Theophylacti Simocattae Historiae (ed. de Boor, 1887)', 'The History of Theophylact Simocatta (tr. Michael i Mary Whitby, 1986)', 'Curta, The Making of the Slavs (2001)']
+},
+{
+  id: 'r049', name: 'Dacia = Danska (srednjovekovna latinština)', local: 'Dacia / Daci / provincia Daciae', modern: 'Danska i Skandinavija',
+  type: 'horonim', family: 'arh', root: 'dak', cat: 2, country: 'Švedska / Danska', region: 'Lund — tada danska nadbiskupija; skandinavske provincije prosjačkih redova',
+  lat: 55.7039, lon: 13.1950, attested: 'početak XI veka (Dudo iz Sen-Kantena: Daci = Dani); oko 1188. Sven Aggesen, Brevis historia regum Dacie; XIII vek provincije prosjačkih redova „Dacia“', period: 'Srednji vek',
+  etym: 'KONTROLNI UNOS za čitavu porodicu. U srednjovekovnoj latinštini Danska se zove Dacia, a Danci Daci — po pukom sazvučju Dani : Daci, koje Dudo dodatno vezuje i za homerske Danajce. Ime je bilo zvanično: Sven Aggesen piše istoriju „kraljeva Dakije“, a prosjački redovi svoju skandinavsku provinciju zovu Dacia. Niko iz toga ne izvodi da Danci potiču od Decebalovih Dačana (v. p064). Slučaj je tačna paralela nizovima Tribali = Srbi i Peonci = Mađari (v. r005), samo bez savremene publike koja bi ga branila — i zato pokazuje mehanizam u čistom obliku.',
+  link: 'literary', conf: 'srednja',
+  src: ['Dudo Sancti Quintini, De moribus et actis primorum Normanniae ducum (ed. Lair, 1865)', 'Sven Aggesen, Brevis historia regum Dacie', 'Dudo of St Quentin, History of the Normans (tr. Christiansen, 1998)']
+},
+{
+  id: 'r050', name: 'Epirotae = Albanci (Marin Barleti)', local: 'Scanderbegus Epirotarum princeps', modern: 'Kroja (Krujë); delo štampano u Rimu',
+  type: 'etnonim', family: 'arh', root: 'ilir', cat: 1, country: 'Albanija', region: 'Kroja — Skenderbegovo sedište',
+  lat: 41.5108, lon: 19.7925, attested: 'oko 1508–1510. (Marin Barleti, Historia de vita et gestis Scanderbegi Epirotarum principis, Rim, Bernardino Vitali)', period: 'Novi vek',
+  etym: 'Skadarski humanista Barleti svog junaka u naslovu ne zove knezom Albanaca nego „knezom Epiraca“. Uzor je providan: Skenderbeg treba da stane uz Pira Epirskog i Aleksandra Makedonskog, pa mu je potreban antički narod. Barletijeva knjiga je vekovima bila glavni evropski izvor o Skenderbegu, i preko nje je antikizirajuće ime ušlo u evropsku predstavu o Albancima znatno pre ilirske teze (v. r043). Slučaj je važan kao poređenje: isti narod je u humanističkoj prozi Epirac, u vizantijskoj Ilir (v. r008) — izbor imena zavisi od književnog uzora, ne od znanja o poreklu.',
+  link: 'literary', conf: 'visoka',
+  src: ['Marinus Barletius, Historia de vita et gestis Scanderbegi Epirotarum principis (Rim, oko 1508–1510)', 'Schmitt, Skanderbeg: Der neue Alexander auf dem Balkan (2009)']
+},
+{
+  id: 'r051', name: 'Bartol Kašić — Institutiones linguae Illyricae', local: 'Institutionum linguae Illyricae libri duo', modern: 'Rim',
+  type: 'toponim', family: 'arh', root: 'ilir', cat: 4, country: 'Italija', region: 'Rim — isusovačko školstvo i Ilirska akademija',
+  lat: 41.8933, lon: 12.4828, attested: '1604. (Bartol Kašić, Institutionum linguae Illyricae libri duo, Rim)', period: 'Novi vek',
+  etym: 'Prva štampana gramatika jednog južnoslovenskog jezika nosi u naslovu „ilirski jezik“. Kašić, isusovac sa Paga i pitomac Ilirskog kolegija u Loretu (v. r025), pisao ju je za potrebe reda; osnova je štokavska sa čakavskim crtama. Naziv lingua Illyrica ovde je radni termin rimskog crkvenog školstva, nadređen pojedinačnim imenima — dalmatinski, slovinski, bosanski, hrvatski — i izabran upravo zato što nijedno od njih nije pokrivalo ceo prostor. Gotovo vek pre habzburških Privilegija (r026), „ilirski“ je već standardna učena oznaka jezika, bez ikakve tvrdnje da njegovi govornici potiču od antičkih Ilira.',
+  link: 'literary', conf: 'visoka',
+  src: ['Bartholomaeus Cassius, Institutionum linguae Illyricae libri duo (Rim, 1604)', 'Harris, Dubrovnik: A History (2006)']
+},
+{
+  id: 'r052', name: 'Juraj Šižgorić — De situ Illyriae et civitate Sibenici', local: 'De situ Illyriae et civitate Sibenici', modern: 'Šibenik',
+  type: 'horonim', family: 'arh', root: 'ilir', cat: 1, country: 'Hrvatska', region: 'Šibenik — mletačka Dalmacija',
+  lat: 43.7342, lon: 15.8944, attested: '1487. (Juraj Šižgorić, De situ Illyriae et civitate Sibenici; rukopis)', period: 'Srednji vek',
+  etym: 'Šibenski humanista, autor prve štampane zbirke pesama jednog hrvatskog pesnika (Venecija 1477), opisuje svoj zavičaj kao deo Ilirije i svoje sugrađane kao Ilire: Sveti Jeronim je kod njega Ilir koga Italijani hoće da „ukradu“, a narodne poslovice koje su prevođene na latinski nose naslov Dicteria Illyrica (izgubljeno). Ovo je jedan od najranijih primera da domaći pisac antičko ime primenjuje NA SEBE, pola veka pre Pribojevića (r017). Kod Šižgorića to još nije razvijena teza o poreklu nego humanistički okvir za čitaoca koji zna Plinija i Strabona; tek će sledeće pokoljenje iz iste navike izvesti rodoslov.',
+  link: 'literary', conf: 'visoka',
+  src: ['Šižgorić, De situ Illyriae et civitate Sibenici (1487)', 'Hrvatska enciklopedija, s.v. Šižgorić, Juraj (2013)', 'Kožić, Etnološka tribina 17 (1987)']
+},
+{
+  id: 'r053', name: 'Ilirski graničarski puk (Banatska vojna krajina)', local: 'Illyrisches Grenzregiment / Wallachisch-Illyrisches Grenzregiment', modern: 'Bela Crkva (Weißkirchen)',
+  type: 'toponim', family: 'arh', root: 'ilirik', cat: 1, country: 'Srbija', region: 'južni Banat — Banatska vojna krajina',
+  lat: 44.8975, lon: 21.4169, attested: '1764. (osnivanje Ilirskog puka sa sedištem u Beloj Crkvi); 1775. preuređen u Vlaško-ilirski puk', period: 'Novi vek',
+  etym: 'Kada je habzburška vojna uprava 1764. uredila Banatsku krajinu, puk sa sedištem u Beloj Crkvi dobio je zvanično ime Ilirski, a susedni u Pančevu Naseljenički, potom Nemački. „Ilirski“ je ovde čista upravna oznaka za pravoslavne Srbe, ista ona koju nose Privilegije i Dvorska deputacija (r026, r027) — nijedan pisar koji je popunjavao spiskove nije mislio da popisuje potomke antičkih Ilira. Posle 1775. ime se spaja sa vlaškim (Vlaško-ilirski puk), pa u istom nazivu stoje jedan savremeni etnonim i jedan arhaizam, bez osećaja nesklada. Unos pokazuje koliko je duboko arhaizirajući naziv ušao u svakodnevnu administraciju, sve do imena jedne regimente.',
+  link: 'literary', conf: 'visoka',
+  src: ['Ilić Mandić, Banatska vojna krajina (1764–1800) (Istorijski institut, Beograd, 2020)']
+},
+{
+  id: 'r054', name: 'Grb „Tribalije“ — veprova glava sa strelom', local: 'Triballia (Vitezović) / Trivalija', modern: 'Topola i Šumadija',
+  type: 'horonim', family: 'arh', root: 'tribal', cat: 1, country: 'Srbija', region: 'Šumadija — ustanička Srbija 1804–1813.',
+  lat: 44.2500, lon: 20.7000, attested: 'motiv: hronika Sabora u Konstanci Ulriha Rihentala (1415. i kasnije) kao grb Srbije; ime „Triballia“: 1701. (Vitezović, Stemmatographia); 1741. Žefarović; 1805. grb i pečat Praviteljstvujuščeg sovjeta', period: 'Novi vek',
+  etym: 'Veprova glava probodena strelom javlja se u Rihentalovoj hronici kao grb pripisan Srbiji u doba despota Stefana. Ime „Tribalija“ uz taj grb NIJE srednjovekovno: uveo ga je Pavao Ritter Vitezović 1701, tvrdeći da su ugarski kraljevi „stari znak Tribala“ koristili za Srbiju i Rašku; motiva nema ni u jednom ilirskom grbovniku. Preko Žefarovića (1741, v. r020) grb ulazi u srpsku upotrebu, i 1805. Praviteljstvujušči sovjet ga stavlja uz grb Srbije; danas ga nose opštine Šumadije. To je najopipljiviji trag arhaizma u srpskoj državnoj simbolici — i tačno se zna kada ga je i ko imenovao. Halkokondilov književni Tribal (r001) ovde je za dva i po veka postao heraldička zemlja.',
+  link: 'literary', conf: 'srednja',
+  src: ['Vitezović, Stemmatographia sive armorum Illyricorum delineatio (1701)', 'Solovjev, Istorija srpskog grba (1958)', 'Davidov, Grb Srbije: Stematografija Hristofora Žefarovića, Beč 1741 (1991)', 'Palavestra, Ilirski grbovnici i drugi heraldički radovi (2010)']
 }
+
 );

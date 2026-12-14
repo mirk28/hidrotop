@@ -493,6 +493,48 @@ window.HIDROTOP.places.push(
   etym: 'Opština formirana od dela Orašja koji je ostao u RS; preimenovana u Donji Žabar 2004. Poslednji unos iz grupe političkih preimenovanja 1992–2004, koja zajedno čine najgušći, ali onomastički najmlađi sloj „srb-" imena na Balkanu.',
   link: 'direct', conf: 'visoka',
   src: ['Odluka Ustavnog suda BiH U-44/01 (2004)']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'b061', name: 'Serbinon / Serbinum (Ptolemej)', local: 'Σέρβινον', modern: 'neubicirano; tradicionalno Gradiška, po novijem čitanju okolina Virovitice',
+  type: 'toponim', root: 'serb', cat: 1, country: 'Bosna i Hercegovina', region: 'Donja Panonija (Pannonia Inferior), između Save i Drave',
+  lat: 45.1458, lon: 17.2539, attested: 'oko 150. n.e. (Klaudije Ptolomej, Geographia, poglavlje o Donjoj Panoniji: II.15 po Nobeovoj numeraciji, II.14 u Stivensonovom prevodu)', period: 'Antika',
+  etym: 'Ptolomej među gradovima Donje Panonije „udaljenim od reke“ navodi Σέρβινον, između mesta Berbis i Jouballum. Starija literatura ga izjednačava sa putnom stanicom Servitium (v. b001) i stavlja u Gradišku; Veljković i Ilić-Pisum (2022) polaze od Ptolomejevih koordinata i traže ga kod Virovitice, a ime tumače kao panonsko-ilirski ojkonim *Sérbinom, od ie. *serbh- „srkati, kapati“ sa sufiksom -inom (kao Altinum), dakle „mesto izvora“. Oblik sa -b- čini ga omiljenim „dokazom“ antičkih Srba u Posavini, ali je pomen pet vekova stariji od prvog sigurnog pomena etnonima i nema nikakvog slovenskog konteksta. Zato je veza ocenjena kao nepostojeća; koordinate su tradicionalna ubikacija (Gradiška), a ne merenje.',
+  link: 'unrelated', conf: 'niska',
+  src: ['Ptolemaeus, Geographia II.15 (ed. Nobbe; = II.14 u prevodu Stevensona)', 'Veljković, Ž. – Ilić-Pisum, D., „Je Ptolemajev Serbinon antično srbsko mesto?“, Keria 24/1 (2022), 145–155']
+},
+{
+  id: 'b062', name: 'Servu (Σέρβου / Σέρβον)', local: 'Σέρβου', modern: 'Servu (Σέρβου), opština Gortinija',
+  type: 'toponim', root: 'serv', cat: 1, country: 'Grčka', region: 'Peloponez, Arkadija (Gortinija, nekadašnja eparhija Hereja)',
+  lat: 37.6569, lon: 21.9833, attested: 'XIV vek: τὰ Σέρβια u Morejskoj hronici, st. 4859 (po Fasmeru); Σέρβοι na grčkoj karti iz 1852.', period: 'Srednji vek',
+  etym: 'Planinsko selo u arkadijskoj Gortiniji. Fasmer (Arkadien, br. 76) beleži oblike Σέρβον i Σέρβου, poistovećuje mesto sa τὰ Σέρβια Morejske hronike i ime, za Hilferdingom, izvodi iz etnonima (skr. sȑb), uz poređenje sa Srbica i Srbovo; oblik Σέρβον bi po Švajceru mogao biti genitiv množine Σέρβων. Refleks ερ za slovensko ьr Fasmer ubraja u najstariji sloj slovenskih imena na Peloponezu. Veza je ocenjena kao verovatna, a ne direktna: ime nesumnjivo sadrži osnovu *sьrb-, ali nema izvora koji bi rekao ko su i kada bili naseljenici, pa se ne može tvrditi više od onoga što kaže sama tvorba.',
+  link: 'probable', conf: 'visoka',
+  src: ['Vasmer, Die Slaven in Griechenland (Berlin 1941; repr. Leipzig 1970), Arkadien br. 76', 'Chronicle of Morea, st. 4859 (ed. J. Schmitt) — navedeno po Fasmeru']
+},
+{
+  id: 'b063', name: 'Servi / Cervi (Elafonisos)', local: 'Σέρβι / Σέρβη; it. Cervi', modern: 'Elafonisos (Ελαφόνησος)',
+  type: 'toponim', root: 'serv', cat: 1, country: 'Grčka', region: 'Lakonija, ostrvo pred rtom Maleja',
+  lat: 36.4875, lon: 22.9625, attested: 'Σέρβι i Σέρβη u grčkim imenicima XIX veka koje navodi Fasmer (1941); romanski naziv Cervi je stariji, ali godina prvog pomena nije utvrđena', period: 'Novi vek',
+  etym: 'Kontrolni primer iz samog Fasmera. Ostrvo Elafonisos nosilo je ime Σέρβι, koje izgleda kao još jedan „srpski“ toponim na Peloponezu. Fasmer ga izričito isključuje: ime je romansko, od it. cervo „jelen“, i značenjem se poklapa sa grčkim Ἐλαφονῆσι „Jelenje ostrvo“. Grčko β ovde samo beleži romansko v. Pouka je metodska: i u oblasti gde ima pravih imena od *sьrb- (Servu, Serveika) svaki pojedinačni slučaj mora da se proveri.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Vasmer, Die Slaven in Griechenland (Berlin 1941; repr. Leipzig 1970), Lakonien br. 72 (napomena uz Σερβέϊκα)']
+},
+{
+  id: 'b064', name: 'Srpska (ranije Srska)', local: 'Српска / Срска', modern: 'Srpska, opština Zeta',
+  type: 'toponim', root: 'srb', cat: 1, country: 'Crna Gora', region: 'Zetska ravnica, kod Podgorice',
+  lat: 42.3713, lon: 19.2180, attested: '1702. (osvećenje crkve u Srpskoj, vladika Danilo — po Tomanoviću); u štampi 1898. i 1902. spor oko oblika Srska / Srpska', period: 'Novi vek',
+  etym: 'Selo u Zeti čije ime danas izgleda kao čist pridev od etnonima, ali to nije sigurno. Po svedočenju meštana Sava Vuletića (Glas Crnogorca 1898) i Petra Majića (1902) stariji domaći oblik bio je Srska, a oblik Srpska ustalio se početkom XX veka, navodno preko Pavla Rovinskog; u blizini je i brdo koje se beleži kao Srska ili Srpska gora. Ako je Srska izvorno, današnje ime je narodna etimologija, a osnova ostaje neobjašnjena; ako je Srska samo uprošćen izgovor grupe -rpsk-, ime jeste od etnonima. Bez starijih zapisa ne može se presuditi, pa je veza sporna.',
+  link: 'disputed', conf: 'visoka',
+  src: ['Vuletić, S., „K etnografiji Zete“, Glas Crnogorca br. 24 (13. jun 1898), str. 3', 'Majić, P., „Zetska ravnica“, Glas Crnogorca br. 22 (1. jun 1902), str. 2', 'Tomanović, L., Putopisna proza (Herceg Novi 2007), str. 293']
+},
+{
+  id: 'b065', name: 'Srpsko Polje', local: 'Srpsko Polje', modern: 'Hrvatsko Polje',
+  type: 'toponim', root: 'srb', cat: 1, country: 'Hrvatska', region: 'Lika, Gacko polje kod Otočca',
+  lat: 44.9076, lon: 15.1188, attested: '1921–1924. (selo Vlaško Polje / Vlaško Kompolje dobija ime Srpsko Polje); u popisima kao Srpsko Polje 1921–1991.', period: 'Moderno doba',
+  etym: 'Selo se do 1924. zvalo Vlaško Polje ili Vlaško Kompolje, gde „vlaški“ po krajiškoj upotrebi označava pravoslavno stanovništvo. Zamena imenom Srpsko Polje je administrativan čin iz doba Kraljevine SHS; naredbom iz 1941. selo je preimenovano u Hrvatsko Polje, a u popisima se kao Srpsko Polje vodi do 1991. Veza sa etnonimom je direktna i potpuno providna, ali je ime mlado i političko: ono svedoči o XX veku, a ne o naseljavanju. Niz Vlaško > Srpsko > Hrvatsko pokazuje kako se etnički pridev u toponimu menja zajedno sa vlašću.',
+  link: 'direct', conf: 'visoka',
+  src: ['Popisi stanovništva 1921–1991 (naselje Srpsko Polje)', 'Naredba o promjeni imena sela i katastarske općine Srpsko Polje u Hrvatsko Polje (1941) — navedeno po hr.wikipediji']
 }
 
 );

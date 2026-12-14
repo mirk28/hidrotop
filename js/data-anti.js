@@ -21,7 +21,7 @@ window.HIDROTOP.places.push(
   modern: 'levoobalno Podunavlje i stepa severno od Dunava',
   type: 'etnonim', root: 'ant', cat: 2, country: 'Rumunija / Ukrajina', region: 'severno od donjeg Dunava',
   lat: 46.5000, lon: 28.5000, attested: 'oko 550–555. (Procopius, De Bello Gothico VII.14)', period: 'Kasna antika',
-  etym: 'Prokopije daje najpoznatiji etnografski opis: Sklavini i Anti „ne žive pod vlašću jednog čoveka, nego od davnina žive u demokratiji", govore istim jezikom, imaju isti izgled i običaje, i „nekada su čak nosili isto ime — оба su se u davnini zvala Spori (Σπόροι)". Ta rečenica je jedan od najspornijih pasusa u slavistici: „Spori" se povezivalo i sa Srbima (Šafarik), i sa grčkim σπείρω „rasejani". Prokopije takođe beleži antske vojnike u vizantijskoj službi (Dabragez, Usigard).',
+  etym: 'Prokopije daje najpoznatiji etnografski opis: Sklavini i Anti „ne žive pod vlašću jednog čoveka, nego od davnina žive u demokratiji", govore istim jezikom, imaju isti izgled i običaje, i „nekada su čak nosili isto ime — оба su se u davnini zvala Spori (Σπόροι)". Ta rečenica je jedan od najspornijih pasusa u slavistici: „Spori" se povezivalo i sa Srbima (Šafarik), i sa grčkim σπείρω „rasejani". Antske zapovednike u vizantijskoj službi beleži i Agatija (Dabragez, v. n019).',
   link: 'direct', conf: 'srednja',
   src: ['Procopius, De Bello Gothico VII.14.22–30', 'Procopius, De Bello Gothico VIII.4', 'Ćirković, Srbi među evropskim narodima']
 },
@@ -161,6 +161,56 @@ window.HIDROTOP.places.push(
   etym: 'Prokopije tvrdi da su se Sklavini i Anti „u davnini oba zvala Spori". Tumačenja: (a) grčko σποράδην „rasejano, raštrkano" — dakle Prokopijev opisni prevod, a ne pravo ime; (b) Šafarikova hipoteza da je Σπόροι iskvareno Σέρβοι, čime bi Srbi bili zajedničko starije ime obe grane — ovo je razlog zbog kojeg je unos ovde, na spoju dve porodice ovog kataloga; (c) veza sa iranskim *spar-. Nijedno nije dokazano; hipoteza (a) je danas najprihvaćenija.',
   link: 'disputed', conf: 'niska',
   src: ['Procopius, De Bello Gothico VII.14.29', 'Šafařík, Slovanské starožitnosti (1837)', 'Ćirković, Srbi među evropskim narodima']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'n018', name: 'Boz rex Antorum (Vinitarijev rat)', local: 'in Antorum fines; regemque eorum Boz nomine', modern: 'neubicirano — šumostep između Dnjestra i Dnjepra',
+  type: 'etnonim', family: 'ant', root: 'ant', cat: 2, country: 'Ukrajina', region: 'srednje Podnjeprovlje (konvencionalno)',
+  lat: 49.0000, lon: 31.0000, attested: '551. (Jordanes, Getica XLVIII.247); događaj se stavlja u kraj IV veka', period: 'Kasna antika',
+  etym: 'Hronološki najraniji događaj u kome se Anti pominju, iako zapisan tek kod Jordanesa. Ostrogotski kralj Vinitarije, nevoljan pod hunskom vlašću, „in Antorum fines movit procinctum"; u prvom sukobu je poražen, a potom je pobedio i „regemque eorum Boz nomine cum filiis suis et LXX primatibus" razapeo za primer. To je jedini pomen antskog vladara po imenu pre VI veka i jedina vest koja Ante smešta u vreme hunske najezde, dva veka pre Prokopija. Tumačenje imena Boz nije usaglašeno. Veza je direktna; lokacija nije zapisana, koordinate su konvencionalne.',
+  link: 'direct', conf: 'niska',
+  src: ['Jordanes, Getica XLVIII.246–247 (MGH AA V.1, ed. Mommsen)', 'Sedov, Slavjane v drevnosti']
+},
+{
+  id: 'n019', name: 'Dabragez, Ant u Lazici', local: 'Dabragezas (Δαβραγέζας), „Ant"', modern: 'Poti (antički Phasis)',
+  type: 'etnonim', family: 'ant', root: 'ant', cat: 3, country: 'Gruzija', region: 'Lazika (Kolhida), ušće Fasisa / Rionija',
+  lat: 42.1500, lon: 41.6667, attested: 'oko 580. (Agatija, Historiae III.6–7, III.21; događaji 555–556)', period: 'Kasna antika',
+  etym: 'Agatija među rimskim zapovednicima u Lazičkom ratu navodi Dabrageza, koga izričito zove Antom: sa Usigardom vodi konjicu protiv persijske pomoćne vojske, a pri opsadi Fasisa zapoveda, uz Huna Elminegeira, čamcima na reci. Kasnije se pominje i njegov sin Leontije (IV.18), već sa grčkim imenom. To je najistočnija tačka u kojoj je zabeležen neki Ant, i jedina na Kavkazu — ali kao zapovednik u carskoj službi, ne kao naseljenik. Ime se obično čita kao slovensko (sa prvim delom *dobr-). Veza je direktna; za razliku od većine antskih unosa, mesto je ovde pouzdano.',
+  link: 'direct', conf: 'visoka',
+  src: ['Agathias, Historiae III.6–7, III.21, IV.18 (ed. Keydell, CFHB 2, 1967)', 'Frendo (prev.), Agathias: The Histories (CFHB 2A, 1975)']
+},
+{
+  id: 'n020', name: 'Anti u Lukaniji (547)', local: 'Ἄνται (trista Anta)', modern: 'klanac na ulazu u Lukaniju (neubicirano)',
+  type: 'etnonim', family: 'ant', root: 'ant', cat: 4, country: 'Italija', region: 'Lukanija (Bazilikata)',
+  lat: 40.6333, lon: 15.8000, attested: 'oko 550–553. (Procopius, De Bello Gothico VII.22.3–5; događaj 546/547)', period: 'Kasna antika',
+  etym: 'Najzapadnija tačka antskog imena. Prokopije pripoveda da je lukanski velikaš Tulijan sa seljacima branio tesnac na ulazu u Lukaniju, a „trista Anta im je pomagalo da drže stražu", jer ih je tu na Tulijanovu molbu ostavio vojskovođa Jovan; Totiline ljude su odbili „hrabrošću Anta" i zahvaljujući neprohodnom terenu. Veza je direktna; reč je o najamnicima u carskoj vojsci, pa unos nije dokaz naseljavanja. Klanac nije ubiciran, koordinate su konvencionalne (Potenca).',
+  link: 'direct', conf: 'niska',
+  src: ['Procopius, De Bello Gothico VII.22.3–5 (prev. Dewing, Loeb)', 'Curta, The Making of the Slavs (2001)']
+},
+{
+  id: 'n021', name: 'Anthi / Cissianti (Plinije i Mela)', local: 'Cissi, Anthi (Plin.); Cissianti (Mela)', modern: 'neubicirano — između Meotide i Kaspijskog mora',
+  type: 'etnonim', family: 'ant', root: 'ant', cat: 3, country: 'Rusija', region: 'severni Kavkaz / stepa između Azovskog i Kaspijskog mora (konvencionalno)',
+  lat: 46.0000, lon: 44.0000, attested: 'oko 43. n.e. (Mela I.13: Cissianti); 77. n.e. (Plinius, Naturalis Historia VI.35: Cissi, Anthi)', period: 'Antika',
+  etym: 'Plinije u nabrajanju naroda ima niz: „Scythae, Cimmerii, Cissi, Anthi, Georgi et Amazonum gens, haec usque ad Caspium et Hyrcanium mare". Mela, generaciju ranije, na odgovarajućem mestu ima jedno ime — Cissianti — pa je Plinijevo Cissi, Anthi po svoj prilici isto to ime rastavljeno na dva. Zbog glasovne sličnosti oblik izgleda kao pomen Anta pet vekova pre Jordanesa. Veza je sporna, na ivici nepovezanog: oblik postoji samo u jednom popisu, verovatno je nastao deobom drugog imena, prostor je kavkasko-kaspijski a ne dnjeparski, i nijedan pisac između I i VI veka ga ne ponavlja. Koordinate su konvencionalne.',
+  link: 'disputed', conf: 'niska',
+  src: ['Plinius, Naturalis Historia VI.35', 'Pomponius Mela, De chorographia I.13']
+},
+{
+  id: 'n022', name: 'Antium (Ancio)', local: 'Antium; Ἄντιον', modern: 'Anzio',
+  type: 'toponim', family: 'ant', root: 'ant', cat: 4, country: 'Italija', region: 'Lacij, tirenska obala',
+  lat: 41.4479, lon: 12.6291, attested: 'Livije II.33 (događaji 493. p.n.e.); latinska kolonija 467. p.n.e.', period: 'Antika',
+  etym: 'Glavno uporište Volska na obali Lacija, zauzeto 468, kolonizovano 467. p.n.e.; kljunovi (rostra) antijskih brodova zaplenjenih 338. ukrasili su govornicu na rimskom Forumu. Antička učena tradicija izvodila je ime od eponima Anteja, sina Odiseja i Kirke; stvarna etimologija nije utvrđena. Lažni prijatelj: niz ant- ovde je hiljadu godina stariji od Anta i na italskom tlu. Koristan kao kontrolni primer uz Antipolis (n010) — pokazuje da u Sredozemlju ant- redovno ima domaće, predslovensko poreklo.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Livius, Ab urbe condita II.33; VIII.14', 'Dionysius Halicarnassensis, Antiquitates Romanae I.72.5 (Ksenagora o Anteju)']
+},
+{
+  id: 'n023', name: 'Antaeopolis', local: 'Ἀνταίου πόλις; egip. Tjebu; kopt. Tkow', modern: 'Qaw el-Kebir',
+  type: 'toponim', family: 'ant', root: 'ante', cat: 3, country: 'Egipat', region: 'Gornji Egipat, guvernorat Asjut',
+  lat: 26.9000, lon: 31.5167, attested: 'I vek p.n.e. (Diodor I.21: selo nazvano po Anteju); hram započet pod Ptolemejem IV Filopatorom, kraj III veka p.n.e.; II vek n.e. Ptolemej IV.5 (Antejopoljski nom)', period: 'Antika',
+  etym: 'Grčko ime egipatskog grada Tjebu: „Antejev grad", po lokalnom ratničkom božanstvu (koje egiptolozi čitaju Nemtivej) koje su Grci poistovetili sa Antejem. Koren je grčko lično ime Ἀνταῖος, izvedeno od ἀντί „nasuprot" — dakle isti izvor šuma kao kod Antiohije (n011) i Antipolisa (n010). Nepovezano: ime je mitološko, grčko i oko osam vekova starije od Anta. Unosi se kao predstavnik tipa „Antaeo-", koji pretraga po korenu ante- redovno izbacuje.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Diodorus Siculus, Bibliotheca historica I.21', 'Ptolemaeus, Geographia IV.5']
 }
 
 );

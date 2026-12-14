@@ -4,7 +4,7 @@ Interaktivna svetska karta i baza toponima, hidronima i oronima izvedenih iz če
 sa paleobalkanskim slojem, arhaizirajućim egzonimima i raškim korpusom, i sa kritičkom etimološkom
 analizom svakog naziva.
 
-**578 unosa · 62 države i teritorije · od Sardinije do Dagestana, od Teksasa do Sinaja.**
+**665 unosa · 66 država i teritorija · od Sardinije do Dagestana, od Teksasa do Sinaja.**
 
 Uživo na **[srb.do.rs](https://srb.do.rs/)**.
 
@@ -12,13 +12,13 @@ Podaci su podeljeni na sedam imenskih porodica, koje se na karti prikazuju razli
 
 | Porodica | Koreni | Unosa | Boja |
 |---|---|---|---|
-| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 225 | zlatna |
-| **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 50 | zelena |
-| **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 58 | tirkizna |
-| **ANT** | `ant-` `anti-` `ante-` | 17 | ljubičasta |
-| **SLAV** | `sclav-` `sklav-` `slav-` `slov-` `sloven-` `schiav-` `esclav-` `saqlab-` | 64 | ružičasta |
-| **ARH** | `tribal-` `mizij-` `get-` `dak-` `skit-` `paion-` `ilir-` `ilirik-` `dalmat-` `sarmat-` `got-` | 44 | siva |
-| **PAL** | `tribal-` `moes-` `dardan-` `ilir-` `delmat-` `dak-` `trak-` `panon-` `paion-` `makedon-` i dr. | 120 | terakota |
+| **SRB** | `srb-` `serb-` `sarb-` `sorb-` `sorab-` `sard-` `serd-` `sirb-` `surb-` `zerv-` `serv-` `sueb-` `suav-` `sebr-` `pasrb-` | 250 | zlatna |
+| **RAS** | `ras-` `arsa-` `rasc-` `rac-` `raizen-` `rasin-` `rasna-` `rasen-` `tirsen-` `etrusk-` `ret-` `rha-` `rosa-` | 55 | zelena |
+| **VEN** | `venet-` `vened-` `vend-` `vind-` `vent-` `vene-` `wend-` `wind-` `winid-` `enet-` | 71 | tirkizna |
+| **ANT** | `ant-` `anti-` `ante-` | 23 | ljubičasta |
+| **SLAV** | `sclav-` `sklav-` `slav-` `slov-` `sloven-` `schiav-` `esclav-` `saqlab-` | 77 | ružičasta |
+| **ARH** | `tribal-` `mizij-` `get-` `dak-` `skit-` `paion-` `ilir-` `ilirik-` `dalmat-` `sarmat-` `got-` | 54 | siva |
+| **PAL** | `tribal-` `moes-` `dardan-` `ilir-` `delmat-` `dak-` `trak-` `panon-` `paion-` `makedon-` i dr. | 135 | terakota |
 
 Porodice **SRB**, **VEN**, **ANT** i **SLAV** čine Jordanesov okvir. Podela nije proizvoljna — postavio ju je **Jordanes 551.
 godine**: *„ab una stirpe exorti, tria nunc nomina ediderunt, id est Venethi, Antes, Sclaveni"*. Sve tri
@@ -311,7 +311,7 @@ sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `o
 detaljni panel radi za svaku porodicu. Za uski ekran ima podesiv `matchMedia` (jsdom ga nema), pa se
 ponašanje fioke stvarno pokreće: otvaranje, sva tri izlaza, Escape, sklopljena legenda i čišćenje
 stanja pri povratku na stonu širinu. Za preslovljavanje proverava da se stranica podiže u ćirilici,
-da povratni prolaz vrati tačno original i — najvažnije — da svih 578 naziva u tabeli stoji doslovno
+da povratni prolaz vrati tačno original i — najvažnije — da svih 665 naziva u tabeli stoji doslovno
 kao u bazi i u ćiriličnom prikazu.
 
 ---

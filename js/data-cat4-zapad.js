@@ -315,6 +315,56 @@ window.HIDROTOP.places.push(
   etym: 'Lužički Srbi emigrirali su i u Južnu Australiju (Ebenezer, Peters Hill, Hochkirch/Tarrington u Viktoriji), gde su se stopili sa nemačkim luteranskim doseljenicima. Za razliku od Teksasa, nisu ostavili etnonimsko ime naselja — ostali su samo prezimena i crkvene matične knjige na lužičkosrpskom. Naveden radi zaokruživanja globalne slike i kao primer izgubljene toponimije.',
   link: 'direct', conf: 'srednja',
   src: ['Wilson, The Wends of Australia', 'Nielsen, In Search of a Home']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'z036', name: 'Sorbon (i Sorbona)', local: 'Sorbon; la Sorbonne', modern: '',
+  type: 'toponim', root: 'sorb', cat: 4, country: 'Francuska', region: 'Ardeni, kod Retela (Grand Est)',
+  lat: 49.5397, lon: 4.3553, attested: '1220. (Sorbunnum); 1233. (Sorbon)', period: 'Srednji vek',
+  etym: 'Selo u Ardenima, rodno mesto Robera de Sorbona (1201–1274), kapelana Luja IX, koji je sredinom XIII veka osnovao pariski kolež po kojem se zove Sorbona. Ime sela se izvodi iz rimskog ličnog imena (Sorbus, od gentilicija Surbius) sa sufiksom -onem. Sorbona dakle nosi ime čoveka iz šampanjskog sela, a selo ime galo-rimskog posednika; sa Lužičkim Srbima (Sorben, Sorbs), na koje naziv ponekad asocira, nema nikakve veze. Najpoznatije „sorb-“ ime na svetu ujedno je i čist lažni prijatelj.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Morlet, M.-Th., Dictionnaire étymologique des noms de famille (Perrin 1997), str. 906', 'Jadart, H. – Pellot, P., Maître Robert de Sorbon et le village de Sorbon (1888)']
+},
+{
+  id: 'z037', name: 'Surbiton', local: 'Surbiton', modern: '',
+  type: 'toponim', root: 'surb', cat: 4, country: 'Ujedinjeno Kraljevstvo', region: 'jugozapadni London (Kingston upon Thames), istorijski Sari',
+  lat: 51.3940, lon: -0.3070, attested: '1179. (Suberton); 1263. Surbeton; 1486. Surpeton; 1597. Surbiton', period: 'Srednji vek',
+  etym: 'Staroengleski sūth bere-tūn „južni majur, južna ekonomija“, u paru sa susednim Norbitonom („severni majur“); oba su bila ekonomije kraljevskog vlastelinstva Kingston. Najstariji oblik Suberton pokazuje da je današnje surb- nastalo sažimanjem su(th)-ber-, pa niz slova koji podseća na Fredegarovo Surbi nije ni postojao u XII veku. Dobar kontrolni primer za koren surb-: postoji par (Norbiton) koji etimologiju potvrđuje.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Mills, A. D., A Dictionary of London Place-Names (Oxford University Press, 2. izd. 2010), s.v. Surbiton']
+},
+{
+  id: 'z038', name: 'Servoz', local: 'Servoz; savojski Siérvo', modern: '',
+  type: 'toponim', root: 'serv', cat: 4, country: 'Francuska', region: 'Gornja Savoja, dolina Arve kod Šamonija',
+  lat: 45.9325, lon: 6.7628, attested: '1236. (Syervoz); 1374. Siervu; 1435. Sielvoz; 1443. Servoz', period: 'Srednji vek',
+  etym: 'Savojski lik starofrancuskog selvain, od lat. silvanus „šumski“; oblik Sielvoz iz 1435. još čuva l, a završno -oz je savojska grafija koja se tradicionalno ne izgovara. Ime dakle znači „šumsko mesto“. Dopunjuje grupu z020–z031: i ovde je serv- romanskog porekla, samo ne od servus ni od cervus, nego od silva.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Suter, H., Noms de lieux de Suisse romande, Savoie et environs, s.v. Servoz (henrysuter.ch)']
+},
+{
+  id: 'z039', name: 'Sorbs', local: 'Sorbs', modern: '',
+  type: 'toponim', root: 'sorb', cat: 4, country: 'Francuska', region: 'Ero (Hérault), visoravan Larzak',
+  lat: 43.8933, lon: 3.4011, attested: '804. (Villa Sorbes); 996. Villa Sorcianicum; 1032. Villa Sorbes; 1688. Sorbs', period: 'Rani srednji vek',
+  etym: 'Selo na Larzaku čije je savremeno ime slovo u slovo jednako engleskom nazivu za Lužičke Srbe (Sorbs), pa je čest lažni pogodak u pretragama. Oblik Villa Sorbes naveden je već za 804, u karolinškoj Septimaniji, i obično se vezuje za lat. sorbus „oskoruša“ (kao Sorbo, Sorbiers, z012–z017), mada dostupni izvor tu etimologiju daje sa rezervom, a varijanta Sorcianicum iz 996. pokazuje da ni predanje oblika nije jednoznačno. Slovenskog konteksta nema; veza je isključena hronologijom i geografijom, a ne sigurnom etimologijom.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Cartulaire de Gellone; Livre Vert de Lodève — navedeno po fr.wikipediji, bez broja povelje']
+},
+{
+  id: 'd004', name: 'Servia, Washington', local: 'Servia', modern: 'napušteno naselje (ghost town)',
+  type: 'toponim', root: 'serv', cat: 5, country: 'Sjedinjene Američke Države', region: 'Vašington, okrug Adams',
+  lat: 46.9231, lon: -118.7547, attested: 'početak XX veka (stanica na pruzi Milwaukee Railway); zabeleženo kod Meany 1923, str. 267', period: 'Moderno doba',
+  etym: 'Železnička stanica u istočnom Vašingtonu koju su, po Miniju, službenici železnice Milwaukee nazvali po Kraljevini Srbiji; Servia je tada bio uobičajen engleski oblik imena Srbije. Veza sa etnonimom je direktna, ali posredna: ovo nije iseljenička kolonija nego kancelarijsko ime, dato sa karte sveta. Za razliku od Serbina u Teksasu (d001), ovde nije zabeležena nikakva srpska ni lužičkosrpska zajednica.',
+  link: 'direct', conf: 'visoka',
+  src: ['Meany, E. S., Origin of Washington Geographic Names (Seattle: University of Washington Press 1923), str. 267', 'USGS GNIS, Feature ID 1511303']
+},
+{
+  id: 'd005', name: 'Servia, Indiana', local: 'Servia', modern: '(ranije New Madison)',
+  type: 'toponim', root: 'serv', cat: 5, country: 'Sjedinjene Američke Države', region: 'Indijana, okrug Wabash, Chester Township',
+  lat: 40.9567, lon: -85.7406, attested: '1883. (pošta New Madison, otvorena 1866, preimenovana u Servia)', period: 'Moderno doba',
+  etym: 'Naselje se do 1883. zvalo New Madison, kada pošta dobija ime Servia. Kako je Servia tadašnji engleski naziv Srbije, a Srbija je 1878. stekla nezavisnost i 1882. postala kraljevina, objašnjenje se nameće samo — ali priručnik Indiana Names (1973) kaže da je značenje imena nejasno, i nijedan nađeni izvor ne potvrđuje nameru. Zato je veza sporna, a ne direktna: moguće je i lično ime ili proizvoljan izbor poštanske uprave. Dobar par sa Servia, Washington, gde je motiv zabeležen.',
+  link: 'disputed', conf: 'visoka',
+  src: ['Indiana Names, sv. 4 (Indiana State University, Terre Haute 1973), str. 23', 'USGS GNIS, Feature ID 2830571']
 }
 
 );
