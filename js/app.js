@@ -34,30 +34,50 @@
 
   /* ============================ MAPA ============================ */
 
-  var TILES = {
-    carto: ['https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
-    light: ['https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
-    osm: ['https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', '&copy; OpenStreetMap contributors'],
-    topo: ['https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', '&copy; OpenTopoMap (CC-BY-SA)']
-  };
+  /* MapLibre GL preko js/map-gl.js (zajednički modul sa vinca.do.rs). Biblioteka
+     se učitava asinhrono, pa filteri, tabele i brojači rade pre nego što stigne.
+     Tačke su jedan GeoJSON izvor sa ugrađenim klasterovanjem; filteri i
+     promena boja samo zamenjuju podatke (setData), slojevi se ne prave ponovo. */
 
-  var map = L.map('map', { worldCopyJump: true, zoomControl: true, minZoom: 2 })
-    .setView([44.5, 20.0], 5);
+  var placeById = {};
+  ALL.forEach(function (p) { placeById[p.id] = p; });
 
-  var tileLayer = L.tileLayer(TILES.carto[0], { attribution: TILES.carto[1], maxZoom: 18 }).addTo(map);
+  // Translit.js se učitava posle app.js i javlja pismo događajem hidrotop:pismo.
+  function jezikKarte() {
+    var P = window.HIDROTOP_PISMO;
+    return P && P.tekuće() === 'lat' ? 'sr-lat' : 'sr-cyr';
+  }
 
-  $('#basemap').addEventListener('change', function (e) {
-    var t = TILES[e.target.value];
-    map.removeLayer(tileLayer);
-    tileLayer = L.tileLayer(t[0], { attribution: t[1], maxZoom: 18 }).addTo(map);
+  var mapa = window.MapGL.create({
+    container: 'map',
+    center: [20.0, 44.5],
+    zoom: 4,
+    minZoom: 1,
+    basemap: $('#basemap').value || 'dark-historic',
+    stylesBase: 'styles/',
+    labelLang: jezikKarte(),
+    sets: [
+      { id: 'places', cluster: true, clusterRadius: 42, clusterMaxZoom: 9,
+        tooltip: function (id) { return tipHtml(placeById[id]); },
+        onClick: function (id) { openDetail(placeById[id]); },
+        stackLabel: function (id) {
+          var p = placeById[id];
+          return { name: p.name, color: pinColor(p), sub: p.type };
+        } }
+    ],
+    text: {
+      stack: function (n) { return n + ' na istoj tački'; },
+      stackHint: function (n) { return n + ' na istoj tački — kliknite za spisak'; },
+      failed: 'Karta trenutno ne može da se učita (MapLibre nije dostupan). Tabela i izvoz rade normalno.'
+    }
   });
+  window.HIDROTOP_MAP = mapa;
 
-  var cluster = L.markerClusterGroup({
-    maxClusterRadius: 42,
-    spiderfyOnMaxZoom: true,
-    showCoverageOnHover: false,
-    disableClusteringAtZoom: 11
-  }).addTo(map);
+  $('#basemap').addEventListener('change', function (e) { mapa.setBasemap(e.target.value); });
+  /* Ako OpenFreeMap ne odgovori, modul sam prelazi na rasterski OSM; izbor to prati. */
+  mapa.on('basemap', function (e) { $('#basemap').value = e.key; });
+  $('#hillshade').addEventListener('change', function (e) { mapa.setHillshade(e.target.checked); });
+  document.addEventListener('hidrotop:pismo', function () { mapa.setLabelLang(jezikKarte()); });
 
   function dms(v, isLat) {
     var hemi = isLat ? (v >= 0 ? 'N' : 'S') : (v >= 0 ? 'E' : 'W');
@@ -75,25 +95,26 @@
   function pinColor(p) {
     return state.colorMode === 'link' ? META.links[p.link].color : META.families[p.family].color;
   }
-  function pinHtml(p) {
-    var color = pinColor(p);
-    var hollow = state.colorMode === 'family' && p.link === 'unrelated';
-    // Oronim je isečen clip-path-om pa nema ivicu koja bi nosila "šuplji" prikaz;
-    // za njega homonimiju označavamo prozirnom ispunom uz obojen obris.
-    var style = !hollow
-      ? 'background:' + color + (p.type === 'oronim' ? ';border-color:' + color : '')
-      : p.type === 'oronim'
-        ? 'background:' + color + '40;outline-color:' + color
-        : 'background:transparent;border-color:' + color + ';border-width:3px';
-    return '<div class="pin ' + p.type + (hollow ? ' hollow' : '') + '" style="' + style + '"></div>';
+  // Oblik ikone nosi tip objekta; crta ga js/map-gl.js na canvasu.
+  var OBLIK = { hidronim: 'diamond', oronim: 'triangle', horonim: 'square', etnonim: 'dashed', toponim: 'circle' };
+
+  function placeFeature(p) {
+    return {
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
+      properties: {
+        id: p.id,
+        shape: OBLIK[p.type] || 'circle',
+        color: pinColor(p),
+        hollow: state.colorMode === 'family' && p.link === 'unrelated',
+        size: 15
+      }
+    };
   }
 
-  function markerFor(p) {
+  function tipHtml(p) {
     var color = META.links[p.link].color;
-    var icon = L.divIcon({ className: '', html: pinHtml(p), iconSize: [15, 15], iconAnchor: [7, 7] });
-    var m = L.marker([p.lat, p.lon], { icon: icon, riseOnHover: true });
-
-    m.bindTooltip(
+    return (
       '<div class="t-name" data-lat>' + esc(p.name) + '</div>' +
       (p.modern ? '<div class="t-modern">danas: <span data-lat>' + esc(p.modern) + '</span></div>' : '') +
       '<div class="t-meta">' +
@@ -105,17 +126,9 @@
       '<div class="t-coord">' + coordText(p) + '  ·  ' + dms(p.lat, true) + ' ' + dms(p.lon, false) + '</div>' +
       '<div class="t-badge" style="background:' + color + '22;color:' + color + ';border:1px solid ' + color + '55">' +
         esc(META.links[p.link].short) + '</div>' +
-      '<div class="t-cta">klik za etimološku analizu i izvore</div>',
-      { className: 'tip', direction: 'auto', offset: [0, 0], sticky: false }
+      '<div class="t-cta">klik za etimološku analizu i izvore</div>'
     );
-
-    m.on('click', function () { openDetail(p); });
-    m.placeRef = p;
-    return m;
   }
-
-  var markerIndex = {};
-  ALL.forEach(function (p) { markerIndex[p.id] = markerFor(p); });
 
   /* ============================ DETALJ ============================ */
 
@@ -261,8 +274,7 @@
 
   function apply() {
     state.filtered = ALL.filter(matches);
-    cluster.clearLayers();
-    cluster.addLayers(state.filtered.map(function (p) { return markerIndex[p.id]; }));
+    mapa.setPoints('places', state.filtered.map(placeFeature));
     var hy = state.filtered.filter(function (p) { return p.type === 'hidronim'; }).length;
     $('#resultcount').innerHTML = '<b>' + state.filtered.length + '</b> / ' + ALL.length +
       ' unosa &nbsp;·&nbsp; <b>' + hy + '</b> hidronima';
@@ -560,7 +572,7 @@
         $(x).classList.toggle('active', x === t);
         $(tabs[x]).classList.toggle('active', x === t);
       });
-      if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
+      if (t === '#tab-map') setTimeout(function () { mapa.resize(); }, 30);
       zatvoriFioku();
     });
   });
@@ -628,16 +640,9 @@
       : 'Boja prikazuje da li ime zaista potiče od etnonima. Oblik ikone označava tip objekta.';
   }
 
-  // setIcon ne dopire do markera koji su trenutno sakriveni unutar klastera,
-  // pa posle izmene ikona klaster mora da se ponovo izgradi.
+  // Boja i šupljina su svojstva tačaka, pa promena režima samo zamenjuje podatke.
   function refreshIcons() {
-    ALL.forEach(function (p) {
-      markerIndex[p.id].setIcon(L.divIcon({
-        className: '', html: pinHtml(p), iconSize: [15, 15], iconAnchor: [7, 7]
-      }));
-    });
-    cluster.clearLayers();
-    cluster.addLayers(state.filtered.map(function (p) { return markerIndex[p.id]; }));
+    mapa.setPoints('places', state.filtered.map(placeFeature));
   }
 
   $('#colormode').addEventListener('click', function (e) {
@@ -654,6 +659,9 @@
   renderLegend();
   renderAbout();
   apply();
+  // Karta je početni prikaz: biblioteka se traži odmah, ali tek posle prvog
+  // iscrtavanja filtera i brojača, koji na nju ne čekaju.
+  mapa.ensure().then(function () { mapa.resize(); }, function () { /* poruka je u #map */ });
 
   console.log('SRB-ONOMASTICON: ' + ALL.length + ' unosa učitano.');
 })();

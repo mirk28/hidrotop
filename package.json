@@ -16,7 +16,7 @@
     "hidronimija",
     "etimologija",
     "istorijska-geografija",
-    "leaflet"
+    "maplibre"
   ],
   "license": "CC-BY-4.0",
   "devDependencies": {

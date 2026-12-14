@@ -1,5 +1,5 @@
 /*
- * Pokreće app.js u jsdom-u, sa minimalnim Leaflet stubom, i proverava da se
+ * Pokreće app.js u jsdom-u, sa minimalnim MapLibre stubom, i proverava da se
  * karta, filteri, tabele i prekidač boje izvršavaju bez greške i daju očekivan
  * sadržaj. Zamena za ručnu proveru u pregledaču.
  *
@@ -19,34 +19,58 @@ const dom = new JSDOM(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'), {
 });
 const { window } = dom;
 
-/* --- Minimalni Leaflet stub: beleži šta app.js traži od mape --- */
-const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
-const chain = obj => Object.assign(obj, {
-  addTo() { return this; }, on() { return this; }, off() { return this; },
-  setIcon(i) { this.icon = i; created.icons.push(i); return this; },
-  bindTooltip() { created.tooltips++; return this; },
-  openPopup() { return this; }
-});
-const L = {
-  map: () => chain({
-    setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
-    addLayer() {}, removeLayer() {}, getZoom: () => 3, fitBounds() {}
-  }),
-  tileLayer: () => chain({}),
-  control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
-  divIcon: o => ({ html: o.html }),
-  marker: (latlng, o) => chain({ latlng, options: o, icon: o && o.icon }),
-  markerClusterGroup: () => chain({
-    clearLayers() { created.clusterLayers = []; },
-    addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
-    addLayer(m) { created.clusterLayers.push(m); }
-  }),
-  latLngBounds: (...a) => ({ a }),
-  latLng: (...a) => ({ a }),
-  Browser: {}, DomEvent: { stop() {}, disableClickPropagation() {} }
+/* --- Minimalni MapLibre stub: beleži izvore, slojeve i stilove koje
+   js/map-gl.js postavlja. Sam crtež se ne proverava (nema WebGL-a u jsdom-u);
+   markeri se čitaju iz GeoJSON izvora koji modul drži (HIDROTOP_MAP). --- */
+const gl = { sources: {}, layers: [], styles: [], built: 0 };
+class StubMap {
+  constructor(o) {
+    this.o = o; this.h = {}; this.st = { layers: [] }; gl.built++; gl.styles.push(o.style);
+    this.touchZoomRotate = { disableRotation() {} };
+  }
+  on(ev, fn) {
+    (this.h[ev] = this.h[ev] || []).push(fn);
+    if (ev === 'style.load') fn();
+    if (ev === 'data') fn({ sourceId: 'openmaptiles', tile: {} });   // vektorske pločice „stigle"
+    return this;
+  }
+  once() { return this; }
+  addControl() { return this; }
+  addSource(id, d) { gl.sources[id] = Object.assign({ setData(fc) { this.data = fc; } }, d); }
+  getSource(id) { return gl.sources[id]; }
+  addLayer(l) { gl.layers.push(l); this.st.layers.push(l); }
+  getLayer(id) { return gl.layers.find(l => l.id === id); }
+  removeLayer(id) { gl.layers = gl.layers.filter(l => l.id !== id); this.st.layers = gl.layers.slice(); }
+  setLayoutProperty(id, k, v) { const l = this.getLayer(id); if (l) { l.layout = l.layout || {}; l.layout[k] = v; } }
+  getStyle() { return this.st; }
+  isStyleLoaded() { return true; }
+  setStyle(st) {
+    gl.styles.push(st); gl.sources = {}; gl.layers = []; this.st = { layers: [] };
+    (this.h['style.load'] || []).forEach(f => f());
+    (this.h.data || []).forEach(f => f({ sourceId: 'openmaptiles', tile: {} }));
+  }
+  hasImage() { return false; } addImage() {} resize() {}
+  getCanvas() { return { style: {} }; }
+  getContainer() { return window.document.getElementById('map'); }
+  queryRenderedFeatures() { return []; }
+  getMaxZoom() { return 18; } easeTo() {}
+}
+class StubPopup {
+  setLngLat() { return this; } setHTML() { return this; } addTo() { return this; } remove() {}
+  getElement() { return window.document.createElement('div'); }
+}
+const created = {
+  get markers() { return window.HIDROTOP_MAP ? window.HIDROTOP_MAP.getPoints('places').features : []; },
+  get tooltips() {
+    const set = window.HIDROTOP_MAP.options.sets.find(x => x.id === 'places');
+    return this.markers.filter(f => String(set.tooltip(f.properties.id)).includes('t-name')).length;
+  }
 };
 
-window.L = L;
+window.maplibregl = {
+  Map: StubMap, Popup: StubPopup,
+  NavigationControl: class {}, AttributionControl: class {}, ScaleControl: class {}
+};
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
@@ -77,7 +101,7 @@ const postaviŠirinu = w => {
 const load = f => window.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
 const FILES = ['core.js', 'data-cat1-balkan.js', 'data-cat2-europa.js', 'data-cat3-azija.js',
                'data-cat4-zapad.js', 'data-veneti.js', 'data-anti.js', 'data-slaveni.js',
-               'data-arhaizmi.js', 'data-paleobalkan.js', 'data-varijante.js', 'data-ras.js', 'app.js',
+               'data-arhaizmi.js', 'data-paleobalkan.js', 'data-varijante.js', 'data-ras.js', 'map-gl.js', 'app.js',
                'translit.js'];
 try {
   for (const f of FILES) load(f);
@@ -131,7 +155,7 @@ const LINKS = Object.keys(META.links);
   // Nazivi formata i marki nisu srpske reči i ne preslovljavaju se.
   ok($('#exp-geojson').textContent === 'GeoJSON',
     `dugme za izvoz je preslovljeno: "${$('#exp-geojson').textContent}"`);
-  ok($('#basemap').textContent.includes('CartoDB') && $('#basemap').textContent.includes('Тамна'),
+  ok($('#basemap').textContent.includes('OpenFreeMap') && !$('#basemap').textContent.includes('ОпенФрее') && $('#basemap').textContent.includes('Тамна'),
     `izbor podloge nije tačno preslovljen: "${$('#basemap').textContent.replace(/\s+/g, ' ').trim()}"`);
 
   // Digraf mora da se raspozna od slučajnog susreta d+ž, l+j, n+j.
@@ -226,10 +250,10 @@ for (const f of FAMS) {
 /* --- 3. Boje markera: podrazumevano po porodici --- */
 const famColors = FAMS.map(f => META.families[f].color);
 const usesFamilyColors = created.markers.filter(m =>
-  famColors.some(c => m.icon.html.includes(c))).length;
+  famColors.some(c => m.properties.color === c)).length;
 ok(usesFamilyColors > N * 0.5,
   `samo ${usesFamilyColors}/${N} markera koristi boju porodice u podrazumevanom režimu`);
-ok(created.markers.some(m => m.icon.html.includes('hollow')),
+ok(created.markers.some(m => m.properties.hollow),
   'nijedan marker nije iscrtan kao šupalj (homonimija) u režimu po porodici');
 
 /* --- 4. Prekidač na "po vezi" prebojava markere --- */
@@ -237,27 +261,27 @@ $('#colormode').querySelector('button[data-mode="link"]').dispatchEvent(
   new window.MouseEvent('click', { bubbles: true }));
 const linkColors = LINKS.map(k => META.links[k].color);
 const usesLinkColors = created.markers.filter(m =>
-  linkColors.some(c => m.icon.html.includes(c))).length;
+  linkColors.some(c => m.properties.color === c)).length;
 ok(usesLinkColors === N, `posle prebacivanja ${usesLinkColors}/${N} markera koristi boju veze`);
 // Svih pet vrednosti mora se stvarno pojaviti na karti u režimu „po vezi".
 for (const k of LINKS) {
-  ok(created.markers.some(m => m.icon.html.includes(META.links[k].color)),
+  ok(created.markers.some(m => m.properties.color === META.links[k].color),
     `nijedan marker ne koristi boju veze "${k}" (${META.links[k].color})`);
   ok($('#legend-list').textContent.includes(META.links[k].label),
     `legenda ne prikazuje vrednost veze "${k}"`);
 }
-ok(!created.markers.some(m => m.icon.html.includes('hollow')),
+ok(!created.markers.some(m => m.properties.hollow),
   'šupljih markera ne sme biti u režimu po vezi');
 ok($('#legend-title').textContent.includes('veza'),
   `legenda nije promenjena: "${$('#legend-title').textContent}"`);
-ok(created.clusterLayers.length === N,
-  `klaster nije ponovo izgrađen posle promene boje (${created.clusterLayers.length}/${N})`);
+ok(created.markers.length === N,
+  `tačke nisu ponovo postavljene posle promene boje (${created.markers.length}/${N})`);
 
 $('#colormode').querySelector('button[data-mode="family"]').dispatchEvent(
   new window.MouseEvent('click', { bubbles: true }));
 ok($('#legend-title').textContent.includes('porodic'), 'legenda se ne vraća na režim po porodici');
 for (const f of FAMS) {
-  ok(created.markers.some(m => m.icon.html.includes(META.families[f].color)),
+  ok(created.markers.some(m => m.properties.color === META.families[f].color),
     `nijedan marker ne koristi boju porodice "${f}" (${META.families[f].color})`);
   ok($('#legend-list').textContent.includes(META.families[f].label),
     `legenda ne prikazuje porodicu "${f}"`);
@@ -420,7 +444,7 @@ ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne 
 /* --- 12. Sadržaj iscrtan POSLE prelaska na ćirilicu --- */
 /* Prethodne provere pisma gledale su zatečenu stranicu, koju je preslovio
    početni prolaz. Ovde se proverava drugi put — posmatrač koji hvata naknadno
-   dodate čvorove, jer se detaljni panel, tabele i Leafletovi oblačići iscrtavaju
+   dodate čvorove, jer se detaljni panel, tabele i oblačići karte iscrtavaju
    iznova na svaki klik. Posmatrač javlja u mikrozadatku, pa se mora sačekati. */
 (async () => {
   $('#pismo button[data-pismo="cyr"]').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
@@ -428,11 +452,11 @@ ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne 
   const p = window.HIDROTOP.places.find(x => x.local && x.modern);
   $(`#tablewrap tr[data-id="${p.id}"]`).dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 
-  // Leafletovo sopstveno sučelje je tuđi tekst pun imena marki; u jsdom-u je
-  // Leaflet zamenjen stubom, pa se pravilo proverava na ručnom čvoru.
-  const POTPIS = '\u00a9 OpenStreetMap contributors, \u00a9 CARTO';
+  // Sopstveno sučelje karte je tuđi tekst pun imena marki; u jsdom-u je
+  // MapLibre zamenjen stubom, pa se pravilo proverava na ručnom čvoru.
+  const POTPIS = 'OpenFreeMap \u00a9 OpenMapTiles Data from OpenStreetMap';
   const pod = window.document.createElement('div');
-  pod.className = 'leaflet-control-attribution';
+  pod.className = 'maplibregl-ctrl-attrib';
   pod.textContent = POTPIS;
   window.document.body.appendChild(pod);
 
@@ -454,6 +478,64 @@ ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne 
     'naslovi polja u naknadno iscrtanom panelu nisu preslovljeni');
   ok(pod.textContent === POTPIS, `potpis karte je preslovljen: "${pod.textContent}"`);
   pod.remove();
+
+  /* --- 13. Karta (MapLibre preko js/map-gl.js) --- */
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  ok(!/leaflet/i.test(html), 'index.html još učitava Leaflet');
+  ok(/rel="icon"/.test(html), 'index.html nema favicon (pregledač traži /favicon.ico i dobija 404)');
+  ok(FILES.indexOf('map-gl.js') >= 0 && FILES.indexOf('map-gl.js') < FILES.indexOf('app.js'),
+    'map-gl.js mora da se učita pre app.js');
+  ok(gl.built === 1, `karta je napravljena ${gl.built} puta, očekivano jednom`);
+  ok(gl.sources['set-places'] && gl.sources['set-places'].cluster === true, 'izvor tačaka nije klasterovan');
+  ok(gl.layers.some(l => l.id === 'hillshade'), 'nema sloja za senčenje reljefa');
+  ok(gl.sources['set-places'].data.features.length === created.markers.length,
+    'izvor na karti i stanje filtera nisu usklađeni');
+  ok(fs.existsSync(path.join(ROOT, 'styles', 'dark-historic.json')) &&
+    fs.existsSync(path.join(ROOT, 'styles', 'light-historic.json')), 'nedostaju stilovi karte u styles/');
+  {
+    const oblici = new Set(created.markers.map(m => m.properties.shape));
+    ok(['diamond', 'triangle', 'square', 'circle'].every(o => oblici.has(o)),
+      `tipovi objekata nemaju sve oblike: ${[...oblici].join(', ')}`);
+    const sel = $('#basemap');
+    sel.value = 'light-historic';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    ok(String(gl.styles[gl.styles.length - 1]).endsWith('styles/light-historic.json'),
+      `promena podloge ne menja stil: ${gl.styles[gl.styles.length - 1]}`);
+    ok(gl.sources['set-places'] && gl.layers.some(l => l.id === 'places-points'),
+      'posle promene podloge tačke nisu vraćene na kartu');
+    sel.value = 'topo';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    const topo = gl.styles[gl.styles.length - 1];
+    ok(topo && topo.sources && /opentopomap/.test(topo.sources.raster.tiles[0]) &&
+      /OpenStreetMap/.test(topo.sources.raster.attribution) && /OpenTopoMap/.test(topo.sources.raster.attribution),
+      'OpenTopoMap nema ispravnu atribuciju');
+    sel.value = 'dark-historic';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    const hs = $('#hillshade');
+    hs.checked = true; hs.dispatchEvent(new window.Event('change', { bubbles: true }));
+    ok(gl.layers.find(l => l.id === 'hillshade').layout.visibility === 'visible', 'reljef se ne uključuje');
+    hs.checked = false; hs.dispatchEvent(new window.Event('change', { bubbles: true }));
+    ok(/Тамна/.test(sel.options[0].textContent) && /OpenFreeMap/.test(sel.options[0].textContent),
+      `izbor podloge nije tačno preslovljen: "${sel.options[0].textContent}"`);
+  }
+
+  {
+    // Spora veza (Save-Data, 2g/3g): vektorska podrazumevana podloga kreće kao OSM raster.
+    Object.defineProperty(window.navigator, 'connection', { value: { effectiveType: '3g', saveData: false }, configurable: true });
+    const div = window.document.createElement('div');
+    window.document.body.appendChild(div);
+    const javljeno = [];
+    const spora = window.MapGL.create({ container: div, basemap: 'dark-historic', sets: [] });
+    spora.on('basemap', e => javljeno.push(e));
+    await spora.ensure();
+    ok(spora.basemap === 'osm' && spora.lightStart, `na sporoj vezi karta ne kreće kao raster: ${spora.basemap}`);
+    ok(javljeno.some(e => e.key === 'osm' && e.slow), 'izbor podloge nije obavešten o rasterskom početku');
+    const brza = window.MapGL.create({ container: div, basemap: 'dark-historic', sets: [], lightOnSlow: false });
+    await brza.ensure();
+    ok(brza.basemap === 'dark-historic', 'lightOnSlow: false ne isključuje rasterski početak');
+    delete window.navigator.connection;
+    div.remove();
+  }
 
   izveštaj();
 })();

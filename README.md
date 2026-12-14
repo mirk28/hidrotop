@@ -141,7 +141,7 @@ ili sa Pythonom:
 python -m http.server 4173
 ```
 
-Leaflet i pločice mape se učitavaju sa CDN-a, pa je za rad karte potrebna internet veza.
+MapLibre GL i pločice mape se učitavaju sa CDN-a, pa je za rad karte potrebna internet veza.
 Tabele i tekst metodologije rade i offline.
 
 ---
@@ -304,7 +304,7 @@ Cela provera — sintaksa, integritet baze i ponašanje aplikacije — pokreće 
 npm run check
 ```
 
-`tools/smoke-test.js` učitava `index.html` i sve skripte u jsdom, sa minimalnim Leaflet stubom, pa
+`tools/smoke-test.js` učitava `index.html` i sve skripte u jsdom, sa minimalnim MapLibre stubom, pa
 proverava da se markeri iscrtaju za svaki zapis, da svih sedam porodica i svih pet vrednosti polja `link`
 imaju zapise i da se iscrtaju u oba režima boje, da filteri (uključujući jezičku pripadnost) i pretraga
 sužavaju i kartu i tabelu na isti broj, da su porodice u tabeli poređane po `order` iz `core.js`, i da
@@ -328,6 +328,9 @@ Svaki unos pre naučne upotrebe treba proveriti u navedenoj primarnoj literaturi
 
 ## Podaci mapa
 
-Pločice: [OpenStreetMap](https://www.openstreetmap.org/copyright), [CARTO](https://carto.com/attributions),
-[OpenTopoMap](https://opentopomap.org) (CC-BY-SA). Biblioteke: [Leaflet](https://leafletjs.com) 1.9.4 i
-[Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) 1.5.3.
+Vektorske pločice: [OpenFreeMap](https://openfreemap.org) © [OpenMapTiles](https://www.openmaptiles.org/),
+podaci © [OpenStreetMap](https://www.openstreetmap.org/copyright) saradnici. Reljef: [Natural Earth](https://www.naturalearthdata.com/)
+i [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (AWS Open Data). Rasterske podloge:
+[OpenTopoMap](https://opentopomap.org) (CC-BY-SA) i [OpenStreetMap](https://www.openstreetmap.org/copyright).
+Biblioteka: [MapLibre GL JS](https://maplibre.org) 5.x. Stilovi karte i zajednički modul opisani su u
+[CHANGES.md](CHANGES.md).
