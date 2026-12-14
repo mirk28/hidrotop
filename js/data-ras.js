@@ -503,6 +503,48 @@ window.HIDROTOP.places.push(
   etym: 'LAŽNI PRIJATELJ. Glavni grad iranske pokrajine Gilan; ime je persijsko i sa arapskim raʾs, kao ni sa raškim kompleksom, nema veze. Uvršten je zato što se u spiskovima „ras- imena" javlja kao karika između Balkana i Indije, uz Rasu iz Rigvede (v. g020) — pri čemu su to dva različita jezika, dva različita korena i razlika od dve i po hiljade godina. Iran je uz to zemlja u kojoj ova baza već ima čitav niz lažnih prijatelja porodice SRB — Sarbaz, Sarbiše, Sardašt (v. a016–a020) — svi od persijskog sar „glava, čelo". To je isto značenje kao semitsko raʾs, u drugom jeziku i sa drugim glasovima: dva nezavisna korena za „glavu" koji svaki za sebe grade stotine imena mesta.',
   link: 'unrelated', conf: 'visoka',
   src: ['Dehkhoda, Loghatnameh, s.v. رشت', 'Encyclopaedia Iranica, s.v. Rašt', 'Minorsky, Ḥudūd al-ʿālam']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'g051', name: 'Ráctöttös', local: 'Ráctöttös / Hercegtöttös; nem. Tiedisch, hrv. Titoš', modern: 'Töttös',
+  type: 'toponim', family: 'ras', root: 'rac', cat: 1, country: 'Mađarska', region: 'županija Baranja, kraj Mohača',
+  lat: 45.9148, lon: 18.5429, attested: '1289. (Tuteus), 1302. (Thutheus), 1328. (Theuteus); determinativ Rác- iz novog veka, uklonjen 1933.', period: 'Srednji vek',
+  etym: 'Obrazac BRISANJA determinativa Rác-, dopuna unosima g008–g010. Osnova Töttös je srednjovekovna (1289. Tuteus) i sa Srbima nema veze; determinativ Rác- „srpski” dodat je tek pošto su u osmansko i poosmansko doba selo naselili Srbi, radi razlikovanja od drugih mesta istog imena. Između dva rata mađarska uprava takve odredbe sistematski uklanja: Ráctöttös postaje Hercegtöttös (1933–1950), pa samo Töttös, a u istoj županiji Rácpetre → Újpetre (1933), Ráckozár → Egyházaskozár (1934), Rácmecske → Erdősmecske (1934), Rácgörcsöny → Cselegörcsöny (1932). Posledica za metod: današnja karta Mađarske sadrži znatno manje Rác- imena nego karta iz 1900, pa se ovaj sloj mora tražiti u istorijskim imenicima mesta. Link direct važi samo za determinativ.',
+  link: 'direct', conf: 'visoka',
+  src: ['Kiss Lajos, Földrajzi nevek etimológiai szótára', 'Györffy, Az Árpád-kori Magyarország történeti földrajza I (Baranya)', 'Magyarország helységnévtára (istorijska izdanja)']
+},
+{
+  id: 'g052', name: 'Curia Raetorum / Raetia Curiensis', local: 'Curia (Raetorum); Churrätien / Churwalchen', modern: 'Chur (Kur)',
+  type: 'toponim', family: 'ras', root: 'ret', cat: 4, country: 'Švajcarska', region: 'kanton Graubinden, gornja dolina Rajne',
+  lat: 46.8500, lon: 9.5333, attested: 'III vek (Curia u Itinerarium Antonini i na Tabula Peutingeriana); Raetia Curiensis u ranom srednjem veku', period: 'Kasna antika',
+  etym: 'Dopuna unosu g029: mesto na kome je ime Raetia najduže ostalo u živoj upravnoj upotrebi. Posle Dioklecijanove podele Curia postaje središte provincije Raetia prima, a u ranom srednjem veku biskupija i grofovija nose ime Raetia Curiensis (nem. Churrätien); iz istog jezgra potiče i moderni naziv retoromanskog jezika. Sam toponim Curia nije retski po korenu — obično se tumači kao keltski ili latinski — pa unos beleži horonimski, ne etimološki kontinuitet. Poučno je i šta se tu zapravo održalo: ne retski jezik (zamenjen latinskim, iz koga je nastao retoromanski), nego samo ime. Sa raškim kompleksom nema dodira; link unrelated.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Historisches Lexikon der Schweiz, s.v. Chur; s.v. Churrätien', 'Rix, Rätisch und Etruskisch (1998)', 'Schumacher, Die rätischen Inschriften (²2004)']
+},
+{
+  id: 'g053', name: 'Rusaddir (Melilja)', local: 'pun. RŠʾDR; Ῥυσσάδειρον; Rhysaddir / Rusadder', modern: 'Melilla',
+  type: 'toponim', family: 'ras', root: 'ras', cat: 4, country: 'Španija', region: 'Melilja, rt Tres Forcas (severna Afrika)',
+  lat: 35.2940, lon: -2.9330, attested: 'I vek n.e. (Plinije, Naturalis historia V.18: Rhysaddir oppidum et portus); punski novac sa legendom RŠʾDR (II–I vek p.n.e.)', period: 'Antika',
+  etym: 'NAJSTARIJI SLOJ SEMITSKOG raʾs U BAZI — punski, hiljadu godina pre arapskih Ras-imena (g041–g044). Punsko rš ʾdr znači „moćni / visoki rt”, po rtu Tres Forcas; rš je feničko-punski oblik iste zapadnosemitske reči „glava, rt” koja u arapskom glasi raʾs, a u hebrejskom rōš. Isti prvi član imaju i druga punska primorska imena severne Afrike (Rusicade, Rusguniae, Rusazus), pa niz Rus- na afričkoj obali nije ni „ruski” ni „raški”, nego prosto „rt”. Unos je uvršten zato što latinska i grčka grafija sa -u-/-y- čini ovaj sloj nevidljivim onome ko traži samo „ras-”, a istovremeno proizvodi lažne pogotke za Rus-. Link unrelated.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Plinius, Naturalis historia V.18', 'Lipiński, Itineraria Phoenicia (Orientalia Lovaniensia Analecta 127, 2004)', 'Krahmalkov, Phoenician-Punic Dictionary (2000), s.v. rʾš']
+},
+{
+  id: 'g054', name: 'Rēš-ʿAynā / Resaina (Ras al-Ajn)', local: 'akad. Rēš-ina; sir. ܪܝܫ ܥܝܢܐ; Ῥέσαινα; رأس العين', modern: 'Ras al-Ajn (kurd. Serê Kaniyê)',
+  type: 'toponim', family: 'ras', root: 'ras', cat: 3, country: 'Sirija', region: 'gubernija Al-Hasaka, izvorište Habura',
+  lat: 36.8503, lon: 40.0706, attested: 'oko 900. p.n.e. (Rēš-ina u asirskim analima Adad-nirarija II, 911–891); II vek n.e. kod Ptolemeja; rimska Resaina', period: 'Antika',
+  etym: 'Semitsko raʾs / rēš u značenju „glava izvora”, a ne „rt” — i sa neprekinutom potvrdom od skoro tri hiljade godina. Asirsko Rēš-ina, sirijsko Rēš ʿAynā i arapsko Raʾs al-ʿAyn znače isto: „vrelo, glava izvora”, po snažnim kraškim izvorima Habura; kurdsko Serê Kaniyê je doslovan prevod. Rimska kolonija Resaina (pod Septimijem Severom) i vizantijski Teodosiopolj samo su prekrili domaće ime, koje se vratilo. Za bazu je unos koristan na dva načina: pokazuje da semitski niz ras-/reš- nije vezan za more, i daje primer stvarnog kontinuiteta toponima kroz pet jezika — merilo prema kome se vidi koliko je tvrdnja o vezi Rasna—Ras—Raška bez ikakve potvrde. Link unrelated.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Bonatz (ur.), The Archaeology of Political Spaces: The Upper Mesopotamian Piedmont in the Second Millennium BCE (2014)', 'Encyclopaedia of Islam², s.v. Raʾs al-ʿAyn', 'Ptolemej, Geographia V (Mesopotamija)']
+},
+{
+  id: 'g055', name: 'Ros (Рось, Ръсь)', local: 'Рось; stariji oblik Ръсь, Рси', modern: '',
+  type: 'hidronim', family: 'ras', root: 'rosa', cat: 2, country: 'Ukrajina', region: 'desna pritoka Dnjepra, Kijevska i Čerkaska oblast (Porosje)',
+  lat: 49.6364, lon: 31.6361, attested: '1031–1032. (Povest minulih leta, pod 6539–6540: Jaroslav naseljava zarobljenike i podiže gradove „po Rsi”)', period: 'Srednji vek',
+  etym: 'Dvostruki kontrolni primer. Prvo, prema raškom kompleksu: sličnost Ros / Ras je prividna, jer je najstariji oblik reke Ръсь (gen. Рси), sa poluglasom, a ne sa o ili a. Drugo, prema popularnoj tezi da je od ove reke nastalo ime Rus (Ribakov): ona pada na istom mestu, jer se redukovano ъ u Ръсь ne može svesti na dugo ū u Русь, a letopis žitelje Porosja zove Poršani, ne Rusi. Poreklo samog hidronima ostaje nejasno; Trubačov ga ne rešava, a veza sa ie. *ros- „rosa, vlaga” (g015) je moguća, ali upravo zbog poluglasa nije dokazana. Zato je unos u ovoj porodici zaveden pod korenom rosa- uz ogradu, sa linkom unrelated prema Raškoj.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Povest vremennyh let, s.a. 6539–6540 (1031–1032)', 'Trubačev, Nazvanija rek Pravoberežnoj Ukrainy (1968)', 'Fasmer, Etimologičeskij slovar russkogo jazyka, s.v. Рось']
 }
 
 );

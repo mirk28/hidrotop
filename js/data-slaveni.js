@@ -604,6 +604,112 @@ window.HIDROTOP.places.push(
   etym: 'ZAKLJUČAK PORODICE. Sabrano, slika je sledeća: ime <em>Slověne</em> dalo je vrlo malo toponima, a vrlo mnogo <em>horonima</em> (Sklavinije, Sclavonia, Slovensko, Slovenija) i jedan opšteevropski <em>apelativ</em> (slave, esclave, schiavo, Sklave). Toponimski sloj koji izgleda kao njegov — hiljade imena na slav- od Labe do Volge — u ogromnoj većini potiče iz ličnih imena na <em>*slava</em>. Time se porodica SLAV ponaša suprotno od porodice SRB, koja je izrazito oikonimska (imena naselja), i slično porodici VEN, koja je horonimska i hidronimska. Ta razlika u <em>vrsti</em> imena, a ne u broju, najpouzdaniji je pokazatelj kakav je bio društveni život svakog od ovih imena.',
   link: 'unrelated', conf: 'visoka',
   src: ['Skok, Etimologijski rječnik III, s.v. Sloven', 'Rymut, Nazwy miejscowe Polski', 'Miklosich, Die Bildung der slavischen Personen- und Ortsnamen', 'Šmilauer, Úvod do toponomastiky']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 's065', name: 'Słowińcy (Slovinci) — Kluki', local: 'Słowińcy / Slowinzen; „Slawięsky ięzik” (1586)', modern: 'Kluki, Słowiński Park Narodowy',
+  type: 'etnonim', family: 'slav', root: 'slov', cat: 2, country: 'Poljska', region: 'Pomorje, jezera Łebsko i Gardno (opština Smołdzino)',
+  lat: 54.6822, lon: 17.3358, attested: '1586. („w Slawięsky ięzik” u naslovu Krofejeve pesmarice); kao ime grupe u nauci od kraja XVIII i u XIX veku (Anton 1783, Hilferding 1862)', period: 'Novi vek',
+  etym: 'PETO OSTRVO NEDIFERENCIRANOG IMENA. Evangelički Kašubi oko jezera Łebsko i Gardno svoj su govor zvali „slovinskim”: Šimon Krofej 1586. u Gdanjsku štampa Luterove pesme „z niemieckiego w Slawięsky ięzik wilozone”. Reč je o istom pojavi kao kod Slovenaca, Slovaka, Slavonaca i ilmenskih Slovena (v. s018): na rubu slovenskog sveta, u dodiru sa Nemcima, opšte ime *slověn- ostaje jedino samoime. Treba, međutim, biti oprezan: ime grupe „Slowinzen / Słowińcy” u današnjem smislu uveli su tek nemački pastori i istraživači krajem XVIII veka, a Hilferding ga je pogrešno smatrao starim samoimenom jednog posebnog plemena; u XVI veku „slovinski” je značilo prosto „slovenski, naš”, i odnosilo se i na okolinu Bitova. Link je direct jer pridev nesporno nastavlja etnonim; govor je izumro sredinom XX veka, a Kluki su poslednje selo u kome je zabeležen.',
+  link: 'direct', conf: 'visoka',
+  src: ['Krofey, Duchowne piesnie D. Marciná Lutherá… (Gdańsk 1586), naslovni list', 'Lorentz, Slovinzische Grammatik (1903)', 'Hilferding, Ostatki slavjan na južnom beregu Baltijskogo morja (1862)']
+},
+{
+  id: 's066', name: 'Sclavania — Adam Bremenski', local: 'Sclavania, amplissima Germaniae provintia', modern: 'polapsko-pomorski slovenski prostor; tačka na Starigardu (Oldenburg in Holstein)',
+  type: 'horonim', family: 'slav', root: 'sclav', cat: 2, country: 'Nemačka / Poljska', region: 'od Vagrije (Holštajn) do Odre i dalje',
+  lat: 54.3000, lon: 10.8830, attested: 'oko 1075–1076. (Adam Bremenski, Gesta Hammaburgensis ecclesiae pontificum II.21)', period: 'Srednji vek',
+  etym: 'Adam Bremenski u II knjizi daje prvi sistematski zapadni opis slovenske zemlje kao celine: Sclavania je „najprostranija pokrajina Germanije”, navodno deset puta veća od Saksonije ako joj se pribroje Česi i Poljaci s one strane Odre, i nastanjuju je Vinuli. Horonim je tvoren od etnonima Sclavi latinskim sufiksom -ania, po uzoru na Germania, i naporedan je vizantijskom Σκλαβηνία (s007) i otonskom Sclavinia (s011); isti naziv preuzima u XII veku Helmold u Hronici Slovena. Za bazu je važan zato što pokazuje da je za hamburšku crkvu Sclavania bila geografski, a ne politički pojam — „pokrajina Germanije” u Adamovom smislu znači prostor misije, ne državu. Tačka je postavljena na Starigard/Aldinburg, najzapadniji slovenski grad koji Adam opisuje; lokacija je uslovna jer se ime odnosi na ceo prostor.',
+  link: 'direct', conf: 'srednja',
+  src: ['Adam Bremensis, Gesta Hammaburgensis ecclesiae pontificum II.21 (ed. Schmeidler, MGH SS rer. Germ. 2, 1917, s. 75–76)', 'Helmold, Chronica Slavorum I.1–2 (MGH SS rer. Germ. 32)', 'Tschan (prev.), History of the Archbishops of Hamburg-Bremen (1959; 2002)']
+},
+{
+  id: 's067', name: 'Slovenský Grob', local: 'Slovenský Grob / Tótgurab / Slowakisch-Eisgrub', modern: '',
+  type: 'toponim', family: 'slav', root: 'sloven', cat: 2, country: 'Slovačka', region: 'Bratislavski kraj, okrug Pezinok',
+  lat: 48.2558, lon: 17.2747, attested: '1214. (Gruob, prvi pomen prema zvaničnom portalu opštine; drugi priručnici daju tek 1550.); razlikovni pridev Slovenský / mađ. Tót- iz novog veka (1568. Tott Ayzgrwab)', period: 'Srednji vek',
+  etym: 'Uzoran primer razlikovnog prideva u kome se etnonim čuva u toponimu. Osnova Grob je starija (pomen 1214), a pridev Slovenský dodat je da bi se selo razlikovalo od susednog Chorvátsky Grob, koje su u XVI veku naselili hrvatski kolonisti. Tri jezika daju tri različita odraza istog pojma: slovačko Slovenský, mađarsko Tót- (Tótgurab; v. s050) i nemačko Slowakisch-, uz starije Böhmisch- i Slawisch-. Važno je da pridev slovenský ovde znači „slovački”, tj. nastavlja nediferencirano *slověn- kao samoime (s015), a ne opšteslovensko ime — pa par Slovenský : Chorvátsky pokazuje da se dve slovenske grupe međusobno razlikuju tako što jedna zadržava staro zajedničko ime, a druga nosi posebno. Link je direct.',
+  link: 'direct', conf: 'visoka',
+  src: ['Vlastivedný slovník obcí na Slovensku (1977–1978)', 'Majtán, Názvy obcí Slovenskej republiky (1998)']
+},
+{
+  id: 's068', name: 'Sklavochori (Amikle)', local: 'Σκλαβοχώρι(ον)', modern: 'Amykles (Αμύκλες), kod Sparte',
+  type: 'toponim', family: 'slav', root: 'sklav', cat: 1, country: 'Grčka', region: 'Peloponez, Lakonija, dolina Evrote',
+  lat: 37.0292, lon: 22.4483, attested: '1835. (Σκλαβοχώρι kao naselje i sedište opštine — najraniji provereni pomen; stariji popisi nisu provereni); preimenovano u Αμύκλες 1940.', period: 'Novi vek',
+  etym: 'Tip „slovensko selo”: grčka složenica Σκλάβος + χωρίον, najprozirniji toponimski trag vizantijskog egzonima na Peloponezu. Selo leži u dolini Evrote, podno Tajgeta na kome DAI beleži Milinge i Jezerite (s009), pa je etnonimsko tumačenje ovde geografski ubedljivo. Ipak link ostaje probable, a ne direct, iz istog razloga kao kod italijanskih Schiavi (s031): u srednjem i novom grčkom σκλάβος znači i „rob”, a Σκλάβος je i prezime, tako da se samo iz oblika ne može razlučiti da li je selo „slovensko” ili „Sklavovo”. Ime je 1940. zamenjeno antičkim Amikle, po svetilištu Apolona Amiklejskog dva kilometra dalje — tipičan slučaj administrativnog brisanja slovenskog sloja u grčkoj toponimiji, zbog kojeg se taj sloj danas mora tražiti u starim popisima, a ne na karti.',
+  link: 'probable', conf: 'visoka',
+  src: ['Vasmer, Die Slaven in Griechenland (Berlin 1941), odeljak Lakonien', 'Malingoudis, Studien zu den slavischen Ortsnamen Griechenlands I (1981)', 'Konstantin VII, De administrando imperio, gl. 50 (Milinzi i Jezerci)']
+},
+{
+  id: 's069', name: 'Ḥārat aṣ-Ṣaqāliba (Palermo)', local: 'حارة الصقالبة', modern: 'Palermo — mandamento Monte di Pietà (Seralcadio / Il Capo)',
+  type: 'toponim', family: 'slav', root: 'saqlab', cat: 4, country: 'Italija', region: 'Sicilija, Palermo (kalbidski Balarm)',
+  lat: 38.1190, lon: 13.3580, attested: '972/973. (Ibn Ḥawqal, Ṣūrat al-arḍ — opis Palerma)', period: 'Rani srednji vek',
+  etym: 'JEDINI PRAVI SAQLAB-TOPONIM NA SICILIJI — i prava suprotnost unosu s041. Ibn Havkal, koji je Palermo posetio 972/973, opisuje pet gradskih četvrti i među njima „četvrt Slovena” (Ḥārat aṣ-Ṣaqāliba), najmnogoljudniju i najugledniju, u kojoj je i luka; od starog grada (al-Qaṣr) dele je samo izvori. Ime svedoči o naseobini ṣaqāliba — robova, vojnika i oslobođenika slovenskog porekla dovedenih jadranskim i sredozemnim putevima — a ne o slovenskoj kolonizaciji u etničkom smislu. Naziv je posle normanskog osvajanja nestao; četvrt se poklapa s kasnijim Seralcadijem (od arap. šāriʿ al-qāḍī). Poučno za bazu: ime ostrva Siqilliya samo liči na Ṣaqāliba i ne znači ništa (unrelated), dok se pravi trag krije u mikrotoponimu koji na današnjoj karti više ne postoji. Link direct.',
+  link: 'direct', conf: 'srednja',
+  src: ['Ibn Ḥawqal, Kitāb Ṣūrat al-arḍ (ed. Kramers, BGA II², 1938–1939)', 'Amari, Biblioteca arabo-sicula (Lipsia 1857)', 'Lewicki, Osadnictwo słowiańskie i niewolnicy słowiańscy w krajach muzułmańskich, Przegląd Historyczny 43 (1952)']
+},
+{
+  id: 's070', name: 'Ḥiṣn aṣ-Ṣaqāliba (Loulon)', local: 'حصن الصقالبة / Λοῦλον / Luʾluʾa', modern: 'ruševine kod sela Hasangazi (Ulukışla, Niğde)',
+  type: 'toponim', family: 'slav', root: 'saqlab', cat: 3, country: 'Turska', region: 'Kapadokija, severni izlaz iz Kilikijskih vrata',
+  lat: 37.5831, lon: 34.6989, attested: '806. (aṭ-Ṭabarī, pod 190. h.: Šarāḥīl ibn Maʿn osvaja Ḥiṣn aṣ-Ṣaqāliba)', period: 'Rani srednji vek',
+  etym: '„Tvrđava Slovena” na vizantijsko-arabljanskoj granici. Tabari beleži da je u Harunovom pohodu 806. Šarahil ibn Man zauzeo Ḥiṣn aṣ-Ṣaqāliba; moderna istraživanja (od Remzija 1890) poistovećuju je s tvrđavom Lulon / Luʾluʾa, koja je čuvala severni izlaz iz Kilikijskih vrata. Ime se objašnjava slovenskom posadom — bilo vizantijskom, bilo prebeglicama koje su kalifi naselili u pograničju, što se nadovezuje na vesti o prelasku Slovena Arabljanima 665. i 692. (v. s010, a007). Za bazu je to dragocen maloazijski pandan Gordoservonu: i ovde je ime dato spolja i po posadi, ne po starosedeocima. Link je direct (naziv je proziran), ali ubikacija počiva na modernom poistovećenju, pa je conf srednja.',
+  link: 'direct', conf: 'srednja',
+  src: ['aṭ-Ṭabarī, Taʾrīḫ (prev. Bosworth, The History of al-Ṭabarī XXX, 1989, s. 262)', 'Ramsay, The Historical Geography of Asia Minor (1890), s. 351, 353–354', 'Hild, Das byzantinische Strassensystem in Kappadokien (1977)']
+},
+{
+  id: 's071', name: 'Nahr aṣ-Ṣaqāliba („reka Slovena”)', local: 'نهر الصقالبة', modern: 'Don (po većini tumača) ili Volga — neubicirano',
+  type: 'hidronim', family: 'slav', root: 'saqlab', cat: 2, country: 'Rusija', region: 'donji Don — volgodonska prevlaka (uslovna tačka)',
+  lat: 48.7000, lon: 43.5000, attested: 'oko 885. (Ibn Ḫurdāḏbih, Kitāb al-masālik wa-l-mamālik — put ruskih trgovaca)', period: 'Rani srednji vek',
+  etym: 'Jedini hidronim sa korenom saqlab-. Ibn Hordadbeh, opisujući put ruskih trgovaca ka Hazariji i Kaspijskom moru, pominje reku čije je ime u rukopisima iskvareno (Tnys / Tin, obično čitano kao Tanais) i dodaje joj odredbu „reka Ṣaqāliba”. Naziv je opisni egzonim — „reka koja teče iz zemlje Slovena” — a ne slovensko ime reke, pa je link direct samo u smislu da sadrži etnonim. Identifikacija je sporna: Don, Severski Donjec i Volga imaju svoje zastupnike, a stvar dodatno komplikuje to što kod arapskih pisaca Ṣaqāliba ume da znači i Volške Bugare (v. s034). Zato je conf niska i tačka uslovna; unos stoji kao upozorenje da se saqlab-imena ne mogu mehanički kartirati na slovensko tlo.',
+  link: 'direct', conf: 'niska',
+  src: ['Ibn Ḫurdāḏbih, Kitāb al-masālik wa-l-mamālik (ed. de Goeje, BGA VI, 1889)', 'Encyclopaedia of Islam², s.v. Rūs', 'Lewicki, Źródła arabskie do dziejów Słowiańszczyzny I (1956)']
+},
+{
+  id: 's072', name: 'Qaryat aṣ-Ṣaqāliba (Nakur)', local: 'قرية الصقالبة', modern: 'kod ruševina Nakura (Nekor), blizu Bni Bouayach',
+  type: 'toponim', family: 'slav', root: 'saqlab', cat: 4, country: 'Maroko', region: 'Rif, dolina reke Nekor, zaleđe Al Hoceime',
+  lat: 35.0898, lon: -3.8075, attested: 'oko 1068. (al-Bakrī, Kitāb al-masālik wa-l-mamālik) — o događajima s kraja IX veka, pod emirom Saʿīdom ibn Ṣāliḥom', period: 'Rani srednji vek',
+  etym: 'NAJZAPADNIJI SAQLAB-TOPONIM U AFRICI. Al-Bakri pripoveda da su u emiratu Nakur robovi-ṣaqāliba vladarske porodice zatražili oslobođenje; kad ih je emir Said odbio, pobunili su se uz njegovog brata i strica, bili isterani iz grada i sedam dana se držali u „selu Slovena” (Qaryat aṣ-Ṣaqāliba) iznad Nakura. Selo je dakle postojalo kao stalna naseobina tih ljudi, ne kao jednokratni tabor. Link je probable, a ne direct: krajem IX veka na Magrebu ṣaqlabī već klizi od etničkog ka staleškom značenju „evropski rob” (isti pomak kao u Kordobi, s035), pa se slovensko poreklo baš ovih ljudi ne može dokazati. Položaj samog sela nije utvrđen — tačka je na ruševinama Nakura, delom potopljenim akumulacijom — otuda conf niska.',
+  link: 'probable', conf: 'niska',
+  src: ['al-Bakrī, Description de l\'Afrique septentrionale (prev. de Slane, 1859; ²1911–1913)', 'Rozmus, A More Precise Dating of the aṣ-Ṣaqāliba Rebellion in the Medieval Maghrib, Folia Orientalia 32 (1996)', 'Encyclopaedia of Islam², s.v. Nakūr (Pellat)']
+},
+{
+  id: 's073', name: 'San Vito degli Schiavoni', local: 'San Vito degli Schiavi / degli Schiavoni', modern: 'San Vito dei Normanni',
+  type: 'toponim', family: 'slav', root: 'schiav', cat: 4, country: 'Italija', region: 'Apulija, provincija Brindizi (Terra d\'Otranto)',
+  lat: 40.6581, lon: 17.7078, attested: 'srednji vek (predanje o slovenskoj naseobini X veka; prvi pomen nije utvrđen); ime ukinuto kraljevskim ukazom 13. XII 1863.', period: 'Srednji vek',
+  etym: 'Primer administrativnog brisanja etnonima. Grad se do ujedinjenja Italije zvao San Vito degli Schiavi ili degli Schiavoni, po predanju da ga je krajem X veka osnovala slovenska zajednica prebegla preko Jadrana. Opštinsko veće je 1862. zatražilo, a kraljevski ukaz 1863. odobrio novo ime „dei Normanni”, u čast Boemunda od Otvila — „robovi/Sloveni” su zamenjeni uglednijim osnivačima. Link je probable: slovensko poreklo je predanje bez ranog dokumenta, a kolebanje Schiavi ~ Schiavoni pokazuje istu dvosmislenost kao kod Schiavi di Abruzzo (s031). Kult svetog Vida, čest u slovenskim zemljama, ponekad se navodi kao potpora, ali sam ništa ne dokazuje, jer je San Vito i opšteitalijanski patrocinij.',
+  link: 'probable', conf: 'visoka',
+  src: ['Regio decreto 13. XII 1863, n. 1616 (promena imena opštine)', 'Dizionario di toponomastica UTET (1990), s.v. San Vito dei Normanni']
+},
+{
+  id: 's074', name: 'Ginestra degli Schiavoni', local: '', modern: '',
+  type: 'toponim', family: 'slav', root: 'schiav', cat: 4, country: 'Italija', region: 'Kampanija, provincija Benevento (dolina Miskana)',
+  lat: 41.2794, lon: 15.0422, attested: 'oko 1100. (Ginestra, normansko doba); odredba „degli Schiavoni” verovatno posle sredine XV veka', period: 'Srednji vek',
+  etym: 'Živ toponim sa etnonimom u zvaničnom imenu opštine. Osnova Ginestra („žutilovka”) posvedočena je u normansko doba, a odredba „degli Schiavoni” vezuje se za doseljenike iz Dalmacije — mletačke Schiavonije (s022) — koji su selo naselili pošto je sredinom XV veka bilo privremeno pusto. To je isti talas prekojadranskih seoba koji je dao moliške Hrvate (s030), samo ovde bez sačuvanog jezika. Link je probable: oblik Schiavoni, za razliku od Schiavi, gotovo uvek znači „Sloveni”, a ne „robovi”, ali neposredan dokument o naseljavanju nije naveden.',
+  link: 'probable', conf: 'visoka',
+  src: ['Dizionario di toponomastica UTET (1990), s.v. Ginestra degli Schiavoni']
+},
+{
+  id: 's075', name: 'Jadres en Esclavonie — Vilarduen', local: 'Jadres en Esclavonie', modern: 'Zadar',
+  type: 'toponim', family: 'slav', root: 'esclav', cat: 1, country: 'Hrvatska', region: 'Dalmacija',
+  lat: 44.1194, lon: 15.2314, attested: 'o događaju iz 1202; tekst nastao oko 1207–1213. (Geoffroi de Villehardouin, La Conquête de Constantinople)', period: 'Srednji vek',
+  etym: 'Najstariji starofrancuski pomen horonima u ovoj bazi i prvi unos sa korenom esclav- koji nije lažni prijatelj (up. s049). Vilarduen prenosi duždeve reči krstašima u Veneciji 1202: ugarski kralj oteo je Mlečanima „Zadar u Esklavoniji”, jedan od najtvrđih gradova na svetu. Protetičko e- pred sk- je redovna starofrancuska pojava (kao u esclave, v. s044), pa je Esclavonie isto što i latinska Sclavonia i mletačka Schiavonia (s022). Za bazu je bitno da je za krstaše iz Šampanje cela istočna obala Jadrana jedna „slovenska zemlja”, bez razlikovanja Hrvatske, Dalmacije i Srbije — što je spoljašnji, zapadni pogled koji objašnjava i kasniju širinu pojma Schiavoni. Link direct.',
+  link: 'direct', conf: 'visoka',
+  src: ['Villehardouin, La Conquête de Constantinople (ed. Faral, Les Belles Lettres, 1938–1939)', 'Villehardouin, Memoirs or Chronicle of the Fourth Crusade (prev. Marzials, 1908)', 'Skok, Etimologijski rječnik III, s.v. Sloven']
+},
+{
+  id: 's076', name: 'Jaroslavlj', local: 'Ярославль', modern: '',
+  type: 'toponim', family: 'slav', root: 'slav', cat: 2, country: 'Rusija', region: 'Jaroslavska oblast, ušće Kotorosli u Volgu',
+  lat: 57.6264, lon: 39.8933, attested: '1071. (Povest minulih leta, pod 6579 — ustanak vračeva); tradicionalna godina osnivanja 1010.', period: 'Srednji vek',
+  etym: 'LAŽNI PRIJATELJ — antroponimski sloj. Ime je posesivni pridev na *-jь od ličnog imena Jaroslav (Jaroslav Mudri): Jaroslavl\' (gorod) = „Jaroslavljev grad”, sa redovnim epentetskim l posle usnenog. U složenom imenu Jaro-slav drugi deo je *slava, a ne etnonim *Slověne, pa grad sa imenom Slovena nema ništa — isti obrazac kao Vratislav → Wrocław (s055), Bratislava (s056) i Perejaslav (s061). Uvršteno kao najveći istočnoslovenski grad tog tipa i zato što se na pretrazi po nizu „slav” redovno pojavljuje među pogocima. Link unrelated.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Povest vremennyh let, s.a. 6579 (1071)', 'Fasmer, Etimologičeskij slovar russkogo jazyka, s.v. Ярославль', 'Nikonov, Kratkij toponimičeskij slovar (1966)']
+},
+{
+  id: 's077', name: 'Jekaterinoslav', local: 'Екатеринослав / Катеринослав', modern: 'Dnjipro (Дніпро)',
+  type: 'toponim', family: 'slav', root: 'slav', cat: 2, country: 'Ukrajina', region: 'Dnjepropetrovska oblast, srednji Dnjepar',
+  lat: 48.4675, lon: 35.0400, attested: '1776. (prvo osnivanje); 1784. ukaz Katarine II o premeštanju na desnu obalu Dnjepra', period: 'Novi vek',
+  etym: 'LAŽNI PRIJATELJ — učena tvorba XVIII veka. Jekaterinoslav znači „slava Katarinina”: ime je skovano u Potemkinovoj Novorusiji po uzoru na starija složena imena na -slav, ali je drugi deo ovde apelativ *slava, a prvi carsko ime. Sa etnonimom Sloveni nema veze, iako nastaje u istoj deceniji i u istom kolonizacionom programu kao Slavjansk (s051) i Slavjanoserbija (c043), gde je etnonim stvaran — što ga čini korisnim kontrolnim parom: tri susedna imena na slav-, od kojih su dva etnonimska, a treće dvorska pohvala. Grad se 1797–1802. zvao Novorosijsk, od 1926. Dnjepropetrovsk, od 2016. Dnjipro. Link unrelated.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Pospelov, Geografičeskie nazvanija mira: toponimičeskij slovar (1998)', 'Nikonov, Kratkij toponimičeskij slovar (1966)']
 }
 
 );
