@@ -491,6 +491,96 @@ window.HIDROTOP.places.push(
   etym: 'Preko 100 slovenskih gradišta u Lužici (Radibor, Göda/Hodźij, Zahsdorf) nemački se nazivaju „Slawenburg" ili „Sorbenwall". Reč je o arheološkoj, ne o zabeleženoj toponimiji, ali je najneposredniji materijalni trag srpskog imena u Nemačkoj.',
   link: 'direct', conf: 'srednja',
   src: ['Herrmann, Die Slawen in Deutschland (1985)', 'Billig, Die Burgwardorganisation im obersächsisch-meißnischen Raum']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'c061', name: 'Surbi (Bavarski geograf)', local: 'regio, que vocatur Surbi', modern: 'međurečje Saale i Labe (uslovna tačka: Lajpcig)',
+  type: 'horonim', root: 'surb', cat: 2, country: 'Nemačka', region: 'Saksonija / Saksonija-Anhalt (uslovna tačka: Lajpciška nizija)',
+  lat: 51.3400, lon: 12.3750, attested: 'sredina IX veka (Descriptio civitatum et regionum ad septentrionalem plagam Danubii, rukopis Minhen, BSB Clm 560): „Iuxta illos est regio, que vocatur Surbi, in qua regione plures sunt, que habent civitates L“', period: 'Rani srednji vek',
+  etym: 'Jedini pomen u kome se ime Srba javlja kao naziv OBLASTI, a ne naroda: „regio, que vocatur Surbi“, sa pedeset „gradova“ (civitates) i napomenom da ih u toj oblasti ima više („plures sunt“). To pokazuje da je sredinom IX veka Surbi bilo krovno ime za više plemena između Saale i Labe. Oblik sa u nastavlja Fredegarovo Surbi (631) i beleži slogotvorno r. Veza je neposredna; datovanje spisa je sporno (tridesete do sedamdesete godine IX veka), pa se navodi samo „sredina IX veka“.',
+  link: 'direct', conf: 'srednja',
+  src: ['Descriptio civitatum et regionum ad septentrionalem plagam Danubii (Geographus Bavarus), München, BSB Clm 560', 'Łuczyński, „Geograf Bawarski” — nowe odczytania, Polonica 37 (2017)', 'Łowmiański, O identyfikacji nazw Geografa bawarskiego, Studia Źródłoznawcze 3 (1958), s. 1–22']
+},
+{
+  id: 'c062', name: 'Sorabi qui Colodici vocantur / Kesigesburch', local: 'Sorabi, qui Colodici vocantur; Kesigesburch', modern: 'gradište Cösitz kod Zörbiga (verovatno)',
+  type: 'etnonim', root: 'sorab', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt, Anhalt-Bitterfeld (nizija Fuhne)',
+  lat: 51.6471, lon: 12.0609, attested: '839. (Annales Bertiniani: Sasi pobeđuju Sorabe „koji se zovu Colodici“ kod Kesigesburcha; ubijen kralj Cimusclus, osvojeno još 11 utvrđenja); kasnije 973. Coledizi pagus, Cholidici, 975. Colidiki, 1015. Colidici locus', period: 'Rani srednji vek',
+  etym: 'Ovaj pomen pokazuje kako je ime Srba radilo u IX veku: Sorabi je krovni etnonim, a Colodici ime jednog plemena unutar njega — isti odnos kao Sclavi : Sorabi kod Ajnharda. Sam naziv Colodici nije od korena srb-, ali ga izvor izričito podvodi pod Sorabe, pa je veza neposredna. Kesigesburch se u registru utvrđenja izjednačava sa slovenskim gradištem u Cösitzu (iskopavanja 1972–1976), nekoliko kilometara od Zörbiga (c004); izjednačenje je verovatno, ali nije dokazano, otuda srednja pouzdanost lokacije.',
+  link: 'direct', conf: 'srednja',
+  src: ['Annales Bertiniani, a. 839 (ed. G. Waitz, MGH SS rer. Germ., 1883)', 'Nelson, The Annals of St-Bertin (Manchester 1991), s. 48', 'Schwineköper (ur.), Provinz Sachsen Anhalt. Handbuch der historischen Stätten Deutschlands 11 (Stuttgart 1987)']
+},
+{
+  id: 'c063', name: 'Zurba (1140)', local: 'Zurba', modern: 'staro srpsko naseobinsko područje istočno od Saale (uslovna tačka: Naumburg)',
+  type: 'horonim', root: 'surb', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt / Tiringija, naumburška biskupija (uslovna tačka: Naumburg)',
+  lat: 51.1522, lon: 11.8098, attested: '1140. (kraljevska povelja za naumburšku biskupiju: Zurba — po Hengstu 2016)', period: 'Srednji vek',
+  etym: 'Oblasno ime koje je Karlhajnc Hengst 2016. izdvojio kao dotad neprimećen naziv ranog zapadnog „Sorbenlanda“: u kraljevskoj povelji iz 1140. Zurba označava šire područje starosrpskog naseljavanja istočno od Saale, veće od malih župa koje navode biskupske i markgrofovske isprave. Grafija Z- za slovensko s- ista je kao u Zurbici (Zörbig) i Ciervisti (Zerbst), a -u- nastavlja Surbi Fredegara i Bavarskog geografa. Veza je neposredna: horonim izveden iz etnonima, pet vekova posle prvog pomena i u istoj oblasti.',
+  link: 'direct', conf: 'srednja',
+  src: ['Hengst, Zurba – ein bisher unbeachteter Name für das frühe westliche Sorbenland, Lětopis 2016, br. 2, s. 21–31']
+},
+{
+  id: 'c064', name: 'Zorbau', local: 'Zorbau (stariji oblici: Zorbonne, Zourbow, Czorbow)', modern: '',
+  type: 'toponim', root: 'sorb', cat: 2, country: 'Nemačka', region: 'Saksonija-Anhalt, Burgenlandkreis (grad Lützen)',
+  lat: 51.1903, lon: 12.0214, attested: '1088. (najraniji nađeni pomen, po de.wikipediji, bez navoda izdanja: u ispravi goseckog manastira iz 1135. stoji da je te godine u Zorbauu umrla Uda, sestra palatina Fridriha II); prvi pomen nije proveren u izdanju izvora', period: 'Srednji vek',
+  etym: 'Selo između Weißenfelsa i Lützena, u oblasti koju povelja iz 1140. zove Zurba. Eichler ime izvodi verovatno neposredno iz plemenskog imena Srba (starosrp. *Sŕb-), sa istom nemačkom zamenom s- > Z- kao u Zerbstu i Zörbigu. Ocena je „verovatno“, a ne „sigurno“, zato što je i Eichlerova formulacija oprezna, a najstariji zapisi nisu sačuvani u originalu iz XI veka.',
+  link: 'probable', conf: 'srednja',
+  src: ['Eichler, Slawische Ortsnamen zwischen Saale und Neiße IV (Bautzen 2009), s. 127 i d.']
+},
+{
+  id: 'c065', name: 'Serbitz (Wiedemar)', local: 'Serbitz (1222. Zarewiz, 1350. Serwicz)', modern: '',
+  type: 'toponim', root: 'serb', cat: 2, country: 'Nemačka', region: 'Saksonija, okrug Nordsachsen (severozapadno od Delitzscha)',
+  lat: 51.5575, lon: 12.2478, attested: '1222. („Martinus de Zarewiz“, UB Altenburg br. 101); 1350. Weningen Serwicz; 1378. Serwicz desolata, Schillingis-Serwicz; 1442. Große Serbitz, Kleine Serwitz; 1623. Serbitz', period: 'Srednji vek',
+  etym: 'Današnji oblik izgleda kao čisto *Srbica, a selo leži nedaleko od Zörbiga. Ali niz zapisa od 1222. do 1560. dosledno ima -w- (Zarewiz, Serwicz, Serewitz, Serwitz); -b- se javlja tek 1442. i ustaljuje se u XVII veku. To govori za nemačku zamenu w > b iza r, a protiv osnove *Sŕb-. Tumačenje u Historisches Ortsnamenbuch von Sachsen ovde nije provereno, pa se veza vodi kao sporna, a ne kao isključena. Unos služi kao upozorenje: današnji oblik Serb- u Saksoniji ne dokazuje etnonim dok se ne vide zapisi pre XV veka.',
+  link: 'disputed', conf: 'srednja',
+  src: ['Eichler – Walther, Historisches Ortsnamenbuch von Sachsen II (Berlin 2001), s. 415', 'Historisches Ortsverzeichnis von Sachsen (ISGV), odrednica Serbitz', 'Altenburger Urkundenbuch (UB Altenburg), br. 101']
+},
+{
+  id: 'c066', name: 'Serbitz (Treben)', local: 'Serbitz (1308. Serewicz)', modern: '',
+  type: 'toponim', root: 'serb', cat: 2, country: 'Nemačka', region: 'Tiringija, okrug Altenburger Land (opština Treben), dolina Pleiße',
+  lat: 51.0622, lon: 12.4536, attested: '26. II 1308. („Serewicz“, testament Hajnrika od Vlogelsberga u korist Tevtonskog reda u Altenburgu)', period: 'Srednji vek',
+  etym: 'Drugi Serbitz, u altenburškom kraju, među desetinama sela na -itz. I ovde prvi zapis ima -w- (Serewicz), kao kod Serbitza kod Delitzscha (1350. Serwicz), pa je današnje -b- po svemu sudeći nemačka novina, a ne trag imena Srba. Dok se ne pogleda tumačenje u priručnicima za Tiringiju, veza se vodi kao sporna: jedan zapis iz XIV veka nije dovoljan da je isključi, ali jeste dovoljan da se selo ne ubraja među sigurna „srpska“ imena.',
+  link: 'disputed', conf: 'srednja',
+  src: ['Thieme, Die Burggrafschaft Altenburg (Leipzig 2001), s. 544']
+},
+{
+  id: 'c067', name: 'Serwest', local: 'Serwest (1258. Seruetiz)', modern: '',
+  type: 'toponim', root: 'serv', cat: 2, country: 'Nemačka', region: 'Brandenburg, okrug Barnim (opština Chorin)',
+  lat: 52.9421, lon: 13.9358, attested: '1258. („Seruetiz“, darovnica brandenburških markgrofova manastiru Lehnin, uz Brodowin i Chorin)', period: 'Srednji vek',
+  etym: 'Ime se na prvi pogled ređa uz Zerbst (949. Ciervisti, e032), jer oba imaju niz s-r-v i završetak -st. Fischer ga, međutim, izvodi iz slovenskog ličnog imena koje prenosi kao Tschirwota, verovatno imena nekadašnjeg vlasnika sela; zapis Seruetiz iz 1258, sa -t-, slaže se s tim. Sa etnonimom Srba nema veze. Primer pokazuje da nemačko S-/Z- pokriva i slovensko č-, pa se serv-/zerv- imena u Brandenburgu moraju proveravati jedno po jedno.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Fischer, Die Ortsnamen der Länder Brandenburg und Berlin. Alter – Herkunft – Bedeutung (Berlin 2005), s. 159']
+},
+{
+  id: 'c068', name: 'Sõrve / Sworbe', local: 'Sõrve poolsaar, nem. Sworbe (1234. Svorve, 1240. Zworbe)', modern: 'poluostrvo Sõrve',
+  type: 'horonim', root: 'sorb', cat: 2, country: 'Estonija', region: 'ostrvo Saaremaa, jugozapadni rt',
+  lat: 58.0096, lon: 22.1077, attested: '1234. Svorve; 1240. Zworbe; 1453. tho Zorvell; 1545. up Schworv; 1782. Serwe ma; 1798. Serwe Maa', period: 'Srednji vek',
+  etym: 'Nemački oblik Sworbe i zapis Zworbe iz 1240. izgledaju kao blizanci polapskog Suurbi / Zurba. Ime je estonsko: rečnik estonskih mesnih imena poredi ga sa rečima serv (gen. serva) i sõrv (gen. sõrva, sõrve) „ivica, rub“ — poluostrvo je „rub“ ostrva Saaremaa, sa kojim se spojilo tek pre nekoliko vekova. Jezik je ugrofinski, a glas b u nemačkom obliku zamena je za v (1234. Svorve). Nepovezano.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Eesti kohanimeraamat (Tallinn: Eesti Keele Instituut), odrednica Sõrve poolsaar']
+},
+{
+  id: 'c069', name: 'Srbsko (Kněžmost)', local: 'Srbsko', modern: '',
+  type: 'toponim', root: 'srb', cat: 2, country: 'Češka', region: 'Srednjočeški kraj, okrug Mladá Boleslav (opština Kněžmost)',
+  lat: 50.5069, lon: 15.1003, attested: '1543. (prvi pisani pomen po Historický lexikon obcí ČR; oblik nije naveden)', period: 'Novi vek',
+  etym: 'Drugo češko Srbsko, pored poznatijeg na Berounki (c026). Arnošt Muka je zabeležio predanje da je kralj Vaclav IV u ovom selu naselio Lužičke Srbe pošto im je 1408. sudio u Budišinu; Frinta ga prenosi u pregledu čeških imena lužičkosrpskog porekla. Predanje nije isprava, a prvi pomen je tek iz 1543, pa se veza sa etnonimom vodi kao verovatna, ne kao sigurna.',
+  link: 'probable', conf: 'visoka',
+  src: ['Frinta, Česká jména lužickosrbského původu, Naše řeč 39 (1956), br. 9–10', 'Historický lexikon obcí České republiky 1869–2005, díl 1 (Praha: ČSÚ, 2006), s. 136']
+},
+{
+  id: 'c070', name: 'Srbce (Luže)', local: 'Srbce', modern: '',
+  type: 'toponim', root: 'srb', cat: 2, country: 'Češka', region: 'Pardubički kraj, okrug Chrudim (grad Luže)',
+  lat: 49.9139, lon: 16.0556, attested: '1354. (prvi pisani pomen po Historický lexikon obcí ČR; oblik nije naveden)', period: 'Srednji vek',
+  etym: 'Istočnočeški parnjak moravskih Srbaca (c035). Ostaje otvoreno da li je u osnovi etnonim (doseljenici iz lužičkosrpske zemlje) ili lično ime Srb; zato ocena „verovatno“. Selo leži daleko od lužičke granice, u unutrašnjosti istočne Češke, što više govori za pojedinačne doseljenike ili lično ime nego za plemensko naseljavanje.',
+  link: 'disputed', conf: 'srednja',
+  src: ['Historický lexikon obcí České republiky 1869–2005, díl 1 (Praha: ČSÚ, 2006), s. 512']
+},
+{
+  id: 'c071', name: 'Serby (Kodima)', local: 'Серби', modern: '',
+  type: 'toponim', root: 'serb', cat: 2, country: 'Ukrajina', region: 'Odeska oblast, Podiljski rejon (Kodimska gradska opština)',
+  lat: 48.1014, lon: 29.0667, attested: '1766. (najraniji nađeni pomen: parohijski spisak mesne crkve, 114 dvorova, 477 duša); selo osnovano pre te godine', period: 'Novi vek',
+  etym: 'Selo pet kilometara od Kodime. Ime je množina etnonima — „Srbi“. Pošto je selo 1766. već imalo 114 dvorova, nije mlađe od Nove Srbije (1752), ali leži daleko zapadno od nje, pa se ne može bez dokaza pripisati istom talasu naseljavanja. Dokumenta o osnivanju i poreklu imena nisam našao; zato je veza označena kao verovatna, a ne neposredna.',
+  link: 'probable', conf: 'visoka',
+  src: ['Državni arhiv grada Kijeva, f. 312, op. 1, spr. 27, ark. 245–248 (parohijski spisak 1766) — po uk.wikipediji']
 }
 
 );
