@@ -519,6 +519,24 @@ ok(created.markers.length === N, 'poništavanje filtera jezičke pripadnosti ne 
       `izbor podloge nije tačno preslovljen: "${sel.options[0].textContent}"`);
   }
 
+  {
+    // Spora veza (Save-Data, 2g/3g): vektorska podrazumevana podloga kreće kao OSM raster.
+    Object.defineProperty(window.navigator, 'connection', { value: { effectiveType: '3g', saveData: false }, configurable: true });
+    const div = window.document.createElement('div');
+    window.document.body.appendChild(div);
+    const javljeno = [];
+    const spora = window.MapGL.create({ container: div, basemap: 'dark-historic', sets: [] });
+    spora.on('basemap', e => javljeno.push(e));
+    await spora.ensure();
+    ok(spora.basemap === 'osm' && spora.lightStart, `na sporoj vezi karta ne kreće kao raster: ${spora.basemap}`);
+    ok(javljeno.some(e => e.key === 'osm' && e.slow), 'izbor podloge nije obavešten o rasterskom početku');
+    const brza = window.MapGL.create({ container: div, basemap: 'dark-historic', sets: [], lightOnSlow: false });
+    await brza.ensure();
+    ok(brza.basemap === 'dark-historic', 'lightOnSlow: false ne isključuje rasterski početak');
+    delete window.navigator.connection;
+    div.remove();
+  }
+
   izveštaj();
 })();
 

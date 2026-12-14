@@ -11,6 +11,9 @@
  *   m.setVisible(setId, bool);
  *   m.setBasemap(key); m.setHillshade(bool); m.setLabelLang(code); m.resize();
  *
+ * On Save-Data or a 2g/3g connection a vector default starts as the OSM raster
+ * (m.lightStart is then true); pass lightOnSlow: false to turn that off.
+ *
  * Feature properties the module reads:
  *   id      unique id passed back to onClick / tooltip
  *   shape   circle | triangle | diamond | halfdisc | star | square | dashed |
@@ -184,6 +187,16 @@
     return { width: c.width, height: c.height, data: new Uint8Array(img.data.buffer) };
   }
 
+  /* The browser says data is expensive or slow (Save-Data, or an effective
+     connection type of 2g/3g; Network Information API, Chromium only). Vector
+     tiles cost ~1–2 MB for the first view, the OSM raster a few hundred KB, so
+     such visitors start on the raster and can still pick any basemap. */
+  function slowConnection() {
+    var c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (!c) return false;
+    return !!c.saveData || /^(slow-2g|2g|3g)$/.test(c.effectiveType || '');
+  }
+
   /* ------------------------------------------------------------------ */
 
   function create(opts) {
@@ -196,7 +209,9 @@
       labelLang: opts.labelLang || null,
       data: {},          // setId → FeatureCollection
       visible: {},       // setId → bool
-      fellBack: false
+      fellBack: false,
+      chosen: false,     // basemap set through setBasemap before the build
+      lightStart: false  // started on the raster because of a slow connection
     };
     sets.forEach(function (s) {
       state.data[s.id] = { type: 'FeatureCollection', features: [] };
@@ -514,6 +529,10 @@
 
     function build(lib) {
       ml = lib;
+      if (opts.lightOnSlow !== false && !state.chosen && BASEMAPS[state.basemap].vector && slowConnection()) {
+        state.basemap = FALLBACK;
+        state.lightStart = true;
+      }
       var el = typeof opts.container === 'string' ? document.getElementById(opts.container) : opts.container;
       map = new ml.Map({
         container: el,
@@ -565,6 +584,8 @@
         if (!window.__mapReadyAt) window.__mapReadyAt = performance.now();
         if (opts.onReady) opts.onReady(api);
       });
+      // The page's basemap menu follows, as it does after a fallback.
+      if (state.lightStart) emit('basemap', { key: state.basemap, slow: true });
       return api;
     }
 
@@ -572,6 +593,7 @@
       BASEMAPS: BASEMAPS,
       get map() { return map; },
       get basemap() { return state.basemap; },
+      get lightStart() { return state.lightStart; },
       options: opts,
       /* Load MapLibre and build the map. Safe to call many times. */
       ensure: function () {
@@ -604,7 +626,7 @@
       setBasemap: function (key) {
         if (!BASEMAPS[key]) return;
         state.fellBack = false;
-        if (!map) { state.basemap = key; return; }
+        if (!map) { state.basemap = key; state.chosen = true; return; }
         if (key === state.basemap) return;
         if (hoverKey) hideHover();
         applyStyle(key);
