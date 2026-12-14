@@ -98,7 +98,8 @@
     'sorbus torminalis aucuparia domestica ' +
     // nazivi formata, marki i servisa u sučelju
     'csv json geojson openstreetmap opentopomap cartodb carto positron ' +
-    'google maps esri mapbox leaflet contributors').split(' ');
+    'google maps esri mapbox leaflet contributors ' +
+    'openfreemap openmaptiles maplibre liberty dark').split(' ');
 
   /* Ručni spisak ne bi mogao da isprati bazu, pa se dopunjuje iz nje same:
    * polje `local` po definiciji sadrži IZVORNI oblik imena, dakle upravo ono
@@ -183,10 +184,10 @@
   // se navode kao oblici i zato ostaju latinicom.
   var PRESKOČI = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, CODE: 1 };
 
-  // Leafletovo sopstveno sučelje je tuđi tekst pun imena marki (OpenStreetMap,
-  // CARTO, Esri) i ne tiče nas se. Oblačići nad markerima nisu ovde jer oni
-  // jesu naš sadržaj i treba da se preslovljavaju.
-  var PRESKOČI_KLASE = ['leaflet-control-attribution', 'leaflet-control-layers'];
+  // Sopstveno sučelje karte (MapLibre) je tuđi tekst pun imena marki
+  // (OpenStreetMap, OpenFreeMap, OpenMapTiles) i ne tiče nas se. Oblačići nad
+  // markerima nisu ovde jer oni jesu naš sadržaj i treba da se preslovljavaju.
+  var PRESKOČI_KLASE = ['maplibregl-ctrl-attrib', 'maplibregl-ctrl-scale', 'maplibregl-ctrl-group'];
   var pismo = 'cyr';
 
   function zaštićen(čvor) {
@@ -239,6 +240,11 @@
       dugmad[i].classList.toggle('active', dugmad[i].getAttribute('data-pismo') === pismo);
     }
     if (pamti) { try { localStorage.setItem(KEY, pismo); } catch (e) { /* privatni režim */ } }
+    // Karta sluša ovo da bi imena mesta na podlozi prebacila u isto pismo.
+    var ev;
+    try { ev = new CustomEvent('hidrotop:pismo', { detail: { pismo: pismo } }); }
+    catch (e) { ev = document.createEvent('CustomEvent'); ev.initCustomEvent('hidrotop:pismo', true, true, { pismo: pismo }); }
+    document.dispatchEvent(ev);
   }
 
   function start() {
@@ -256,8 +262,8 @@
       });
     }
 
-    // Karta, tabele i detaljni panel se stalno iscrtavaju iznova, a Leaflet
-    // sam pravi oblačiće nad markerima. Umesto kačenja na svaku od tih tačaka,
+    // Karta, tabele i detaljni panel se stalno iscrtavaju iznova, a karta
+    // sama pravi oblačiće nad markerima. Umesto kačenja na svaku od tih tačaka,
     // posmatra se dodavanje čvorova. Izmena nodeValue ne pokreće childList
     // događaj, pa se posmatrač ne može uhvatiti u petlju sa samim sobom.
     if (typeof MutationObserver === 'function') {

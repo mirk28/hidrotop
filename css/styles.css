@@ -148,39 +148,56 @@ html, body {
 
 /* ---------- MAP ---------- */
 #map { position: absolute; inset: 0; background: #0b0d11; }
-.leaflet-container { font-family: var(--sans); background: #0b0d11; }
-
-.pin {
-  width: 15px; height: 15px; border-radius: 50%;
-  border: 2px solid rgba(255,255,255,.82);
-  box-shadow: 0 0 0 1px rgba(0,0,0,.6), 0 1px 5px rgba(0,0,0,.7);
+.maplibregl-map { font-family: var(--sans); }
+/* Poruka kad MapLibre ne može da se učita (oba CDN-a nedostupna). */
+#map[data-map-error]::after {
+  content: attr(data-map-error);
+  position: absolute; inset: 0; display: grid; place-items: center;
+  padding: 24px; text-align: center; color: var(--fg-dim); font-size: 14px;
 }
-.pin.hidronim { border-radius: 3px; transform: rotate(45deg); }
-.pin.oronim { border-radius: 2px; clip-path: polygon(50% 0, 100% 100%, 0 100%); border-width: 0; box-shadow: none; outline: 1px solid rgba(255,255,255,.5); }
-.pin.horonim { border-radius: 2px; }
-.pin.etnonim { border-radius: 50%; border-style: dashed; }
-/* Šupalj marker = ime samo zvuči slično, etimologija vodi drugom korenu. */
-.pin.hollow { box-shadow: 0 0 0 1px rgba(0,0,0,.75), 0 1px 5px rgba(0,0,0,.7); }
-.pin.hollow.oronim { outline-width: 2px; }
 
-.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large {
-  background: rgba(201,162,39,.20);
-  border-radius: 50%;
-}
-.marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div {
-  background: rgba(201,162,39,.88); color: #12151b; font-weight: 700;
-  font-family: var(--mono); font-size: 12px; border-radius: 50%;
-  box-shadow: 0 2px 8px rgba(0,0,0,.5);
-}
-.marker-cluster span { line-height: 30px; }
-
-.leaflet-tooltip.tip {
+/* MapLibre oblačić u izgledu starog Leaflet tooltipa. Pravila su vezana za
+   #map jer se CSS biblioteke učitava kasnije i inače bi pobedio. */
+#map .maplibregl-popup.tip { z-index: 5; }
+#map .maplibregl-popup.tip-hover { pointer-events: none; }
+#map .maplibregl-popup.tip .maplibregl-popup-content {
   background: rgba(16,19,25,.97); border: 1px solid var(--line);
   color: var(--fg); border-radius: 6px; padding: 10px 12px;
   box-shadow: 0 6px 24px rgba(0,0,0,.6);
-  width: 300px; white-space: normal;
+  width: 300px; white-space: normal; font-family: var(--sans);
 }
-.leaflet-tooltip.tip::before { display: none; }
+#map .maplibregl-popup.tip .maplibregl-popup-tip { display: none; }
+#map .maplibregl-popup.tip .maplibregl-popup-close-button {
+  color: var(--fg-dim); font-size: 20px; width: 34px; height: 34px; right: 2px; top: 2px;
+}
+.tip .t-stack { margin-top: 6px; font-size: 11px; color: var(--accent); }
+#map .tip-stack .maplibregl-popup-content { max-height: min(60vh, 420px); overflow-y: auto; }
+.tip .t-stacklist { list-style: none; margin: 6px 0 0; padding: 0; }
+.tip .t-stacklist button {
+  display: flex; align-items: center; gap: 8px; width: 100%; text-align: left;
+  background: none; border: 0; border-top: 1px solid var(--line); color: var(--fg);
+  padding: 9px 2px; font: inherit; font-size: 13px; cursor: pointer;
+}
+.tip .t-stacklist button:hover, .tip .t-stacklist button:focus-visible { background: var(--bg3); }
+.tip .t-stacklist .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.tip .t-stacklist small { color: var(--fg-dim); font-size: 11px; margin-left: auto; padding-left: 8px; }
+/* Kontrole i atribucija u tamnoj temi sajta. */
+#map .maplibregl-ctrl-group { background: rgba(16,19,25,.93); border: 1px solid var(--line); }
+#map .maplibregl-ctrl-group button + button { border-top-color: var(--line); }
+#map .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(.9); }
+#map .maplibregl-ctrl-attrib.maplibregl-compact { background: rgba(16,19,25,.85); color: var(--fg-dim); }
+#map .maplibregl-ctrl-attrib.maplibregl-compact-show { padding-right: 28px; }
+#map .maplibregl-ctrl-attrib a { color: var(--fg-dim); }
+#map .maplibregl-ctrl-attrib-button { filter: invert(.85); }
+#map .maplibregl-ctrl-scale { background: rgba(16,19,25,.7); color: var(--fg-dim); border-color: var(--fg-dim); }
+
+.switchrow {
+  display: flex; align-items: center; gap: 8px; margin-top: 10px;
+  font-size: 11.5px; color: var(--fg-dim); cursor: pointer; user-select: none;
+}
+.switchrow input { accent-color: var(--accent); width: 15px; height: 15px; margin: 0; }
+.switchrow:hover { color: var(--fg); }
+
 .tip .t-name { font-family: var(--serif); font-size: 15px; font-weight: 600; margin-bottom: 3px; }
 .tip .t-modern { color: var(--accent); font-size: 11.5px; margin-bottom: 5px; }
 .tip .t-meta { font-size: 11.5px; color: var(--fg-dim); line-height: 1.55; }
@@ -406,6 +423,10 @@ td.et { color: var(--fg-dim); max-width: 46ch; }
   /* Legenda bi sklopljena zauzela trećinu male karte, pa se skuplja na dodir.
      Podignuta je iznad potpisa karte, koji na uskom ekranu ide preko cele širine. */
   #legend { left: 8px; right: 8px; bottom: 24px; max-width: none; padding: 2px 11px 9px; }
+  /* Potpis karte je na uskom ekranu sklopljen u dugme „i“ ispod legende,
+     a kad se otvori, ide preko nje. Razmera bi stala iza legende, pa se krije. */
+  #map .maplibregl-ctrl-bottom-right { z-index: 600; }
+  #map .maplibregl-ctrl-scale { display: none; }
   #legend-toggle { cursor: pointer; padding: 9px 0; }
   #legend-toggle[aria-expanded="false"] { padding-bottom: 9px; }
   #legend .chev {
@@ -451,7 +472,7 @@ td.et { color: var(--fg-dim); max-width: 46ch; }
   #aboutwrap h2 { font-size: 19px; }
   #aboutwrap h3 { font-size: 14px; }
   .statgrid { grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); }
-  .leaflet-tooltip.tip { width: min(300px, calc(100vw - 32px)); }
+  #map .maplibregl-popup.tip .maplibregl-popup-content { width: min(300px, calc(100vw - 32px)); }
 }
 
 /* Veličina dodirnih meta vezana je za širinu, a ne samo za `hover: none`.
@@ -468,13 +489,13 @@ td.et { color: var(--fg-dim); max-width: 46ch; }
   .d-links a { padding: 11px 14px; }
   #detail-close { top: 6px; right: 8px; width: 44px; height: 44px; font-size: 30px; }
   table.db th { padding: 12px 9px; }
-  .leaflet-touch .leaflet-bar a { width: 38px; height: 38px; line-height: 38px; }
+  #map .maplibregl-ctrl-group button { width: 38px; height: 38px; }
 }
 
 /* Ovo je jedino što stvarno zavisi od pokazivača: oblačić se otvara na prelaz
    miša, koji na dodir nikad ne stigne, a dodir ionako otvara pun panel. */
 @media (hover: none) {
-  .leaflet-tooltip.tip { display: none !important; }
+  #map .maplibregl-popup.tip-hover { display: none !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {

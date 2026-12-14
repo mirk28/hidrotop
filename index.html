@@ -6,9 +6,10 @@
 <meta name="theme-color" content="#12151b">
 <title>SRB-ONOMASTICON — globalna karta toponima i hidronima</title>
 <meta name="description" content="Interaktivna karta i baza toponima, hidronima i oronima sa korenima srb-, serb-, sarb-, sorb-, sard-, serv-, zerv- sa etimološkom analizom.">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312151b'/%3E%3Cpath d='M5 13c3.5-3 7.5 3 11 0s7.5-3 11 0M5 20c3.5-3 7.5 3 11 0s7.5-3 11 0' fill='none' stroke='%235fb3d4' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<!-- MapLibre GL i pločice karte učitavaju se tek iz js/map-gl.js; ovo samo ranije otvara veze. -->
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -121,12 +122,16 @@
 
     <div class="panel">
       <span class="fieldlabel">Podloga</span>
-      <select id="basemap">
-        <option value="carto">Tamna (CartoDB)</option>
-        <option value="osm">OpenStreetMap</option>
+      <select id="basemap" autocomplete="off" aria-label="Podloga karte">
+        <option value="dark-historic">Tamna istorijska (OpenFreeMap)</option>
+        <option value="light-historic">Svetla istorijska (OpenFreeMap)</option>
+        <option value="liberty">OpenFreeMap Liberty</option>
+        <option value="positron">OpenFreeMap Positron</option>
+        <option value="dark">OpenFreeMap Dark</option>
         <option value="topo">Topografska (OpenTopoMap)</option>
-        <option value="light">Svetla (CartoDB Positron)</option>
+        <option value="osm">OpenStreetMap</option>
       </select>
+      <label class="switchrow"><input id="hillshade" type="checkbox" autocomplete="off"> <span>reljef (senčenje terena)</span></label>
     </div>
 
     <div class="panel export">
@@ -172,8 +177,6 @@
 
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/core.js"></script>
 <script src="js/data-cat1-balkan.js"></script>
 <script src="js/data-cat2-europa.js"></script>
@@ -186,6 +189,7 @@
 <script src="js/data-paleobalkan.js"></script>
 <script src="js/data-varijante.js"></script>
 <script src="js/data-ras.js"></script>
+<script src="js/map-gl.js"></script>
 <script src="js/app.js"></script>
 <script src="js/translit.js"></script>
 </body>
