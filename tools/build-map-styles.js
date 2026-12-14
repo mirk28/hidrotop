@@ -11,11 +11,19 @@
  *   - downloads https://tiles.openfreemap.org/styles/positron (layer filters,
  *     sources, glyphs and sprite come from there, so the styles follow
  *     OpenFreeMap's schema);
- *   - keeps only what helps read a historical map: water, rivers, relief,
- *     woods, borders, main roads (faint) and place / water / peak names;
+ *   - keeps only what helps read a historical map: water, rivers, woods,
+ *     borders, main roads (faint) and place / water / peak names;
  *   - drops modern clutter: buildings, POIs, shop labels, minor roads,
  *     railways, airports, road names and shields;
  *   - recolours everything from the PALETTES below.
+ *
+ * Kept light on purpose (measured on the first load of the Balkans view):
+ *   - one font, Noto Sans Regular: every extra font stack costs 40–75 KB per
+ *     Unicode range (Latin, Cyrillic, Greek…) before the first label shows;
+ *   - no sprite: the styles use no sprite icons, and map-gl.js draws markers;
+ *   - Natural Earth shaded relief is off (WITH_RELIEF): its tiles are ~200 KB
+ *     each, 1.4–3.9 MB per view. The "relief" switch (terrain hillshade in
+ *     js/map-gl.js) gives the same shape on demand.
  *
  * To change colours, edit PALETTES and run the script again. To change which
  * layers exist or their zoom ranges, edit buildLayers(). The output JSON can
@@ -30,6 +38,8 @@ const path = require('path');
 
 const SOURCE_URL = 'https://tiles.openfreemap.org/styles/positron';
 const OUT_DIR = path.join(__dirname, '..', 'styles');
+const FONT = ['Noto Sans Regular'];
+const WITH_RELIEF = false;
 
 const PALETTES = {
   'dark-historic': {
@@ -85,14 +95,14 @@ function buildLayers(base, P) {
     // Natural Earth shaded relief: gives mountains shape at low zoom, fades out
     // where the vector detail takes over. Hillshade from terrain tiles is a
     // separate toggle in js/map-gl.js.
-    { id: 'relief', type: 'raster', source: 'ne2_shaded', maxzoom: 8,
+    ...(!WITH_RELIEF ? [] : [{ id: 'relief', type: 'raster', source: 'ne2_shaded', maxzoom: 8,
       paint: {
         'raster-opacity': ['interpolate', ['linear'], ['zoom'], 0, P.relief.opacity, 6, P.relief.opacity, 8, 0],
         'raster-saturation': P.relief.saturation,
         'raster-brightness-max': P.relief.brightnessMax,
         'raster-contrast': P.relief.contrast,
         'raster-fade-duration': 0
-      } },
+      } }]),
 
     { id: 'landcover_ice', type: 'fill', source: 'openmaptiles', 'source-layer': 'landcover',
       filter: ['match', ['get', 'subclass'], ['glacier', 'ice_shelf'], true, false],
@@ -150,17 +160,17 @@ function buildLayers(base, P) {
       metadata: LABEL,
       filter: ['all', lineGeom, ['==', ['get', 'class'], 'river']],
       layout: { 'symbol-placement': 'line', 'symbol-spacing': 400, 'text-field': NAME,
-        'text-font': ['Noto Sans Italic'], 'text-letter-spacing': 0.12,
+        'text-font': FONT, 'text-letter-spacing': 0.12,
         'text-size': ['interpolate', ['linear'], ['zoom'], 7, 11, 12, 14] },
       paint: { 'text-color': P.waterLabel, 'text-halo-color': P.waterHalo, 'text-halo-width': 1.4 } },
     { id: 'water_name_line', type: 'symbol', source: 'openmaptiles', 'source-layer': 'water_name',
       metadata: LABEL, filter: f('water_name_line_label'),
       layout: { 'symbol-placement': 'line', 'symbol-spacing': 400, 'text-field': NAME,
-        'text-font': ['Noto Sans Italic'], 'text-letter-spacing': 0.15, 'text-size': 13 },
+        'text-font': FONT, 'text-letter-spacing': 0.15, 'text-size': 13 },
       paint: { 'text-color': P.waterLabel, 'text-halo-color': P.waterHalo, 'text-halo-width': 1.4 } },
     { id: 'water_name_point', type: 'symbol', source: 'openmaptiles', 'source-layer': 'water_name',
       metadata: LABEL, filter: f('water_name_point_label'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Italic'], 'text-max-width': 6,
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-max-width': 6,
         'text-letter-spacing': 0.15,
         'text-size': ['interpolate', ['linear'], ['zoom'], 2, 10, 8, 14] },
       paint: { 'text-color': P.waterLabel, 'text-halo-color': P.waterHalo, 'text-halo-width': 1.4 } },
@@ -168,37 +178,37 @@ function buildLayers(base, P) {
       metadata: Object.assign({ 'historic:peak': true }, LABEL),
       filter: ['all', ['match', ['get', 'class'], ['peak', 'volcano'], true, false], ['<=', ['coalesce', ['get', 'rank'], 99], 3]],
       layout: { 'text-field': ['concat', '▲ ', NAME, ['case', ['has', 'ele'], ['concat', '\n', ['to-string', ['get', 'ele']], ' m'], '']],
-        'text-font': ['Noto Sans Italic'], 'text-size': 11, 'text-max-width': 8, 'text-anchor': 'top' },
+        'text-font': FONT, 'text-size': 11, 'text-max-width': 8, 'text-anchor': 'top' },
       paint: { 'text-color': P.peakLabel, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.2 } },
     { id: 'label_village', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', minzoom: 10,
       metadata: LABEL, filter: f('label_village'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Regular'], 'text-max-width': 8,
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-max-width': 8,
         'text-size': ['interpolate', ['linear'], ['zoom'], 10, 10.5, 14, 13] },
       paint: { 'text-color': P.placeLabelMinor, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.2 } },
     { id: 'label_town', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', minzoom: 7,
       metadata: LABEL, filter: f('label_town'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Regular'], 'text-max-width': 8,
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-max-width': 8,
         'text-size': ['interpolate', ['linear'], ['zoom'], 7, 11, 12, 14] },
       paint: { 'text-color': P.placeLabelMinor, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.2 } },
     { id: 'label_state', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', minzoom: 5, maxzoom: 9,
       metadata: LABEL, filter: f('label_state'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Italic'], 'text-transform': 'uppercase',
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-transform': 'uppercase',
         'text-letter-spacing': 0.18, 'text-size': 10, 'text-max-width': 9 },
       paint: { 'text-color': P.stateLabel, 'text-halo-color': P.placeHalo, 'text-halo-width': 1 } },
     { id: 'label_city', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', minzoom: 4,
       metadata: LABEL, filter: f('label_city'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Regular'], 'text-max-width': 8,
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-max-width': 8,
         'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 8, 14, 12, 18] },
       paint: { 'text-color': P.placeLabel, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.4 } },
     { id: 'label_city_capital', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', minzoom: 3,
       metadata: LABEL, filter: f('label_city_capital'),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Bold'], 'text-max-width': 8,
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-max-width': 8,
         'text-size': ['interpolate', ['linear'], ['zoom'], 3, 11, 8, 15, 12, 20] },
       paint: { 'text-color': P.placeLabel, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.4 } },
     ...['label_country_3', 'label_country_2', 'label_country_1'].map(id => ({
       id, type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', maxzoom: 7,
       metadata: LABEL, filter: f(id),
-      layout: { 'text-field': NAME, 'text-font': ['Noto Sans Bold'], 'text-transform': 'uppercase',
+      layout: { 'text-field': NAME, 'text-font': FONT, 'text-transform': 'uppercase',
         'text-letter-spacing': 0.2, 'text-max-width': 7,
         'text-size': ['interpolate', ['linear'], ['zoom'], 2, 9, 6, 14] },
       paint: { 'text-color': P.countryLabel, 'text-halo-color': P.placeHalo, 'text-halo-width': 1.2 }
@@ -220,14 +230,12 @@ function buildLayers(base, P) {
         'historic:derived-from': SOURCE_URL,
         'historic:dark': key.startsWith('dark')
       },
-      sources: {
-        openmaptiles: base.sources.openmaptiles,
+      sources: Object.assign({ openmaptiles: base.sources.openmaptiles }, !WITH_RELIEF ? {} : {
         ne2_shaded: Object.assign({}, base.sources.ne2_shaded, {
           attribution: '<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>'
         })
-      },
+      }),
       glyphs: base.glyphs,
-      sprite: base.sprite,
       layers: buildLayers(base, P)
     };
     const file = path.join(OUT_DIR, key + '.json');

@@ -254,7 +254,7 @@
             layout: {
               visibility: vis,
               'text-field': ['get', 'point_count_abbreviated'],
-              'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-allow-overlap': true
+              'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-allow-overlap': true
             },
             paint: { 'text-color': '#12151b' }
           });
@@ -556,6 +556,11 @@
       map.on('mouseout', function () { if (hoverKey) hideHover(); });
       map.on('click', onClick);
       map.on('movestart', function () { if (hoverKey) hideHover(); });
+      // Timing hooks for tools/measure scripts: first frame with the style and
+      // points drawn (tiles may still be arriving), then everything loaded.
+      map.once('load', function () {
+        if (!window.__mapFirstRenderAt) window.__mapFirstRenderAt = performance.now();
+      });
       map.once('idle', function () {
         if (!window.__mapReadyAt) window.__mapReadyAt = performance.now();
         if (opts.onReady) opts.onReady(api);
