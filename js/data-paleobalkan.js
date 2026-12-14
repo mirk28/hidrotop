@@ -1100,5 +1100,128 @@ window.HIDROTOP.places.push(
   etym: 'ZAVRŠNI UNOS PORODICE — TAČKA SUSRETA. Slovenske Sklavinije nastaju na prostoru rimskih provincija čije stanovništvo je bilo romanizovano potomstvo Tribala, Dardanaca, Meza i Ilira. Susret nije bio ni zamena ni nasleđivanje nego trostruki proces: deo starosedelaca se povukao u gradove i na ostrva (odatle dalmatski jezik i Dubrovnik), deo u planine kao pastiri (odatle Vlasi i Aromuni), a deo se postepeno poslovenio, predajući Slovenima imena reka, planina i gradova. Zato je jedini kontinuitet koji ova baza može da dokumentuje ONOMASTIČKI — i zato porodice PAL i SLAV stoje jedna pored druge u ovoj bazi, a ne jedna iz druge. Za samu porodicu Sklavina v. s-unose.',
   link: 'unrelated', conf: 'srednja',
   src: ['Teofan Ispovednik, Chronographia', 'Miracula Sancti Demetrii II', 'Konstantin VII, DAI 29–36', 'Ostrogorski, Istorija Vizantije', 'Curta, The Making of the Slavs (2001)', 'v. s-unose u ovoj bazi']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'p121', name: 'Bononia', local: 'Bononia / Βονωνία', modern: 'Vidin',
+  type: 'toponim', family: 'pal', root: 'moes', group: 'keltska', cat: 1, country: 'Bugarska', region: 'Dacia Ripensis — dunavski limes uzvodno od Ratiarije',
+  lat: 43.9932, lon: 22.8759, attested: 'III–IV vek (Itinerarium Antonini; Notitia Dignitatum, Or. XLII); VI vek Prokopije, De aedificiis IV.6; slovenski oblik Βιδίνη/Βιδύνη kod Skilice i Ane Komnine (XI–XII vek)', period: 'Kasna antika',
+  etym: 'Rimsko utvrđenje na dunavskom limesu, kasnije u provinciji Dacia Ripensis. Ime je keltsko (isti lik nose Bononia/Bolonja i Bononia/Bulonj), od osnove bona „osnova, naselje“ koju ima i Vindobona; često navođeni stariji lik „Dunonia“ nema potvrdu u antičkim izvorima i ovde se ne uzima kao dokazan. Niz Bononia > *Bъdynь > Bdin > Vidin (grč. Βιδίνη, rum. Diiu) jedan je od najčistijih primera prenosa imena utvrđenja preko romanskog posrednika u slovenski, uz Naissus > Niš. Sa etnonimima Tribala ili Meza ime nema veze: i ovde je grad na tribalskom tlu poneo netribalsko ime (up. Ratiaria, p098).',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Itinerarium Antonini (ed. Cuntz)', 'Notitia Dignitatum, Or. XLII', 'Prokopije, De aedificiis IV.6', 'Barrington Atlas, karta 21 E5', 'Mócsy, Pannonia and Upper Moesia (1974)']
+},
+{
+  id: 'p122', name: 'Pulpudeva / Philippopolis', local: 'Pulpudeva / Φιλιππόπολις / Trimontium', modern: 'Plovdiv',
+  type: 'toponim', family: 'pal', root: 'trak', group: 'tracka', cat: 1, country: 'Bugarska', region: 'Gornjotračka nizija, na Hebru (Marici)',
+  lat: 42.1456, lon: 24.7495, attested: 'Philippopolis: II vek p.n.e. (Polibije, uz pohod Filipa V); Trimontium: I vek (Plinije); Pulpudeva: VI vek (Jordanes, Romana); slovenski oblici Plъpdivъ / Plovdiv od IX veka', period: 'Antika',
+  etym: 'Grad koji je Filip II 342/341. p.n.e. utvrdio i nazvao po sebi nosi u tračkoj upotrebi ime Pulpudeva — tračku prevedenicu ili adaptaciju grčkog imena, sa drugim članom -deva/-dava „grad“. Presudno je šta su Sloveni preuzeli: ne grčko Φιλιππόπολις (koje daje tursko Filibe), nego upravo domaći trački lik, iz koga izlazi Plъpdivъ > Plovdiv. To je retko jasan dokaz da je tračko ime bilo u živoj upotrebi do slovenskog naseljavanja — kontinuitet IMENA preko lokalnog stanovništva, ne kontinuitet naroda. Jordanesov podatak je pozan (VI vek), pa nije sigurno da li je Pulpudeva starija od grčkog imena ili njegov trački prevod.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Jordanes, Romana (MGH AA V.1)', 'Detschew, Die thrakischen Sprachreste (1957)', 'Duridanov, Die Sprache der Thraker (1985)', 'Barrington Atlas, karta 22 B6']
+},
+{
+  id: 'p123', name: 'Dierna / Tierna', local: 'Δίερνα / Tierna / Tsierna / Zerna', modern: 'Oršava (Orșova) i reka Černa (Cerna)',
+  type: 'toponim', family: 'pal', root: 'dak', group: 'dackogetska', cat: 2, country: 'Rumunija', region: 'Banat — Đerdap, ušće Černe u Dunav',
+  lat: 44.7317, lon: 22.4019, attested: 'II vek (Ptolomej, Geographia III.8: Δίερνα; Tabula Peutingeriana: Tierna); Ulpijan, Digesta L.15.1.8 (Zernensium colonia); natpisi (statio Tsiernensis)', period: 'Antika',
+  etym: 'Dačko, zatim rimsko naselje i carinska stanica na ušću Černe; antički grad danas leži pod vodom đerdapske akumulacije. Kolebanje pisanja (Dierna, Tierna, Tsierna, Zerna) pokazuje da su Grci i Rimljani beležili glas koji nisu imali — afrikatu, što je argument za domaće dačko ime. Ono se obično izvodi iz ie. osnove za „crn“ (*kʷr̥s-no-), iste iz koje je i slovensko *čьrnъ, pa bi današnji hidronim Cerna/Černa bio ili slovenski prevod ili glasovno prilagođen nastavak antičkog imena. KRITIČNO: podudarnost je upravo zato dvosmislena — ne može se razlučiti kontinuitet od naknadne slovenske narodne etimologije, i unos se navodi kao verovatan, ne dokazan, primer prenosa.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Ptolomej, Geographia III.8', 'Tabula Peutingeriana', 'Ulpijan, Digesta L.15.1.8', 'Russu, Limba traco-dacilor (1967)', 'Barrington Atlas, karta 21 E5']
+},
+{
+  id: 'p124', name: 'Butua / Bouthoe', local: 'Βουθόη / Butua / Butuanum', modern: 'Budva',
+  type: 'toponim', family: 'pal', root: 'ilir', group: 'ilirska', cat: 1, country: 'Crna Gora', region: 'Primorje — južno od Boke Kotorske',
+  lat: 42.2797, lon: 18.8318, attested: 'IV vek p.n.e. (Pseudo-Skilak, Periplus 24–25: Βουθόη); Plinije, NH III.144 (Butuanum); X vek Konstantin Porfirogenit, DAI 29 (Βούτοβα)', period: 'Antika',
+  etym: 'Jedno od najstarijih pomenutih naselja istočnog Jadrana, koje grčko predanje vezuje za Kadma i Harmoniju među Enhelejcima. Grčka narodna etimologija (βοῦς „vo“, po Kadmovoj zaprezi) je naknadna; ime je po svemu sudeći domaće, ilirsko. Niz Bouthoe > Butua > romansko Budua > slovensko Budva pokazuje ozvučenje t > d svojstveno dalmatoromanskom i uobičajen slovenski prelaz -ua > -va. Grad pripada pojasu gde je romansko stanovništvo preživelo doseobu Slovena, pa je ime preneto bez prekida — isti obrazac kao Risan (p060) i Ulcinj.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Pseudo-Skilak, Periplus 24–25', 'Plinije, NH III.144', 'Konstantin Porfirogenit, De administrando imperio 29', 'Wilkes, The Illyrians (1992)', 'Barrington Atlas, karta 49 A1']
+},
+{
+  id: 'p125', name: 'Olcinium', local: 'Olcinium / Οὐλκίνιον', modern: 'Ulcinj (Ulqin)',
+  type: 'toponim', family: 'pal', root: 'ilir', group: 'ilirska', cat: 1, country: 'Crna Gora', region: 'Primorje — između Bara i ušća Bojane',
+  lat: 41.9296, lon: 19.2243, attested: '168/167. p.n.e. (Livije XLV.26: Olciniatae); Plinije, NH III.144 (Olcinium, quod antea Colchinium dictum est)', period: 'Antika',
+  etym: 'Ilirski grad čiji su stanovnici, Olcinijati, po Liviju posle pada Gencija 168. p.n.e. dobili slobodu i oslobođenje od poreza jer su na vreme prešli Rimljanima. Plinijeva priča da su ga osnovali Kolhiđani i da se ranije zvao Colchinium je učena etimologija po sazvučju i nema istorijsku vrednost. Ime se često vezuje za albansko ujk / ulk „vuk“ (< ie. *wl̥kʷos); to je moguće, ali počiva samo na jednom imenu i ne može se dokazati. Kontinuitet imena je, naprotiv, siguran: Olcinium > stsrp. Lьcinь / Ocinj, alb. Ulqin, ital. Dulcigno.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Livije XLV.26', 'Plinije, NH III.144', 'Wilkes, The Illyrians (1992)', 'Barrington Atlas, karta 49 B2']
+},
+{
+  id: 'p126', name: 'Epidamnos / Dyrrhachium', local: 'Ἐπίδαμνος / Δυρράχιον / Dyrrachium', modern: 'Drač (Durrës)',
+  type: 'toponim', family: 'pal', root: 'taulant', group: 'grcka', cat: 1, country: 'Albanija', region: 'srednja Albanija — jadranska obala, početak Via Egnatia',
+  lat: 41.3163, lon: 19.4474, attested: 'oko 627. p.n.e. (osnivanje); Tukidid I.24 (Epidamnos, u susedstvu ilirskih Taulantija); Plinije, NH III.145 (promena imena u Dyrrachium)', period: 'Antika',
+  etym: 'Korkirsko-korintska kolonija u zemlji Taulantija (v. p047). Grad ima dva imena: Epidamnos i Dyrrhachion, od kojih su Rimljani zadržali drugo — po Pliniju zato što je prvo zvučalo zlokobno (damnum „šteta“). Dyrrhachion se tumači grčki (δυσ- + ῥαχία „zao greben, zla obala“), ali nije isključeno da je to grčko preosmišljenje domaćeg imena; pitanje je otvoreno. Za bazu je važan ishod: latinsko Dyrrachium daje i slovensko Drač i albansko Durrës i italijansko Durazzo. Grad je zapadni početak Via Egnatia (v. p116) i jedno od retkih mesta južno od Jirečekove linije gde je ime išlo preko latinskog.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Tukidid I.24–26', 'Plinije, NH III.145', 'Wilkes, The Illyrians (1992)', 'Cabanes, Les Illyriens de Bardylis à Genthios (1988)']
+},
+{
+  id: 'p127', name: 'Tragurium', local: 'Τραγύριον / Tragurium', modern: 'Trogir',
+  type: 'toponim', family: 'pal', root: 'dalmat', group: 'grcka', cat: 1, country: 'Hrvatska', region: 'srednja Dalmacija — Kaštelanski zaliv',
+  lat: 43.5176, lon: 16.2506, attested: '158/157. p.n.e. (Polibije XXXII: Tragirion i Epetion pod napadom Delmata); Plinije, NH III.141 (Tragurium civium Romanorum, marmore notum); DAI 29 (Τετραγγούριν)', period: 'Antika',
+  etym: 'Naseobina Isejaca (Vis) na kopnu, prvi put pomenuta kada Delmati (v. p037) napadaju Tragirion i Epetion, što je povod prvom rimskom pohodu na njih. Ime se objašnjava grčkim τράγος „jarac“, ali završetak -urion ima paralele u domaćoj toponimiji, pa je moguće da je grčko tumačenje naknadno. Tragurium > Trogir ide preko dalmatoromanskog posrednika (ital. Traù). Trogir je uz Zadar i Split grad u kome je romanska zajednica preživela VII vek — zato ime stoji, dok je obližnja Salona (p056) postala Solin tek kao ruševina.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Polibije XXXII', 'Plinije, NH III.141', 'Konstantin Porfirogenit, De administrando imperio 29', 'Wilkes, Dalmatia (1969)', 'Barrington Atlas, karta 20 D6']
+},
+{
+  id: 'p128', name: 'Poetovio', local: 'Poetovio / Ποιτόβιον', modern: 'Ptuj',
+  type: 'toponim', family: 'pal', root: 'panon', group: 'keltska', cat: 1, country: 'Slovenija', region: 'Pannonia Superior — prelaz preko Drave',
+  lat: 46.4200, lon: 15.8700, attested: '69. n.e. (Tacit, Historiae III.1: zimovnik XIII legije); Colonia Ulpia Traiana Poetovio pod Trajanom; oko 870. Conversio Bagoariorum et Carantanorum (ad Bettobiam)', period: 'Antika',
+  etym: 'Legijski logor, pa Trajanova kolonija na jantarnom putu, mesto gde su 69. godine flavijevski zapovednici odlučili da krenu na Italiju. Ime je predrimsko; pripisuje se keltskom ili panonskom sloju, bez opšteprihvaćene etimologije — pripadnost je ovde označena kao keltska uslovno, po noričko-tauriskom okruženju. Niz Poetovio > *Petoviu > slov. *Pьtujь > Ptuj moguć je samo uz romanskog posrednika; karolinško Bettobia iz IX veka čuva međustupanj. Ptuj je tako severozapadna tačka istog obrasca koji na jugu daju Niš i Skopje: grad na prelazu reke, neprekinuta naseljenost, sačuvano ime.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Tacit, Historiae III.1', 'Conversio Bagoariorum et Carantanorum', 'Mócsy, Pannonia and Upper Moesia (1974)', 'Snoj, Etimološki slovar slovenskih zemljepisnih imen (2009)']
+},
+{
+  id: 'p129', name: 'Municipium DD', local: 'Municipium D(ardanorum?) / D(ardanicum?)', modern: 'Sočanica kod Leposavića',
+  type: 'toponim', family: 'pal', root: 'dardan', group: 'romanska', cat: 1, country: 'Kosovo', region: 'dolina Ibra — rudnici Kopaonika i Rogozne',
+  lat: 43.0547, lon: 20.8100, attested: 'II–IV vek (natpisi iz Sočanice sa skraćenicom DD; ploča sa posvetom iz Hadrijanovog doba)', period: 'Antika',
+  etym: 'Rudarski municipij na Ibru, središte carskih rudnika olova i srebra. Ime je poznato ISKLJUČIVO u skraćenom obliku DD; razrešenja Dardanorum i Dardanicum su moderna i nijedno nije potvrđeno ispisanim natpisom. Ako je ijedno tačno, ovo je jedini grad Gornje Mezije koji u imenu nosi dardanski etnonim — i tada pokazuje da ga je rimska uprava upotrebila kao administrativnu oznaku rudničkog okruga, ne kao izraz plemenske samosvesti. Grad se gasi u IV veku i ime nema nikakav nastavak: Sočanica je slovensko ime.',
+  link: 'probable', conf: 'visoka',
+  src: ['Čerškov, Municipium DD kod Sočanice (1970)', 'Mócsy, Pannonia and Upper Moesia (1974)', 'Dušanić, Aspects of Roman Mining in Noricum, Pannonia, Dalmatia and Moesia Superior, ANRW II.6 (1977)', 'Wilkes, The Illyrians (1992)']
+},
+{
+  id: 'p130', name: 'Domavia / Argentaria', local: 'Domavia / Argentaria', modern: 'Gradina kod Sasa, Srebrenica',
+  type: 'toponim', family: 'pal', root: 'dalmat', group: 'ilirska', cat: 1, country: 'Bosna i Hercegovina', region: 'srednje Podrinje — rudnici srebra',
+  lat: 44.1440, lon: 19.3627, attested: 'III vek (natpisi: municipium, zatim colonia); Tabula Peutingeriana (Argentaria); Srebrenica od sredine XIV veka', period: 'Antika',
+  etym: 'Sedište uprave panonskih i dalmatinskih rudnika srebra, sa sudnicom i velikim termama; grad traje od II do kraja IV veka. Ime Domavia je domaće, predrimsko, bez sigurne etimologije. Zanimljiviji je drugi niz: rudnički okrug se latinski zvao Argentaria („srebrnara“), a srednjovekovni rudarski grad na istom mestu je Srebr(e)nica. Podudarnost je SEMANTIČKA, ne glasovna, i ne dokazuje prenos: oba imena motivisana su istom rudom, pa su mogla nastati nezavisno, sa hiljadu godina razmaka. Unos se zato navodi kao kontrolni primer — isto značenje nije isto što i kontinuitet. Samo ime Domavia nije preživelo.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Bojanovski, Bosna i Hercegovina u antičko doba (1988)', 'Dušanić, Aspects of Roman Mining in Noricum, Pannonia, Dalmatia and Moesia Superior, ANRW II.6 (1977)', 'Wilkes, Dalmatia (1969)', 'Barrington Atlas, karta 21 B5']
+},
+{
+  id: 'p131', name: 'Scardus mons', local: 'Σκάρδον ὄρος / Scordus mons', modern: 'Šar-planina (Sharr)',
+  type: 'oronim', family: 'pal', root: 'skordisk', group: 'ilirska', cat: 1, country: 'Kosovo / Severna Makedonija / Albanija', region: 'razvođe Vardara i Drima, južna granica Dardanije',
+  lat: 41.9921, lon: 20.7982, attested: 'II vek p.n.e. (Polibije XXVIII.8: Σκάρδον ὄρος); Livije XLIII.20 i XLIV.31 (Scordus mons)', period: 'Antika',
+  etym: 'Planinski venac koji u Polibijevom i Livijevom opisu Trećeg makedonskog rata deli Ilire od Dardanaca i Makedonije. Dva pitanja treba razdvojiti. Prvo, veza sa etnonimom Scordisci (v. p011) počiva samo na sličnosti Scordus : Scordisci; Skordisci su keltski savez na ušću Save, četiri stotine kilometara severnije, i veza je sporna. Drugo, kontinuitet Scardus > Šar je opšteprihvaćen, ali prelaz sk- > š- nije slovenski glasovni zakon; objašnjava se predslovenskim posrednikom (alb. Sharr), o čemu nema saglasnosti. Pouzdano je samo da je ime predslovensko i da je, kao i kod reka, oronim nadživeo sve narode koji su pod njim živeli.',
+  link: 'disputed', conf: 'visoka',
+  src: ['Polibije XXVIII.8', 'Livije XLIII.20, XLIV.31', 'Papazoglu, The Central Balkan Tribes in Pre-Roman Times (1978)']
+},
+{
+  id: 'p132', name: 'Haemus mons', local: 'Αἷμος / Haemus', modern: 'Stara planina (Balkan); trag u imenu rta Emine',
+  type: 'oronim', family: 'pal', root: 'trak', group: 'tracka', cat: 1, country: 'Bugarska / Srbija', region: 'razvođe Podunavlja i Trakije',
+  lat: 42.7175, lon: 24.9167, attested: 'V vek p.n.e. (Herodot IV.49: reke koje teku sa Hema); Tukidid II.96', period: 'Antika',
+  etym: 'Planina koja deli Meziju od Trakije i po kojoj je u novom veku — preko turskog balkan „šumovita planina“ — nazvano celo poluostrvo. Grci su ime tumačili po reči αἷμα „krv“ (mit o Tifonu); u nauci se izvodi iz tračkog *saimon „greben“, što je verovatno, ali nedokazivo. KONTROLNI UNOS: za razliku od Skarda > Šar, ovde oronim NIJE preživeo. Sloveni su planinu nazvali Stara planina, Turci Balkan, i antičko ime se po uobičajenom tumačenju čuva samo na jednoj tački — rtu Emine na Crnom moru, gde je grčka primorska sredina trajala. To je isto pravilo kao kod gradova: ime ostaje tamo gde ostaje zajednica koja ga izgovara.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Herodot IV.49', 'Tukidid II.96', 'Detschew, Die thrakischen Sprachreste (1957)', 'Barrington Atlas, karta 22']
+},
+{
+  id: 'p133', name: 'Oescus', local: 'Οἶσκος / Ὄσκιος / Σκίος / Oescus', modern: 'reka Iskar; grad kod sela Gigen',
+  type: 'hidronim', family: 'pal', root: 'tribal', group: 'tracka', cat: 1, country: 'Bugarska', region: 'ušće Iskra u Dunav, Plevenska oblast',
+  lat: 43.7104, lon: 24.4661, attested: 'V vek p.n.e. (Herodot IV.49: Σκίος; Tukidid II.96: Ὄσκιος); Plinije, NH III.149; Ptolomej III.10 (Οἶσκος Τριβαλλῶν)', period: 'Antika',
+  etym: 'Reka koja izvire na Rili i jedina probija Hem, i grad na njenom ušću — legijski logor, od Trajana Colonia Ulpia Oescus. Ptolomej ga zove „Oiskos Tribalski“, što je redak slučaj da gradsko ime u izvorima nosi tribalski etnonim kao odredbu; samo ime grada je, kao i obično, uzeto od reke. Hidronim je trački, bez sigurne etimologije. Oescus > Iskar (Iskъr) je priznat kontinuitet, ali završno -r nema objašnjenje u antičkim likovima, pa se pretpostavlja neposvedočen domaći oblik. I ovde važi redosled trajnosti: reka je ime sačuvala, grad nije (Gigen).',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Herodot IV.49', 'Tukidid II.96', 'Plinije, NH III.149', 'Ptolomej, Geographia III.10', 'Papazoglu, The Central Balkan Tribes in Pre-Roman Times (1978)']
+},
+{
+  id: 'p134', name: 'Strymon', local: 'Στρυμών', modern: 'Struma (grč. Strimonas)',
+  type: 'hidronim', family: 'pal', root: 'trak', group: 'tracka', cat: 1, country: 'Bugarska / Grčka', region: 'od Vitoše do Egejskog mora; granica Makedonije i Trakije do Filipa II',
+  lat: 41.8095, lon: 23.1612, attested: 'oko 700. p.n.e. (Hesiod, Teogonija 339); Herodot; Tukidid', period: 'Antika',
+  etym: 'Reka Meda, Denteleta, Agrijana i Bisalta (v. p014–p016, p083) i najbolji balkanski primer hidronima koji je kroz tri jezika prošao gotovo nepromenjen. Izvodi se iz ie. *sreu- „teći“ sa umetnutim t u skupu sr- (kao u slovenskom struja, ostrvo), što ga čini jednim od retkih tračkih imena sa prozirnom etimologijom. Slovensko Struma po vokalu u nastavlja domaći, a ne grčki izgovor imena, što upućuje na preuzimanje od stanovništva u unutrašnjosti — isti zaključak koji daje Plovdiv.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Hesiod, Teogonija 339', 'Detschew, Die thrakischen Sprachreste (1957)', 'Duridanov, Die Sprache der Thraker (1985)']
+},
+{
+  id: 'p135', name: 'Galabri i Thunatae', local: 'Γαλάβριοι / Θουνάται', modern: 'istočna Dardanija (tačan položaj nepoznat)',
+  type: 'etnonim', family: 'pal', root: 'dardan', group: 'neutvrdjena', cat: 1, country: 'Kosovo / Severna Makedonija / Srbija', region: 'Dardanija — između Skopske kotline i gornje Strume',
+  lat: 42.3000, lon: 21.7000, attested: 'početak I veka n.e. (Strabon VII.5.7)', period: 'Antika',
+  etym: 'Jedina dva dardanska plemena koja antika pominje po imenu, i to u jednoj jedinoj Strabonovoj rečenici: Galabri, „kod kojih je star grad“, i Tunati, koji se graniče sa tračkim Medima (v. p015). Više se o njima ne zna ništa. Ime Galabri se povezuje sa mesapskim Kalabrima u južnoj Italiji, kao argument za ilirsko-mesapsku vezu preko Jadrana, a u novije vreme i sa oblasnim imenom Galap/Golak; obe veze počivaju na sazvučju jednog imena i ne mogu se proveriti. Položaj na karti je uslovan — „stari grad“ se traži i na skopskom Kaleu, bez dokaza. Unos pokazuje koliko je uzak izvorni temelj svake tvrdnje o unutrašnjoj podeli Dardanaca.',
+  link: 'direct', conf: 'niska',
+  src: ['Strabon VII.5.7', 'Papazoglu, The Central Balkan Tribes in Pre-Roman Times (1978)', 'Šašel Kos, Peoples on the Northern Fringes of the Greek World: Illyria as Seen by Strabo (2010)']
 }
+
 );
