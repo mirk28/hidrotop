@@ -230,6 +230,32 @@ window.HIDROTOP.places.push(
   etym: 'Biblijski Sefarad je, prema većini istraživača, upravo Sardis/Sfard u Lidiji (mesto jevrejske dijaspore). U srednjem veku ime je preneto na Iberijsko poluostrvo, otkuda „Sefardi". Onomastički dragocen unos: pokazuje da je izvorna osnova Sf-r-d, a ne S-r-b — što definitivno razdvaja porodicu Sardis/Sefarad od svega srpskog. Koordinate su Sardisa, izvornog referenta.',
   link: 'unrelated', conf: 'visoka',
   src: ['Obadja 1,20', 'Gusmani, Lydisches Wörterbuch', 'Neubauer, La géographie du Talmud']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'a029', name: 'Sarbane (Sisauranon)', local: 'Sarbane; Σισαυράνων; τὸ Σαρβανῶν', modern: 'Şirvan (Sirvan), kod Nusajbina',
+  type: 'toponim', root: 'sarb', cat: 3, country: 'Turska', region: 'gornja Mesopotamija, istočno od Nisibisa (pokrajina Mardin, tursko-sirijska granica)',
+  lat: 37.1126, lon: 41.6281, attested: 'Tabula Peutingeriana (polje 10B5): Sarbane, 10 milja iza Nisibisa; VI vek Prokopije (Sisauranon); Teofan (τὸ Σαρβανῶν)', period: 'Kasna antika',
+  etym: 'Putna stanica na Tabuli Peutingerijani i potonja sasanidska pogranična tvrđava istočno od Nisibisa. Oblici Sarbane, Sarbanon, Sisarbanon, Sisauranon, Sisara i sirijsko Sīrwān su varijante jednog mesopotamskog imena, iz kojeg verovatno potiče i današnje Şirvan. Ime je zabeleženo u aramejsko-iranskoj sredini rimsko-persijske granice, bez ikakvog dodira sa Slovenima; sličnost sa sarb- je slučajna i nestaje čim se pogledaju ostale varijante. Korisno je uz a024: Tabula zaista ima jedno „Sarb-“, ali ono nije etnonim.',
+  link: 'unrelated', conf: 'srednja',
+  src: ['Tabula Peutingeriana (Talbert 10B5); Miller, Itineraria Romana (1916), kol. 742', 'Weissbach, F. H., „Sarbane“, RE I A.2 (1920), kol. 2433', 'Barrington Atlas, karta 89 D3 (Sarbane/Sisara)']
+},
+{
+  id: 'a030', name: 'Sardarapat (Sardarabad)', local: 'Սարդարապատ', modern: 'Sardarapat (1935–2009 Hoktember), kod Armavira',
+  type: 'toponim', root: 'sard', cat: 3, country: 'Jermenija', region: 'Araratska ravnica, pokrajina Armavir',
+  lat: 40.1361, lon: 44.0139, attested: 'maj 1918. (bitka kod Sardarapata); tvrđava erivanskog sardara Hosein-hana po predanju oko 1810, bez proverenog izvora', period: 'Novi vek',
+  etym: 'Ime znači „Sardarov grad“: persijsko sardār „zapovednik, vojskovođa“ (sar „glava“ + -dār „koji drži“) i -ābād „naselje“, u jermenskom izgovoru -apat. Tvrđavu je početkom XIX veka podigao erivanski sardar Hosein-han, pa je ime titula, a ne etnonim. Niz sard- ovde nije ni koren: granica morfema je sar-dar. Unosi se kao kontrolni primer uz a019–a021 i a027, jer se zbog bitke iz 1918. sreće u spiskovima „sard-“ imena na Kavkazu.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Hovannisian, Armenia on the Road to Independence, 1918 (Berkeley 1967)']
+},
+{
+  id: 'a031', name: 'Serdar (Gyzylarbat)', local: 'Serdar', modern: 'Gyzylarbat (Kizil-Arvat)',
+  type: 'toponim', root: 'serd', cat: 3, country: 'Turkmenistan', region: 'Balkanski velajat, podnožje Kopet-Daga',
+  lat: 38.9833, lon: 56.2833, attested: '29. decembar 1999. (preimenovanje Kizil-Arvata u Serdar); staro ime vraćeno novembra 2022.', period: 'Moderno doba',
+  etym: 'Grad Kizil-Arvat nosio je 1999–2022. ime Serdar, u čast prvog predsednika Saparmurata Nijazova. Serdar je turkmenski lik persijske pozajmljenice sardār „vođa, zapovednik“ — iste reči koja stoji u imenu Sardarapat i koja je preko osmanskog dala srpsko „serdar“. Ime je dakle titula, staro dvadesetak godina, i sa etnonimom nema veze; uneto je jer se koren serd- izričito traži.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Odluka Medžlisa Turkmenistana o vraćanju imena Gyzylarbat (novembar 2022), objavljena u listu Zolotoj vek 10. 11. 2022 — navedeno po Wikipediji']
 }
 
 );
