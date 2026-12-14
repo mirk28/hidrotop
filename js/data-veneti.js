@@ -545,6 +545,112 @@ window.HIDROTOP.places.push(
   etym: 'SPOJNA TAČKA DVE PORODICE OVE BAZE. Isti narod koji sebe zove Serbja (v. unose c001–c013 u srb- porodici) Nemci vekovima nazivaju Wenden. Donjolužičkosrpski zakon Brandenburga i danas u nazivu nosi oba imena: „Sorben(Wenden)-Gesetz". Otud proizlazi metodološko pravilo koje presudno određuje ovaj katalog: pretraga po korenu srb- na nemačkim kartama daje malo rezultata, a pretraga po wend- mnogo — a reč je o istom narodu. Ko traži samo jedan koren, sistematski gubi polovinu građe.',
   link: 'direct', conf: 'visoka',
   src: ['Brandenburgisches Sorben(Wenden)-Gesetz (1994)', 'Schuster-Šewc, Historisch-etymologisches Wörterbuch', 'Herrmann, Die Slawen in Deutschland']
+},
+
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+{
+  id: 'v059', name: 'Moinwinidi et Radanzwinidi (Majnski i Regnički Vendi)', local: 'Moinwinidi / Radanzwinidi; terra Sclavorum', modern: 'gornje Pomajnje i sliv Regnica (Bavaria Slavica)',
+  type: 'etnonim', family: 'ven', root: 'winid', cat: 2, country: 'Nemačka', region: 'Gornja Frankonija, ušće Regnica u Majnu (Bamberg – Hallstadt)',
+  lat: 49.9333, lon: 10.8833, attested: '826–830. (carska formula Ludviga Pobožnog, ed. Zeumer, MGH Formulae, str. 318); potvrda Ludviga Nemačkog, Frankfurt, 5. jul 846.', period: 'Rani srednji vek',
+  etym: 'Karolinška kancelarija beleži „in terra Sclavorum, qui sedent inter Moinum et Radanziam fluvios, qui vocantur Moinwinidi et Radanzwinidi" — Slovene između Majne i Regnica, za koje je još Karlo Veliki naložio vircburškom episkopu da podigne četrnaest crkava. To je najčistiji primer kako egzonim radi: isti dokument iste ljude naziva i učenim imenom Sclavi i narodnim germanskim Winidi, a složenica se gradi prema reci (Moin-, Radanz-), ne prema plemenu. Veza je direktna, jer se ime nedvosmisleno odnosi na slovensko stanovništvo, potvrđeno i slovenskom toponimijom oblasti. Koordinate su konvencionalne (Hallstadt kod ušća Regnica, carinsko mesto iz kapitulara 805).',
+  link: 'direct', conf: 'srednja',
+  src: ['Formulae Merowingici et Karolini aevi, ed. K. Zeumer (MGH Leges V, 1886), str. 318', 'Schütz, Frankens mainwendische Namen: Geschichte und Gegenwart (1994)', 'Andraschke, Slawische Orts-, Wüstungs- und Flurnamen im Main- und Regnitzgebiet (2020)']
+},
+{
+  id: 'v060', name: 'Weonodland (Vulfstanovo putovanje)', local: 'Weonodland / Weonoðland; Winedas', modern: 'južna obala Baltika od Meklenburga do ušća Visle',
+  type: 'horonim', family: 'ven', root: 'wend', cat: 2, country: 'Poljska / Nemačka', region: 'Pomorje, južni Baltik zapadno od ušća Visle',
+  lat: 54.4000, lon: 17.0000, attested: 'kraj IX veka (staroengleski Orozije, Vulfstanov izveštaj; putovanje oko 880–890)', period: 'Rani srednji vek',
+  etym: 'Najstariji horonim građen od germanskog egzonima. Vulfstan, ploveći sedam dana od Hedebija do Trusa, kaže: „Weonodland wæs ūs ealne weg on stēorbord oð Wīslemūðan" — zemlja Venda bila mu je celim putem s desne strane, do ušća Visle, a Visla „tōlīð Wītland and Weonodland", razdvaja Vitland (koji pripada Estima) od zemlje Venda. U istom spisu Ohthere pominje Hedebi koji leži „betuh Winedum, and Seaxum, and Angle". Veza je direktna: staroengl. Winedas / Weonod- isti je egzonim kao stvnem. Winida i označava baltičke Slovene. Koordinate su konvencionalne, na pomorskoj obali; izvor daje samo istočnu granicu (ušće Visle).',
+  link: 'direct', conf: 'srednja',
+  src: ['The Old English Orosius I.1, ed. J. Bately (EETS S.S. 6, 1980)', 'Englert – Trakadas (ur.), Wulfstan\'s Voyage: The Baltic Sea region in the early Viking Age as seen from shipboard (2009)']
+},
+{
+  id: 'v061', name: 'Marca Vinedorum (Valukova kneževina)', local: 'marca Vinedorum; Wallucus dux Winedorum', modern: 'verovatno Karantanija (Koruška)',
+  type: 'horonim', family: 'ven', root: 'winid', cat: 2, country: 'Austrija / Slovenija', region: 'istočne Alpe, verovatno Koruška (Gosposvetsko polje)',
+  lat: 46.6833, lon: 14.3500, attested: 'oko 660. (Fredegar IV.72; događaj se stavlja u 631/632)', period: 'Rani srednji vek',
+  etym: 'Fredegar pripoveda da se Bugarin Alciok, posle pokolja koji je nad njegovima u Bavarskoj naredio Dagobert, sa sedam stotina ljudi spasao „in marca Vinedorum" i potom mnogo godina živeo kod Valuka, „ducem Winedorum". To je, uz Samovo Regnum Winidorum (v008), drugi politički pojam koji Fredegar gradi od istog egzonima, i prvi put da se slovenska oblast naziva markom. Veza je direktna — Winedi su kod Fredegara izričito Sloveni („Sclavi coinomento Winidi"). Ubikacija nije zapisana: većina istraživača (Pohl) vidi u marki prethodnicu Karantanije, pa su koordinate konvencionalne, na Gosposvetskom polju (Karnburg / Maria Saal).',
+  link: 'direct', conf: 'niska',
+  src: ['Fredegarius, Chronicae IV.72 (MGH SS rer. Merov. II, ed. Krusch)', 'Pohl, The Avars: A Steppe Empire in Central Europe, 567–822 (2018)', 'Curta, Slavs in Fredegar and Paul the Deacon: medieval gens or „scourge of God"? (Early Medieval Europe 6, 1997)']
+},
+{
+  id: 'v062', name: 'Venetii qui et Sclavi — Jona iz Bobija', local: 'Venetiorum qui et Sclavi dicuntur', modern: 'Bregenc (mesto gde je namera zabeležena)',
+  type: 'etnonim', family: 'ven', root: 'venet', cat: 2, country: 'Austrija', region: 'Forarlberg, Bodensko jezero (Brigantium)',
+  lat: 47.5050, lon: 9.7492, attested: '639–642. (Jonas, Vita Columbani I.27; događaj oko 610–612)', period: 'Rani srednji vek',
+  etym: 'Jona beleži da je Kolumban, boraveći u Bregencu, pomišljao da pođe u zemlju „Veneta koji se zovu i Sloveni" (Venetiorum qui et Sclavi dicuntur) da im propoveda, ali ga je anđeo u viđenju odvratio. To je jedan od najstarijih zapadnih pomena Slovena uopšte, nezavisan od Fredegara i nešto stariji od njega, i najraniji tekst koji izričito izjednačava dva imena — isto ono izjednačenje koje Fredegar daje formulom „Sclavi coinomento Winidi". Učeni oblik Venetii umesto Winidi pokazuje kako je germanski egzonim u latinskom peru odmah naslonjen na antičko ime. Veza je direktna. Tačka je Bregenc, gde je namera zabeležena, a ne zemlja Slovena, koju izvor ne ubicira.',
+  link: 'direct', conf: 'srednja',
+  src: ['Ionas, Vita Columbani I.27, ed. B. Krusch (MGH SS rer. Merov. IV, 1902, str. 61–152)', 'Curta, The Making of the Slavs (2001)']
+},
+{
+  id: 'v063', name: 'Winuli — Adam Bremenski', local: 'Winuli (Sclavania … a Winulis incolitur)', modern: 'Sclavania između Labe i Odre',
+  type: 'etnonim', family: 'ven', root: 'winid', cat: 2, country: 'Nemačka', region: 'Bremen (mesto pisanja); opis se odnosi na polapsko-pomorske Slovene',
+  lat: 53.0758, lon: 8.8072, attested: 'oko 1075. (Adam Bremensis, Gesta Hammaburgensis ecclesiae pontificum II.21)', period: 'Srednji vek',
+  etym: 'Adam otvara opis slovenskih zemalja rečenicom: „Sclavania igitur, amplissima Germaniae provintia, a Winulis incolitur, qui olim dicti sunt Wandali". Oblik Winuli je učena varijanta egzonima Winidi i kod Adama (a za njim kod Helmolda) redovno znači Slovene; istovremeno je glasovno naslonjen na Winnili, staro ime Langobarda kod Pavla Đakona, a u istoj rečenici stoji i izjednačenje sa Vandalima. Unos je zato ocenjen kao verovatna, a ne direktna veza: referent je nesumnjivo slovenski, ali je sam oblik knjiška kontaminacija tri različita imena. Od ove rečenice potiče srednjovekovno i humanističko brkanje Vendi = Vandali. Koordinate su Bremena kao mesta nastanka spisa.',
+  link: 'probable', conf: 'srednja',
+  src: ['Adam Bremensis, Gesta Hammaburgensis ecclesiae pontificum II.21, ed. B. Schmeidler (MGH SS rer. Germ. 2, 1917), str. 75–76', 'Helmold, Chronica Slavorum I.2']
+},
+{
+  id: 'v064', name: 'Vineta / Jumne', local: 'Vinneta / Iumneta / Jumne', modern: 'Wolin (preovlađujuća ubikacija)',
+  type: 'toponim', family: 'ven', root: 'venet', cat: 2, country: 'Poljska', region: 'ušće Odre, ostrvo Wolin',
+  lat: 53.8431, lon: 14.6125, attested: 'oko 1075. kao Jumne / uimne (Adam Bremenski); oko 1168. uineta / Iumneta, u naslovu poglavlja Vinneta (Helmold)', period: 'Srednji vek',
+  etym: 'Legendarni potonuli grad Baltika. Adam Bremenski opisuje veliko slovensko tržište na ušću Odre pod imenom koje rukopisi daju kao uimne / iumne; Helmold ga prepisuje, a najstariji rukopis ima uineta, ispravljeno u iumneta, dok naslov poglavlja u svim prepisima glasi Vinneta. Oblik Vineta je, dakle, po svoj prilici nastao u prepisivanju (u/v i i/j se ne razlikuju), a tek je kasnija učena tradicija u njemu pročitala „grad Venda / Veneta". Od Hofmeistera (1931/32) preovlađuje mišljenje da su Vineta, Jumne, Julin i Jomsborg isto mesto — Wolin. Veza je sporna: grad jeste slovenski, ali ime najverovatnije nije izvedeno iz etnonima.',
+  link: 'disputed', conf: 'srednja',
+  src: ['Adam Bremensis, Gesta Hammaburgensis ecclesiae pontificum II (opis Jumne)', 'Helmold, Chronica Slavorum I.2', 'Schmidt, Das historische Pommern (2007)']
+},
+{
+  id: 'v065', name: 'Wendisch Buchholz', local: 'Wendisch Buchholz; donjoluž. Serbski Bukojc', modern: 'Märkisch Buchholz',
+  type: 'toponim', family: 'ven', root: 'wend', cat: 2, country: 'Nemačka', region: 'Brandenburg, okrug Dahme-Spreewald',
+  lat: 52.1094, lon: 13.7625, attested: '1301. (castrum et oppidum Bucholt); odredba „Wendisch" zvanična 1888–1937.', period: 'Srednji vek',
+  etym: 'Grad na Dami, na severnom rubu nekadašnjeg lužičkosrpskog govornog područja. Odredba Wendisch razlikovala ga je od drugih Buchholza i zvanično je nošena od 1888; nacistička uprava ju je 1937. zamenila sa Märkisch, u okviru sistematskog brisanja slovenskih tragova iz toponimije, i staro ime nije vraćeno. Onomastički je najvredniji donjolužički oblik Serbski Bukojc: ono što Nemac zove wendisch, sami Lužički Srbi zovu serbski — isti par egzonim/samoime kao kod unosa v058. Veza je direktna.',
+  link: 'direct', conf: 'visoka',
+  src: ['Schölzel, Historisches Ortslexikon für Brandenburg IX: Beeskow-Storkow', 'Engel, Kleine Stadt oder großes Dorf? Märkisch Buchholz um 1700 (u: Festschrift für Lieselott Enders)']
+},
+{
+  id: 'v066', name: 'Vendvidék', local: 'Vendvidék; lingua vandalica; slov. Slovenska krajina / Porabje', modern: 'Porabje (Mađarska) i Prekmurje (Slovenija)',
+  type: 'horonim', family: 'ven', root: 'vend', cat: 2, country: 'Mađarska / Slovenija', region: 'županija Vaš, okolina Sentgotharda; istorijski i Prekmurje',
+  lat: 46.9488, lon: 16.2791, attested: 'XVIII–XIX vek (mađ. Vendvidék; izvori se ne slažu da li naziv potiče iz 1778. ili tek iz XIX veka); latinski vandalicus za ovdašnje Slovence od XVI veka', period: 'Novi vek',
+  etym: 'Mađarski naziv za oblast Slovenaca između Rabe i Mure. Mađarski je reč vend preuzeo iz nemačkog windisch / wendisch; stariji domaći naziv bio je Tótság, a latinski pisci su iste ljude zvali Vandali i njihov govor lingua vandalica — isto učeno brkanje Vendi = Vandali koje počinje kod Adama Bremenskog. U XIX i XX veku ime je politizovano: „vendska teorija" tvrdila je da Vendi nisu Slovenci, da bi se oslabila veza sa Slovencima preko granice, zbog čega današnji porapski Slovenci naziv izbegavaju. Veza je direktna — egzonim nesumnjivo označava slovensko stanovništvo — ali je ovo ujedno školski primer zloupotrebe egzonima.',
+  link: 'direct', conf: 'visoka',
+  src: ['M. Kozár Mária, A magyarországi szlovének néprajzi szótára (1996)', 'Benczik i dr., Az Őrség és a Vendvidék (2004)']
+},
+{
+  id: 'v067', name: 'Fürst zu Wenden (Werle)', local: 'Herrschaft Werle; Fürst zu Wenden', modern: 'ruševina zamka Werle kod Kasova',
+  type: 'horonim', family: 'ven', root: 'wend', cat: 2, country: 'Nemačka', region: 'Meklenburg, okrug Rostok (između Šverina i Gistrova)',
+  lat: 53.8923, lon: 12.0800, attested: 'gospodstvo Werle od 1229–1235; titula „Fürst zu Wenden” od početka XV veka (1418. ili 1426, literatura se razilazi); u meklenburškoj titulaturi do 1918.', period: 'Srednji vek',
+  etym: 'Gospodstvo Werle nastalo je deobom Meklenburga posle smrti Hajnriha Borvina II, pod granom obodritske dinastije Niklotovića. Njegovi gospodari su se u XV veku nazivali „knezovima Venda" (Fürsten zu Wenden); posle izumiranja loze 1436. titula je prešla meklenburškim vojvodama i ostala u njihovoj punoj tituli do kraja monarhije. Ovo je nemački parnjak danske i švedske titule (v017, v018), sa bitnom razlikom: tamo je „kralj Venda" pretenzija stranog vladara, a ovde je nosi dinastija koja je sama slovenskog porekla. Veza je direktna. Koordinate su zamka Werle.',
+  link: 'direct', conf: 'visoka',
+  src: ['Ruchhöft, Das Territorium der Herrschaft Werle (Mecklenburgische Jahrbücher 121, 2006, str. 7–34)', 'Münch, u: Karge (ur.), Ein Jahrtausend Mecklenburg und Vorpommern (1995), str. 43–49']
+},
+{
+  id: 'v068', name: 'Lacus Venetus (Bodensko jezero)', local: 'lacus Venetus', modern: 'Bodensko jezero (Obersee)',
+  type: 'hidronim', family: 'ven', root: 'venet', cat: 2, country: 'Nemačka / Švajcarska / Austrija', region: 'predalpski prostor, gornja Rajna',
+  lat: 47.5833, lon: 9.4667, attested: 'oko 43. n.e. (Pomponius Mela, De chorographia III.24)', period: 'Antika',
+  etym: 'Mela kaže: „Rhenus Alpibus decidens prope a capite duos lacus efficit Venetum et Acronum" — Rajna po silasku s Alpa pravi dva jezera, Venetsko i Akronsko. Ime se javlja samo kod njega; Plinije isto jezero zove lacus Raetiae Brigantinus, Amijan lacus Brigantiae. Ovo je četvrta, izolovana pojava niza venet- u antici, nezavisna od jadranskih, armoričkih i vislanskih Veneta, na keltsko-retskom tlu (susedni su Vindelici). Nepovezano sa Slovenima: šest vekova starije od njihove pojave na gornjem Dunavu. Slučajnost da je Kolumban upravo na ovom jezeru pomišljao na „Venete koji se zovu Sloveni" (v. unos o Joni iz Bobija) lako se pogrešno čita kao dokaz kontinuiteta.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Pomponius Mela, De chorographia III.24', 'Plinius, Naturalis Historia IX.63 (lacus Raetiae Brigantinus)']
+},
+{
+  id: 'v069', name: 'Venedotia (Gwynedd)', local: 'Venedotis cives (natpis); Venedotia', modern: 'Gwynedd',
+  type: 'horonim', family: 'ven', root: 'vened', cat: 4, country: 'Ujedinjeno Kraljevstvo', region: 'severozapadni Vels; natpis u Penmachnu',
+  lat: 53.0380, lon: -3.8040, attested: 'V vek (nadgrobni natpis Kantioriksa, Penmachno: „Venedotis cives fuit")', period: 'Kasna antika',
+  etym: 'Latinski oblik imena velškog kraljevstva Gwynedd glasi Venedotia i glasovno je gotovo istovetan sa Venedi. Najstarija potvrda je nadgrobni natpis iz Penmachna, po kome je Kantioriks „bio građanin Venedota". Ime je keltsko: po važećem tumačenju pozajmljeno iz ranog irskog i srodno etnonimu Féni (prairski *weidh-n-, „šumski ljudi"), ili sa stir. fían „ratnička družina". Lažni prijatelj prvog reda — sličnost nizova vened- / Venedot- potpuna je, a istorijska veza nikakva: natpis je s ruba rimske Britanije, vek pre Jordanesa i na drugom kraju Evrope.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Natpis Cantiorix, crkva u Penmachnu (V vek)', 'Koch (ur.), Celtic Culture: A Historical Encyclopedia (2006), s.v. Gwynedd']
+},
+{
+  id: 'v070', name: 'Venezuela („mala Venecija")', local: 'Veneziola / Veneçuela', modern: 'Venecuela; jezero Marakaibo',
+  type: 'horonim', family: 'ven', root: 'venet', cat: 5, country: 'Venecuela', region: 'Marakaibski zaliv i jezero',
+  lat: 9.8158, lon: -71.5567, attested: '1499. (ekspedicija Alonsa de Ohede i Ameriga Vespučija); Fernández de Enciso, Suma de geographia (1519)', period: 'Novi vek',
+  etym: 'Jedini prekomorski član porodice, i to izdanak jadranske grane. Po najprihvaćenijem tumačenju, sojenice na jezeru Marakaibo podsetile su Vespučija 1499. na Veneciju, pa je kraj nazvan Veneziola, „mala Venecija", špan. Venezuela. Enciso, učesnik iste plovidbe, daje drugačije svedočanstvo: da je Veneciuela bilo domorodačko ime, što bi značilo da je veza sa Venecijom naknadna. U oba slučaja sa Slovenima nema nikakve veze — u najboljem slučaju ime ide preko Venecije (v038) do jadranskih Veneta (v036), koji su i sami ocenjeni kao nepovezani.',
+  link: 'unrelated', conf: 'visoka',
+  src: ['Fernández de Enciso, Suma de geographia (Sevilla, 1519)', 'Thomas, Rivers of Gold: The Rise of the Spanish Empire']
+},
+{
+  id: 'v071', name: 'Vjatka (reka i zemlja)', local: 'Вятка; udm. Ватка; mar. Виче', modern: 'reka Vjatka; grad Kirov (do 1934. Vjatka)',
+  type: 'hidronim', family: 'ven', root: 'vent', cat: 2, country: 'Rusija', region: 'Kirovska oblast, sliv Kame',
+  lat: 58.6000, lon: 49.6833, attested: '1374. (ruski letopisi, pohod uškujnika na Vjatku — tradicionalno navođen prvi pomen)', period: 'Srednji vek',
+  etym: 'Zbog glasovne bliskosti sa Vjatičima (v033) Vjatka se često navodi kao „njihova" reka, ali Vjatiči su sedeli na Oki, oko hiljadu kilometara jugozapadno. Danas najraširenije tumačenje (Makarova) izvodi ime iz strus. вятше / вяче „veći", sa hidronimskim sufiksom -ka — dakle „veća (reka)"; Vasiljev predlaže *větъka „grana, rukavac" u krivičkom izgovoru; udmurtska tradicija ime vezuje za grupu Vatka, ali je verovatnije da je ta grupa nazvana po reci. Ako važi prvo tumačenje, Vjatka i Vjatiči dele praslovenski koren *vęt- „veći", ali ne i etnonim: reka nije nazvana po narodu. Zato je veza sporna, a ne direktna. Koordinate su grada Kirova.',
+  link: 'disputed', conf: 'visoka',
+  src: ['Makarova, Drevnee naimenovanie goroda Kirova (Vjatka — Hlynov), u: Vjatskaja zemlja v prošlom i nastojaščem, t. II (Kirov, 1992)', 'Vasil\'ev, Eščë raz o proishoždenii nazvanij reki Vjatka i goroda Vjatka (Voprosy onomastiki 13/2, 2016, str. 23–39)']
 }
 
 );
